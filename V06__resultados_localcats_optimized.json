@@ -1,0 +1,1812 @@
+[
+  {
+    "family": "3-SAT",
+    "n": 42,
+    "q": 2,
+    "base_rules": 84,
+    "groups": 31,
+    "prepare_us": 24517.001,
+    "payload_bytes": 1800,
+    "queries": [
+      {
+        "us": 489.972,
+        "encode_us": 961.205,
+        "nodes": 33,
+        "checks": 2637,
+        "id": 0,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 197.184,
+          "encode_us": 486.125,
+          "nodes": 21,
+          "checks": 1888
+        },
+        "verified": true
+      },
+      {
+        "us": 211.977,
+        "encode_us": 736.008,
+        "nodes": 23,
+        "checks": 1198,
+        "id": 1,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 490.332,
+          "encode_us": 398.585,
+          "nodes": 48,
+          "checks": 4962
+        },
+        "verified": true
+      },
+      {
+        "us": 295.431,
+        "encode_us": 739.855,
+        "nodes": 30,
+        "checks": 2108,
+        "id": 2,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 126.999,
+          "encode_us": 417.503,
+          "nodes": 14,
+          "checks": 1165
+        },
+        "verified": true
+      },
+      {
+        "us": 433.277,
+        "encode_us": 761.907,
+        "nodes": 35,
+        "checks": 3112,
+        "id": 3,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 304.605,
+          "encode_us": 411.303,
+          "nodes": 28,
+          "checks": 3187
+        },
+        "verified": true
+      },
+      {
+        "us": 228.401,
+        "encode_us": 741.396,
+        "nodes": 19,
+        "checks": 1500,
+        "id": 4,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 407.999,
+          "encode_us": 398.324,
+          "nodes": 44,
+          "checks": 4284
+        },
+        "verified": true
+      },
+      {
+        "us": 255.972,
+        "encode_us": 762.838,
+        "nodes": 29,
+        "checks": 1795,
+        "id": 5,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 133.439,
+          "encode_us": 422.1,
+          "nodes": 20,
+          "checks": 1005
+        },
+        "verified": true
+      },
+      {
+        "us": 654.027,
+        "encode_us": 764.782,
+        "nodes": 50,
+        "checks": 4941,
+        "id": 6,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 491.623,
+          "encode_us": 691.873,
+          "nodes": 36,
+          "checks": 5281
+        },
+        "verified": true
+      },
+      {
+        "us": 153.238,
+        "encode_us": 811.471,
+        "nodes": 19,
+        "checks": 922,
+        "id": 7,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 279.377,
+          "encode_us": 398.875,
+          "nodes": 27,
+          "checks": 2655
+        },
+        "verified": true
+      },
+      {
+        "us": 309.833,
+        "encode_us": 804.11,
+        "nodes": 22,
+        "checks": 1700,
+        "id": 8,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 450.492,
+          "encode_us": 398.855,
+          "nodes": 40,
+          "checks": 4719
+        },
+        "verified": true
+      },
+      {
+        "us": 41.001,
+        "encode_us": 802.207,
+        "nodes": 0,
+        "checks": 117,
+        "id": 9,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 42.553,
+          "encode_us": 456.422,
+          "nodes": 0,
+          "checks": 170
+        },
+        "verified": true
+      }
+    ]
+  },
+  {
+    "family": "cuadrado_latino",
+    "n": 25,
+    "q": 5,
+    "base_rules": 100,
+    "groups": 100,
+    "prepare_us": 210.774,
+    "payload_bytes": 5720,
+    "queries": [
+      {
+        "us": 49.114,
+        "encode_us": 197.836,
+        "nodes": 11,
+        "checks": 702,
+        "id": 0,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 26.169,
+          "encode_us": 140.69,
+          "nodes": 11,
+          "checks": 702
+        },
+        "verified": true
+      },
+      {
+        "us": 32.138,
+        "encode_us": 168.552,
+        "nodes": 10,
+        "checks": 680,
+        "id": 1,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 26.84,
+          "encode_us": 213.088,
+          "nodes": 10,
+          "checks": 680
+        },
+        "verified": true
+      },
+      {
+        "us": 30.816,
+        "encode_us": 162.412,
+        "nodes": 9,
+        "checks": 637,
+        "id": 2,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 23.185,
+          "encode_us": 123.063,
+          "nodes": 9,
+          "checks": 637
+        },
+        "verified": true
+      },
+      {
+        "us": 14.782,
+        "encode_us": 161.201,
+        "nodes": 0,
+        "checks": 106,
+        "id": 3,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 13.029,
+          "encode_us": 140.41,
+          "nodes": 0,
+          "checks": 106
+        },
+        "verified": true
+      },
+      {
+        "us": 26.97,
+        "encode_us": 206.598,
+        "nodes": 7,
+        "checks": 569,
+        "id": 4,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 19.84,
+          "encode_us": 140.76,
+          "nodes": 7,
+          "checks": 569
+        },
+        "verified": true
+      },
+      {
+        "us": 33.43,
+        "encode_us": 184.425,
+        "nodes": 10,
+        "checks": 704,
+        "id": 5,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 23.576,
+          "encode_us": 126.008,
+          "nodes": 10,
+          "checks": 704
+        },
+        "verified": true
+      },
+      {
+        "us": 30.486,
+        "encode_us": 160.149,
+        "nodes": 9,
+        "checks": 685,
+        "id": 6,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 23.014,
+          "encode_us": 168.091,
+          "nodes": 9,
+          "checks": 685
+        },
+        "verified": true
+      },
+      {
+        "us": 17.967,
+        "encode_us": 160.199,
+        "nodes": 0,
+        "checks": 105,
+        "id": 7,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 13.65,
+          "encode_us": 144.956,
+          "nodes": 0,
+          "checks": 105
+        },
+        "verified": true
+      },
+      {
+        "us": 28.853,
+        "encode_us": 127.711,
+        "nodes": 8,
+        "checks": 607,
+        "id": 8,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 20.831,
+          "encode_us": 124.415,
+          "nodes": 8,
+          "checks": 607
+        },
+        "verified": true
+      },
+      {
+        "us": 28.863,
+        "encode_us": 179.719,
+        "nodes": 7,
+        "checks": 544,
+        "id": 9,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 20.09,
+          "encode_us": 126.909,
+          "nodes": 7,
+          "checks": 544
+        },
+        "verified": true
+      }
+    ]
+  },
+  {
+    "family": "camino_hamiltoniano",
+    "n": 12,
+    "q": 12,
+    "base_rules": 77,
+    "groups": 77,
+    "prepare_us": 391.244,
+    "payload_bytes": 4488,
+    "queries": [
+      {
+        "us": 147.611,
+        "encode_us": 564.582,
+        "nodes": 18,
+        "checks": 2244,
+        "id": 0,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 64.637,
+          "encode_us": 399.676,
+          "nodes": 18,
+          "checks": 2244
+        },
+        "verified": true
+      },
+      {
+        "us": 60.791,
+        "encode_us": 461.579,
+        "nodes": 9,
+        "checks": 861,
+        "id": 1,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 34.872,
+          "encode_us": 398.234,
+          "nodes": 9,
+          "checks": 861
+        },
+        "verified": true
+      },
+      {
+        "us": 100.109,
+        "encode_us": 503.202,
+        "nodes": 16,
+        "checks": 1801,
+        "id": 2,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 53.85,
+          "encode_us": 400.818,
+          "nodes": 16,
+          "checks": 1801
+        },
+        "verified": true
+      },
+      {
+        "us": 21.542,
+        "encode_us": 500.196,
+        "nodes": 0,
+        "checks": 80,
+        "id": 3,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 13.921,
+          "encode_us": 400.248,
+          "nodes": 0,
+          "checks": 80
+        },
+        "verified": true
+      },
+      {
+        "us": 54.822,
+        "encode_us": 529.821,
+        "nodes": 8,
+        "checks": 698,
+        "id": 4,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 29.554,
+          "encode_us": 401.789,
+          "nodes": 8,
+          "checks": 698
+        },
+        "verified": true
+      },
+      {
+        "us": 52.318,
+        "encode_us": 466.586,
+        "nodes": 8,
+        "checks": 784,
+        "id": 5,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 32.208,
+          "encode_us": 411.153,
+          "nodes": 8,
+          "checks": 784
+        },
+        "verified": true
+      },
+      {
+        "us": 134.972,
+        "encode_us": 521.538,
+        "nodes": 25,
+        "checks": 2724,
+        "id": 6,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 74.761,
+          "encode_us": 396.321,
+          "nodes": 25,
+          "checks": 2724
+        },
+        "verified": true
+      },
+      {
+        "us": 16.043,
+        "encode_us": 434.158,
+        "nodes": 0,
+        "checks": 80,
+        "id": 7,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 12.799,
+          "encode_us": 399.867,
+          "nodes": 0,
+          "checks": 80
+        },
+        "verified": true
+      },
+      {
+        "us": 585.503,
+        "encode_us": 546.455,
+        "nodes": 169,
+        "checks": 24179,
+        "id": 8,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 510.392,
+          "encode_us": 420.197,
+          "nodes": 169,
+          "checks": 24179
+        },
+        "verified": true
+      },
+      {
+        "us": 460.978,
+        "encode_us": 474.047,
+        "nodes": 118,
+        "checks": 17738,
+        "id": 9,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 393.016,
+          "encode_us": 434.018,
+          "nodes": 118,
+          "checks": 17738
+        },
+        "verified": true
+      }
+    ]
+  },
+  {
+    "family": "asignaciones_matching",
+    "n": 16,
+    "q": 16,
+    "base_rules": 136,
+    "groups": 136,
+    "prepare_us": 1146.321,
+    "payload_bytes": 7768,
+    "queries": [
+      {
+        "us": 75.382,
+        "encode_us": 1069.056,
+        "nodes": 11,
+        "checks": 827,
+        "id": 0,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 33.319,
+          "encode_us": 883.399,
+          "nodes": 11,
+          "checks": 827
+        },
+        "verified": true
+      },
+      {
+        "us": 75.833,
+        "encode_us": 1021.785,
+        "nodes": 10,
+        "checks": 780,
+        "id": 1,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 75.583,
+          "encode_us": 878.561,
+          "nodes": 10,
+          "checks": 780
+        },
+        "verified": true
+      },
+      {
+        "us": 104.365,
+        "encode_us": 1063.457,
+        "nodes": 7,
+        "checks": 712,
+        "id": 2,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 31.798,
+          "encode_us": 895.306,
+          "nodes": 7,
+          "checks": 712
+        },
+        "verified": true
+      },
+      {
+        "us": 48.853,
+        "encode_us": 1014.735,
+        "nodes": 0,
+        "checks": 142,
+        "id": 3,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 20.491,
+          "encode_us": 890.309,
+          "nodes": 0,
+          "checks": 142
+        },
+        "verified": true
+      },
+      {
+        "us": 70.775,
+        "encode_us": 984.289,
+        "nodes": 5,
+        "checks": 617,
+        "id": 4,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 31.787,
+          "encode_us": 896.368,
+          "nodes": 5,
+          "checks": 617
+        },
+        "verified": true
+      },
+      {
+        "us": 114.621,
+        "encode_us": 1078.68,
+        "nodes": 12,
+        "checks": 847,
+        "id": 5,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 37.526,
+          "encode_us": 897.089,
+          "nodes": 12,
+          "checks": 847
+        },
+        "verified": true
+      },
+      {
+        "us": 120.379,
+        "encode_us": 1005.741,
+        "nodes": 9,
+        "checks": 734,
+        "id": 6,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 30.997,
+          "encode_us": 886.643,
+          "nodes": 9,
+          "checks": 734
+        },
+        "verified": true
+      },
+      {
+        "us": 56.685,
+        "encode_us": 1029.757,
+        "nodes": 0,
+        "checks": 141,
+        "id": 7,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 19.84,
+          "encode_us": 868.837,
+          "nodes": 0,
+          "checks": 141
+        },
+        "verified": true
+      },
+      {
+        "us": 64.977,
+        "encode_us": 969.697,
+        "nodes": 5,
+        "checks": 575,
+        "id": 8,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 27.902,
+          "encode_us": 943.859,
+          "nodes": 5,
+          "checks": 575
+        },
+        "verified": true
+      },
+      {
+        "us": 79.148,
+        "encode_us": 1005.791,
+        "nodes": 5,
+        "checks": 587,
+        "id": 9,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 29.785,
+          "encode_us": 877.69,
+          "nodes": 5,
+          "checks": 587
+        },
+        "verified": true
+      }
+    ]
+  },
+  {
+    "family": "3-SAT",
+    "n": 60,
+    "q": 2,
+    "base_rules": 120,
+    "groups": 43,
+    "prepare_us": 28316.032,
+    "payload_bytes": 2536,
+    "queries": [
+      {
+        "us": 305.767,
+        "encode_us": 1106.622,
+        "nodes": 19,
+        "checks": 1583,
+        "id": 0,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 158.276,
+          "encode_us": 669.899,
+          "nodes": 11,
+          "checks": 1080
+        },
+        "verified": true
+      },
+      {
+        "us": 171.656,
+        "encode_us": 1053.983,
+        "nodes": 20,
+        "checks": 1013,
+        "id": 1,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 131.556,
+          "encode_us": 566.776,
+          "nodes": 18,
+          "checks": 1010
+        },
+        "verified": true
+      },
+      {
+        "us": 213.278,
+        "encode_us": 1072.852,
+        "nodes": 18,
+        "checks": 975,
+        "id": 2,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 1579.758,
+          "encode_us": 604.632,
+          "nodes": 108,
+          "checks": 18093
+        },
+        "verified": true
+      },
+      {
+        "us": 569.66,
+        "encode_us": 1045.351,
+        "nodes": 39,
+        "checks": 3953,
+        "id": 3,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 894.786,
+          "encode_us": 560.376,
+          "nodes": 70,
+          "checks": 9900
+        },
+        "verified": true
+      },
+      {
+        "us": 147.1,
+        "encode_us": 1015.556,
+        "nodes": 12,
+        "checks": 708,
+        "id": 4,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 133.4,
+          "encode_us": 559.585,
+          "nodes": 15,
+          "checks": 922
+        },
+        "verified": true
+      },
+      {
+        "us": 549.36,
+        "encode_us": 983.598,
+        "nodes": 40,
+        "checks": 4227,
+        "id": 5,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 233.849,
+          "encode_us": 574.728,
+          "nodes": 19,
+          "checks": 2253
+        },
+        "verified": true
+      },
+      {
+        "us": 707.165,
+        "encode_us": 1019.121,
+        "nodes": 46,
+        "checks": 5271,
+        "id": 6,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 642.308,
+          "encode_us": 575.489,
+          "nodes": 42,
+          "checks": 6659
+        },
+        "verified": true
+      },
+      {
+        "us": 841.836,
+        "encode_us": 984.98,
+        "nodes": 46,
+        "checks": 6467,
+        "id": 7,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 172.127,
+          "encode_us": 764.05,
+          "nodes": 17,
+          "checks": 1212
+        },
+        "verified": true
+      },
+      {
+        "us": 979.231,
+        "encode_us": 1057.167,
+        "nodes": 59,
+        "checks": 7621,
+        "id": 8,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 461.76,
+          "encode_us": 594.597,
+          "nodes": 31,
+          "checks": 5009
+        },
+        "verified": true
+      },
+      {
+        "us": 53.179,
+        "encode_us": 1023.497,
+        "nodes": 0,
+        "checks": 165,
+        "id": 9,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 62.814,
+          "encode_us": 595.398,
+          "nodes": 0,
+          "checks": 242
+        },
+        "verified": true
+      }
+    ]
+  },
+  {
+    "family": "3-SAT",
+    "n": 80,
+    "q": 2,
+    "base_rules": 160,
+    "groups": 66,
+    "prepare_us": 54401.433,
+    "payload_bytes": 3832,
+    "queries": [
+      {
+        "us": 245.537,
+        "encode_us": 1491.086,
+        "nodes": 25,
+        "checks": 1202,
+        "id": 0,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 223.293,
+          "encode_us": 803.339,
+          "nodes": 26,
+          "checks": 1712
+        },
+        "verified": true
+      },
+      {
+        "us": 372.877,
+        "encode_us": 1486.609,
+        "nodes": 31,
+        "checks": 2327,
+        "id": 1,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 811.982,
+          "encode_us": 958.651,
+          "nodes": 53,
+          "checks": 6194
+        },
+        "verified": true
+      },
+      {
+        "us": 257.445,
+        "encode_us": 1430.385,
+        "nodes": 22,
+        "checks": 1557,
+        "id": 2,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 211.576,
+          "encode_us": 782.447,
+          "nodes": 24,
+          "checks": 1785
+        },
+        "verified": true
+      },
+      {
+        "us": 2978.746,
+        "encode_us": 1527.19,
+        "nodes": 162,
+        "checks": 24237,
+        "id": 3,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 4064.366,
+          "encode_us": 793.294,
+          "nodes": 250,
+          "checks": 46488
+        },
+        "verified": true
+      },
+      {
+        "us": 1212.019,
+        "encode_us": 1514.901,
+        "nodes": 62,
+        "checks": 9182,
+        "id": 4,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 1155.675,
+          "encode_us": 747.716,
+          "nodes": 73,
+          "checks": 11792
+        },
+        "verified": true
+      },
+      {
+        "us": 713.605,
+        "encode_us": 1664.724,
+        "nodes": 39,
+        "checks": 5422,
+        "id": 5,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 275.882,
+          "encode_us": 953.714,
+          "nodes": 24,
+          "checks": 2471
+        },
+        "verified": true
+      },
+      {
+        "us": 3607.114,
+        "encode_us": 1564.505,
+        "nodes": 189,
+        "checks": 29635,
+        "id": 6,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 4236.303,
+          "encode_us": 1046.032,
+          "nodes": 231,
+          "checks": 46092
+        },
+        "verified": true
+      },
+      {
+        "us": 607.607,
+        "encode_us": 1497.906,
+        "nodes": 44,
+        "checks": 4312,
+        "id": 7,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 346.477,
+          "encode_us": 774.757,
+          "nodes": 29,
+          "checks": 2687
+        },
+        "verified": true
+      },
+      {
+        "us": 567.968,
+        "encode_us": 1494.01,
+        "nodes": 30,
+        "checks": 3507,
+        "id": 8,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 455.419,
+          "encode_us": 819.884,
+          "nodes": 31,
+          "checks": 4682
+        },
+        "verified": true
+      },
+      {
+        "us": 75.153,
+        "encode_us": 1521.271,
+        "nodes": 0,
+        "checks": 228,
+        "id": 9,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 75.302,
+          "encode_us": 825.251,
+          "nodes": 0,
+          "checks": 322
+        },
+        "verified": true
+      }
+    ]
+  },
+  {
+    "family": "coloracion_3",
+    "n": 60,
+    "q": 3,
+    "base_rules": 60,
+    "groups": 60,
+    "prepare_us": 104.165,
+    "payload_bytes": 3448,
+    "queries": [
+      {
+        "us": 79.889,
+        "encode_us": 172.337,
+        "nodes": 22,
+        "checks": 1589,
+        "id": 0,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 47.451,
+          "encode_us": 106.168,
+          "nodes": 22,
+          "checks": 1589
+        },
+        "verified": true
+      },
+      {
+        "us": 41.292,
+        "encode_us": 104.836,
+        "nodes": 25,
+        "checks": 569,
+        "id": 1,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 33.329,
+          "encode_us": 100.13,
+          "nodes": 25,
+          "checks": 569
+        },
+        "verified": true
+      },
+      {
+        "us": 38.588,
+        "encode_us": 100.541,
+        "nodes": 26,
+        "checks": 575,
+        "id": 2,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 31.968,
+          "encode_us": 99.889,
+          "nodes": 26,
+          "checks": 575
+        },
+        "verified": true
+      },
+      {
+        "us": 33.0,
+        "encode_us": 98.457,
+        "nodes": 19,
+        "checks": 573,
+        "id": 3,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 26.841,
+          "encode_us": 98.077,
+          "nodes": 19,
+          "checks": 573
+        },
+        "verified": true
+      },
+      {
+        "us": 44.767,
+        "encode_us": 100.349,
+        "nodes": 33,
+        "checks": 707,
+        "id": 4,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 36.695,
+          "encode_us": 98.327,
+          "nodes": 33,
+          "checks": 707
+        },
+        "verified": true
+      },
+      {
+        "us": 48.443,
+        "encode_us": 99.488,
+        "nodes": 29,
+        "checks": 1097,
+        "id": 5,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 37.126,
+          "encode_us": 99.829,
+          "nodes": 29,
+          "checks": 1097
+        },
+        "verified": true
+      },
+      {
+        "us": 34.061,
+        "encode_us": 99.599,
+        "nodes": 19,
+        "checks": 630,
+        "id": 6,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 27.852,
+          "encode_us": 113.61,
+          "nodes": 19,
+          "checks": 630
+        },
+        "verified": true
+      },
+      {
+        "us": 37.926,
+        "encode_us": 258.696,
+        "nodes": 21,
+        "checks": 576,
+        "id": 7,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 31.186,
+          "encode_us": 99.669,
+          "nodes": 21,
+          "checks": 576
+        },
+        "verified": true
+      },
+      {
+        "us": 39.529,
+        "encode_us": 100.129,
+        "nodes": 25,
+        "checks": 658,
+        "id": 8,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 34.292,
+          "encode_us": 149.142,
+          "nodes": 25,
+          "checks": 658
+        },
+        "verified": true
+      },
+      {
+        "us": 73.41,
+        "encode_us": 145.817,
+        "nodes": 4,
+        "checks": 340,
+        "id": 9,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 21.512,
+          "encode_us": 109.463,
+          "nodes": 4,
+          "checks": 340
+        },
+        "verified": true
+      }
+    ]
+  },
+  {
+    "family": "coloracion_3",
+    "n": 80,
+    "q": 3,
+    "base_rules": 80,
+    "groups": 80,
+    "prepare_us": 121.742,
+    "payload_bytes": 4632,
+    "queries": [
+      {
+        "us": 69.594,
+        "encode_us": 190.224,
+        "nodes": 31,
+        "checks": 813,
+        "id": 0,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 65.728,
+          "encode_us": 130.354,
+          "nodes": 31,
+          "checks": 813
+        },
+        "verified": true
+      },
+      {
+        "us": 53.53,
+        "encode_us": 146.198,
+        "nodes": 34,
+        "checks": 790,
+        "id": 1,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 41.412,
+          "encode_us": 127.21,
+          "nodes": 34,
+          "checks": 790
+        },
+        "verified": true
+      },
+      {
+        "us": 47.691,
+        "encode_us": 129.803,
+        "nodes": 31,
+        "checks": 770,
+        "id": 2,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 42.233,
+          "encode_us": 126.439,
+          "nodes": 31,
+          "checks": 770
+        },
+        "verified": true
+      },
+      {
+        "us": 49.133,
+        "encode_us": 129.684,
+        "nodes": 33,
+        "checks": 777,
+        "id": 3,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 62.293,
+          "encode_us": 129.493,
+          "nodes": 33,
+          "checks": 777
+        },
+        "verified": true
+      },
+      {
+        "us": 59.248,
+        "encode_us": 186.508,
+        "nodes": 38,
+        "checks": 816,
+        "id": 4,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 48.593,
+          "encode_us": 128.412,
+          "nodes": 38,
+          "checks": 816
+        },
+        "verified": true
+      },
+      {
+        "us": 52.839,
+        "encode_us": 277.003,
+        "nodes": 26,
+        "checks": 859,
+        "id": 5,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 44.216,
+          "encode_us": 130.685,
+          "nodes": 26,
+          "checks": 859
+        },
+        "verified": true
+      },
+      {
+        "us": 64.476,
+        "encode_us": 136.113,
+        "nodes": 33,
+        "checks": 842,
+        "id": 6,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 45.789,
+          "encode_us": 128.762,
+          "nodes": 33,
+          "checks": 842
+        },
+        "verified": true
+      },
+      {
+        "us": 65.007,
+        "encode_us": 161.32,
+        "nodes": 39,
+        "checks": 1112,
+        "id": 7,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 54.1,
+          "encode_us": 129.474,
+          "nodes": 39,
+          "checks": 1112
+        },
+        "verified": true
+      },
+      {
+        "us": 51.807,
+        "encode_us": 133.82,
+        "nodes": 26,
+        "checks": 772,
+        "id": 8,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 43.695,
+          "encode_us": 132.067,
+          "nodes": 26,
+          "checks": 772
+        },
+        "verified": true
+      },
+      {
+        "us": 35.713,
+        "encode_us": 195.232,
+        "nodes": 4,
+        "checks": 535,
+        "id": 9,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 27.871,
+          "encode_us": 133.73,
+          "nodes": 4,
+          "checks": 535
+        },
+        "verified": true
+      }
+    ]
+  },
+  {
+    "family": "cobertura_exacta",
+    "n": 90,
+    "q": 2,
+    "base_rules": 45,
+    "groups": 14,
+    "prepare_us": 3417.441,
+    "payload_bytes": 856,
+    "queries": [
+      {
+        "us": 77.906,
+        "encode_us": 356.832,
+        "nodes": 3,
+        "checks": 280,
+        "id": 0,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 84.987,
+          "encode_us": 243.013,
+          "nodes": 4,
+          "checks": 395
+        },
+        "verified": true
+      },
+      {
+        "us": 72.879,
+        "encode_us": 251.536,
+        "nodes": 4,
+        "checks": 375,
+        "id": 1,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 60.871,
+          "encode_us": 184.445,
+          "nodes": 3,
+          "checks": 393
+        },
+        "verified": true
+      },
+      {
+        "us": 71.897,
+        "encode_us": 262.862,
+        "nodes": 6,
+        "checks": 343,
+        "id": 2,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 68.012,
+          "encode_us": 268.831,
+          "nodes": 6,
+          "checks": 419
+        },
+        "verified": true
+      },
+      {
+        "us": 59.549,
+        "encode_us": 242.001,
+        "nodes": 4,
+        "checks": 238,
+        "id": 3,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 64.146,
+          "encode_us": 198.146,
+          "nodes": 4,
+          "checks": 386
+        },
+        "verified": true
+      },
+      {
+        "us": 66.739,
+        "encode_us": 236.913,
+        "nodes": 5,
+        "checks": 321,
+        "id": 4,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 110.936,
+          "encode_us": 258.355,
+          "nodes": 3,
+          "checks": 448
+        },
+        "verified": true
+      },
+      {
+        "us": 94.652,
+        "encode_us": 304.284,
+        "nodes": 5,
+        "checks": 492,
+        "id": 5,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 82.644,
+          "encode_us": 212.577,
+          "nodes": 6,
+          "checks": 592
+        },
+        "verified": true
+      },
+      {
+        "us": 62.643,
+        "encode_us": 235.912,
+        "nodes": 2,
+        "checks": 232,
+        "id": 6,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 57.496,
+          "encode_us": 183.905,
+          "nodes": 2,
+          "checks": 326
+        },
+        "verified": true
+      },
+      {
+        "us": 85.708,
+        "encode_us": 248.441,
+        "nodes": 5,
+        "checks": 440,
+        "id": 7,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 69.404,
+          "encode_us": 184.585,
+          "nodes": 5,
+          "checks": 484
+        },
+        "verified": true
+      },
+      {
+        "us": 69.774,
+        "encode_us": 232.577,
+        "nodes": 6,
+        "checks": 358,
+        "id": 8,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 63.345,
+          "encode_us": 187.099,
+          "nodes": 6,
+          "checks": 413
+        },
+        "verified": true
+      },
+      {
+        "us": 35.412,
+        "encode_us": 380.968,
+        "nodes": 0,
+        "checks": 106,
+        "id": 9,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 36.795,
+          "encode_us": 212.657,
+          "nodes": 0,
+          "checks": 137
+        },
+        "verified": true
+      }
+    ]
+  },
+  {
+    "family": "cobertura_exacta",
+    "n": 120,
+    "q": 2,
+    "base_rules": 60,
+    "groups": 19,
+    "prepare_us": 3612.161,
+    "payload_bytes": 1160,
+    "queries": [
+      {
+        "us": 81.221,
+        "encode_us": 350.864,
+        "nodes": 2,
+        "checks": 247,
+        "id": 0,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 67.171,
+          "encode_us": 280.729,
+          "nodes": 2,
+          "checks": 328
+        },
+        "verified": true
+      },
+      {
+        "us": 149.493,
+        "encode_us": 370.393,
+        "nodes": 8,
+        "checks": 650,
+        "id": 1,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 98.817,
+          "encode_us": 295.461,
+          "nodes": 4,
+          "checks": 708
+        },
+        "verified": true
+      },
+      {
+        "us": 100.78,
+        "encode_us": 346.077,
+        "nodes": 5,
+        "checks": 524,
+        "id": 2,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 109.543,
+          "encode_us": 378.465,
+          "nodes": 6,
+          "checks": 787
+        },
+        "verified": true
+      },
+      {
+        "us": 84.035,
+        "encode_us": 336.983,
+        "nodes": 3,
+        "checks": 314,
+        "id": 3,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 89.213,
+          "encode_us": 282.942,
+          "nodes": 4,
+          "checks": 559
+        },
+        "verified": true
+      },
+      {
+        "us": 113.199,
+        "encode_us": 291.055,
+        "nodes": 5,
+        "checks": 494,
+        "id": 4,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 88.402,
+          "encode_us": 244.555,
+          "nodes": 4,
+          "checks": 610
+        },
+        "verified": true
+      },
+      {
+        "us": 101.671,
+        "encode_us": 299.847,
+        "nodes": 7,
+        "checks": 486,
+        "id": 5,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 113.369,
+          "encode_us": 241.831,
+          "nodes": 5,
+          "checks": 668
+        },
+        "verified": true
+      },
+      {
+        "us": 69.504,
+        "encode_us": 293.799,
+        "nodes": 2,
+        "checks": 289,
+        "id": 6,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 77.776,
+          "encode_us": 242.462,
+          "nodes": 4,
+          "checks": 463
+        },
+        "verified": true
+      },
+      {
+        "us": 109.814,
+        "encode_us": 439.787,
+        "nodes": 5,
+        "checks": 462,
+        "id": 7,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 95.683,
+          "encode_us": 272.476,
+          "nodes": 4,
+          "checks": 672
+        },
+        "verified": true
+      },
+      {
+        "us": 84.226,
+        "encode_us": 306.538,
+        "nodes": 4,
+        "checks": 461,
+        "id": 8,
+        "ans": 1,
+        "expected": 1,
+        "baseline_ans": 1,
+        "baseline": {
+          "us": 83.555,
+          "encode_us": 243.193,
+          "nodes": 4,
+          "checks": 585
+        },
+        "verified": true
+      },
+      {
+        "us": 44.387,
+        "encode_us": 328.08,
+        "nodes": 0,
+        "checks": 141,
+        "id": 9,
+        "ans": 0,
+        "expected": 0,
+        "baseline_ans": 0,
+        "baseline": {
+          "us": 65.618,
+          "encode_us": 271.575,
+          "nodes": 0,
+          "checks": 182
+        },
+        "verified": true
+      }
+    ]
+  }
+]

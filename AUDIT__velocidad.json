@@ -1,0 +1,552 @@
+[
+  {
+    "n": 128,
+    "queries": [
+      {
+        "direct_us": 1.993,
+        "prepared_us": 21.201,
+        "verify_us": 5.578
+      },
+      {
+        "direct_us": 1.773,
+        "prepared_us": 20.15,
+        "verify_us": 5.508
+      },
+      {
+        "direct_us": 2.003,
+        "prepared_us": 19.909,
+        "verify_us": 5.568
+      },
+      {
+        "direct_us": 1.943,
+        "prepared_us": 19.86,
+        "verify_us": 5.578
+      },
+      {
+        "direct_us": 2.123,
+        "prepared_us": 20.17,
+        "verify_us": 5.638
+      },
+      {
+        "direct_us": 2.133,
+        "prepared_us": 19.55,
+        "verify_us": 5.648
+      },
+      {
+        "direct_us": 2.273,
+        "prepared_us": 19.809,
+        "verify_us": 5.658
+      },
+      {
+        "direct_us": 1.682,
+        "prepared_us": 19.67,
+        "verify_us": 5.478
+      },
+      {
+        "direct_us": 1.782,
+        "prepared_us": 19.849,
+        "verify_us": 5.518
+      },
+      {
+        "direct_us": 1.792,
+        "prepared_us": 19.629,
+        "verify_us": 5.538
+      },
+      {
+        "direct_us": 1.943,
+        "prepared_us": 19.98,
+        "verify_us": 5.578
+      },
+      {
+        "direct_us": 1.543,
+        "prepared_us": 19.749,
+        "verify_us": 5.658
+      },
+      {
+        "direct_us": 1.553,
+        "prepared_us": 19.689,
+        "verify_us": 5.638
+      },
+      {
+        "direct_us": 2.304,
+        "prepared_us": 20.019,
+        "verify_us": 5.689
+      },
+      {
+        "direct_us": 1.662,
+        "prepared_us": 19.68,
+        "verify_us": 5.508
+      },
+      {
+        "direct_us": 1.743,
+        "prepared_us": 20.341,
+        "verify_us": 5.548
+      },
+      {
+        "direct_us": 1.822,
+        "prepared_us": 19.709,
+        "verify_us": 5.499
+      },
+      {
+        "direct_us": 1.893,
+        "prepared_us": 19.549,
+        "verify_us": 5.529
+      },
+      {
+        "direct_us": 2.053,
+        "prepared_us": 20.01,
+        "verify_us": 5.619
+      },
+      {
+        "direct_us": 2.034,
+        "prepared_us": 19.96,
+        "verify_us": 5.678
+      }
+    ],
+    "construction_seconds": 0.007453549000047133,
+    "preparation_seconds": 7.507199995870906e-05,
+    "direct_us": 1.9180000000000001,
+    "prepared_us": 19.8545,
+    "verify_us": 5.578
+  },
+  {
+    "n": 512,
+    "queries": [
+      {
+        "direct_us": 3.185,
+        "prepared_us": 86.81,
+        "verify_us": 19.709
+      },
+      {
+        "direct_us": 3.105,
+        "prepared_us": 87.811,
+        "verify_us": 19.98
+      },
+      {
+        "direct_us": 3.195,
+        "prepared_us": 85.868,
+        "verify_us": 19.85
+      },
+      {
+        "direct_us": 3.515,
+        "prepared_us": 89.403,
+        "verify_us": 19.769
+      },
+      {
+        "direct_us": 3.214,
+        "prepared_us": 87.471,
+        "verify_us": 19.8
+      },
+      {
+        "direct_us": 3.315,
+        "prepared_us": 86.83,
+        "verify_us": 19.849
+      },
+      {
+        "direct_us": 3.575,
+        "prepared_us": 88.212,
+        "verify_us": 19.99
+      },
+      {
+        "direct_us": 2.795,
+        "prepared_us": 84.797,
+        "verify_us": 19.55
+      },
+      {
+        "direct_us": 2.954,
+        "prepared_us": 86.539,
+        "verify_us": 19.379
+      },
+      {
+        "direct_us": 2.944,
+        "prepared_us": 86.048,
+        "verify_us": 19.76
+      },
+      {
+        "direct_us": 3.124,
+        "prepared_us": 87.28,
+        "verify_us": 19.91
+      },
+      {
+        "direct_us": 3.405,
+        "prepared_us": 89.433,
+        "verify_us": 19.85
+      },
+      {
+        "direct_us": 3.175,
+        "prepared_us": 87.06,
+        "verify_us": 19.94
+      },
+      {
+        "direct_us": 3.215,
+        "prepared_us": 87.771,
+        "verify_us": 19.9
+      },
+      {
+        "direct_us": 2.854,
+        "prepared_us": 83.244,
+        "verify_us": 19.749
+      },
+      {
+        "direct_us": 3.054,
+        "prepared_us": 88.262,
+        "verify_us": 19.73
+      },
+      {
+        "direct_us": 2.915,
+        "prepared_us": 85.288,
+        "verify_us": 19.499
+      },
+      {
+        "direct_us": 3.085,
+        "prepared_us": 86.81,
+        "verify_us": 19.8
+      },
+      {
+        "direct_us": 3.275,
+        "prepared_us": 87.029,
+        "verify_us": 19.88
+      },
+      {
+        "direct_us": 3.886,
+        "prepared_us": 90.215,
+        "verify_us": 20.09
+      }
+    ],
+    "construction_seconds": 0.10296702900006949,
+    "preparation_seconds": 0.00019126500001220847,
+    "direct_us": 3.1799999999999997,
+    "prepared_us": 87.0445,
+    "verify_us": 19.8245
+  },
+  {
+    "n": 2048,
+    "queries": [
+      {
+        "direct_us": 6.479,
+        "prepared_us": 399.657,
+        "verify_us": 75.323
+      },
+      {
+        "direct_us": 6.4,
+        "prepared_us": 374.369,
+        "verify_us": 74.712
+      },
+      {
+        "direct_us": 6.359,
+        "prepared_us": 378.164,
+        "verify_us": 75.933
+      },
+      {
+        "direct_us": 6.379,
+        "prepared_us": 373.077,
+        "verify_us": 75.553
+      },
+      {
+        "direct_us": 6.801,
+        "prepared_us": 384.244,
+        "verify_us": 75.292
+      },
+      {
+        "direct_us": 6.52,
+        "prepared_us": 385.756,
+        "verify_us": 74.751
+      },
+      {
+        "direct_us": 6.95,
+        "prepared_us": 374.349,
+        "verify_us": 75.252
+      },
+      {
+        "direct_us": 6.159,
+        "prepared_us": 368.811,
+        "verify_us": 74.581
+      },
+      {
+        "direct_us": 5.999,
+        "prepared_us": 369.923,
+        "verify_us": 75.032
+      },
+      {
+        "direct_us": 6.21,
+        "prepared_us": 386.297,
+        "verify_us": 74.701
+      },
+      {
+        "direct_us": 6.55,
+        "prepared_us": 371.265,
+        "verify_us": 74.942
+      },
+      {
+        "direct_us": 6.49,
+        "prepared_us": 384.104,
+        "verify_us": 74.822
+      },
+      {
+        "direct_us": 6.75,
+        "prepared_us": 373.768,
+        "verify_us": 74.902
+      },
+      {
+        "direct_us": 6.409,
+        "prepared_us": 372.125,
+        "verify_us": 75.142
+      },
+      {
+        "direct_us": 6.15,
+        "prepared_us": 380.588,
+        "verify_us": 74.912
+      },
+      {
+        "direct_us": 5.989,
+        "prepared_us": 370.313,
+        "verify_us": 75.122
+      },
+      {
+        "direct_us": 6.209,
+        "prepared_us": 374.639,
+        "verify_us": 74.942
+      },
+      {
+        "direct_us": 6.24,
+        "prepared_us": 378.035,
+        "verify_us": 75.192
+      },
+      {
+        "direct_us": 7.05,
+        "prepared_us": 374.93,
+        "verify_us": 75.163
+      },
+      {
+        "direct_us": 6.79,
+        "prepared_us": 380.358,
+        "verify_us": 75.443
+      }
+    ],
+    "construction_seconds": 0.029296971999997368,
+    "preparation_seconds": 0.0008868139999549385,
+    "direct_us": 6.4045000000000005,
+    "prepared_us": 374.7845,
+    "verify_us": 75.077
+  },
+  {
+    "n": 8192,
+    "queries": [
+      {
+        "direct_us": 16.785,
+        "prepared_us": 1561.981,
+        "verify_us": 311.855
+      },
+      {
+        "direct_us": 16.574,
+        "prepared_us": 1551.596,
+        "verify_us": 311.705
+      },
+      {
+        "direct_us": 16.805,
+        "prepared_us": 1550.114,
+        "verify_us": 327.188
+      },
+      {
+        "direct_us": 15.973,
+        "prepared_us": 1575.932,
+        "verify_us": 311.926
+      },
+      {
+        "direct_us": 17.115,
+        "prepared_us": 1556.312,
+        "verify_us": 323.874
+      },
+      {
+        "direct_us": 17.386,
+        "prepared_us": 1578.556,
+        "verify_us": 312.416
+      },
+      {
+        "direct_us": 18.037,
+        "prepared_us": 1580.009,
+        "verify_us": 326.897
+      },
+      {
+        "direct_us": 16.785,
+        "prepared_us": 1559.007,
+        "verify_us": 313.689
+      },
+      {
+        "direct_us": 17.156,
+        "prepared_us": 1586.578,
+        "verify_us": 312.527
+      },
+      {
+        "direct_us": 16.785,
+        "prepared_us": 1550.435,
+        "verify_us": 312.727
+      },
+      {
+        "direct_us": 17.936,
+        "prepared_us": 1620.769,
+        "verify_us": 329.101
+      },
+      {
+        "direct_us": 17.026,
+        "prepared_us": 1534.701,
+        "verify_us": 311.915
+      },
+      {
+        "direct_us": 17.446,
+        "prepared_us": 1614.059,
+        "verify_us": 328.81
+      },
+      {
+        "direct_us": 16.996,
+        "prepared_us": 1566.798,
+        "verify_us": 313.457
+      },
+      {
+        "direct_us": 16.725,
+        "prepared_us": 1590.885,
+        "verify_us": 312.316
+      },
+      {
+        "direct_us": 16.254,
+        "prepared_us": 1534.46,
+        "verify_us": 324.895
+      },
+      {
+        "direct_us": 17.586,
+        "prepared_us": 1538.085,
+        "verify_us": 325.105
+      },
+      {
+        "direct_us": 17.637,
+        "prepared_us": 1586.879,
+        "verify_us": 311.585
+      },
+      {
+        "direct_us": 17.216,
+        "prepared_us": 1575.692,
+        "verify_us": 312.296
+      },
+      {
+        "direct_us": 17.466,
+        "prepared_us": 1563.223,
+        "verify_us": 312.587
+      }
+    ],
+    "construction_seconds": 0.18852647800008526,
+    "preparation_seconds": 0.002578018000008342,
+    "direct_us": 17.0705,
+    "prepared_us": 1565.0104999999999,
+    "verify_us": 312.657
+  },
+  {
+    "n": 16384,
+    "queries": [
+      {
+        "direct_us": 32.728,
+        "prepared_us": 3143.562,
+        "verify_us": 599.505
+      },
+      {
+        "direct_us": 30.736,
+        "prepared_us": 3187.497,
+        "verify_us": 603.11
+      },
+      {
+        "direct_us": 31.126,
+        "prepared_us": 3126.847,
+        "verify_us": 599.504
+      },
+      {
+        "direct_us": 30.716,
+        "prepared_us": 3281.338,
+        "verify_us": 600.286
+      },
+      {
+        "direct_us": 32.809,
+        "prepared_us": 3169.14,
+        "verify_us": 592.014
+      },
+      {
+        "direct_us": 30.836,
+        "prepared_us": 3189.891,
+        "verify_us": 608.248
+      },
+      {
+        "direct_us": 29.354,
+        "prepared_us": 3194.909,
+        "verify_us": 604.162
+      },
+      {
+        "direct_us": 30.235,
+        "prepared_us": 3096.381,
+        "verify_us": 606.866
+      },
+      {
+        "direct_us": 30.425,
+        "prepared_us": 3254.438,
+        "verify_us": 603.461
+      },
+      {
+        "direct_us": 30.876,
+        "prepared_us": 3167.497,
+        "verify_us": 590.902
+      },
+      {
+        "direct_us": 29.504,
+        "prepared_us": 3170.662,
+        "verify_us": 603.391
+      },
+      {
+        "direct_us": 30.225,
+        "prepared_us": 3133.437,
+        "verify_us": 604.752
+      },
+      {
+        "direct_us": 30.896,
+        "prepared_us": 3247.367,
+        "verify_us": 589.64
+      },
+      {
+        "direct_us": 31.487,
+        "prepared_us": 3156.11,
+        "verify_us": 604.092
+      },
+      {
+        "direct_us": 30.145,
+        "prepared_us": 3074.067,
+        "verify_us": 592.034
+      },
+      {
+        "direct_us": 30.335,
+        "prepared_us": 3170.452,
+        "verify_us": 593.506
+      },
+      {
+        "direct_us": 31.296,
+        "prepared_us": 3160.767,
+        "verify_us": 606.395
+      },
+      {
+        "direct_us": 30.806,
+        "prepared_us": 3148.299,
+        "verify_us": 603.15
+      },
+      {
+        "direct_us": 30.816,
+        "prepared_us": 3124.834,
+        "verify_us": 594.577
+      },
+      {
+        "direct_us": 31.497,
+        "prepared_us": 3181.038,
+        "verify_us": 599.906
+      }
+    ],
+    "construction_seconds": 0.5376855560000422,
+    "preparation_seconds": 0.005556552999905762,
+    "direct_us": 30.811,
+    "prepared_us": 3168.3185,
+    "verify_us": 601.698
+  }
+]

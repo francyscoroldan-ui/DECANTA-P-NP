@@ -1,0 +1,5066 @@
+[
+  {
+    "bits": 32,
+    "id": 0,
+    "old": {
+      "solved": true,
+      "us": 122.724,
+      "square_tests": 66,
+      "distance_advanced": 508,
+      "wheel_residues": 2240,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 40927
+    },
+    "new": {
+      "solved": true,
+      "us": 24.216,
+      "square_tests": 66,
+      "distance_advanced": 508,
+      "wheel_residues": 64,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 40927
+    },
+    "verify_us": 0.006777200000000001
+  },
+  {
+    "bits": 32,
+    "id": 1,
+    "old": {
+      "solved": true,
+      "us": 281.891,
+      "square_tests": 67,
+      "distance_advanced": 553,
+      "wheel_residues": 6720,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 42509
+    },
+    "new": {
+      "solved": true,
+      "us": 2.053,
+      "square_tests": 67,
+      "distance_advanced": 553,
+      "wheel_residues": 192,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 42509
+    },
+    "verify_us": 0.0067741
+  },
+  {
+    "bits": 32,
+    "id": 2,
+    "old": {
+      "solved": true,
+      "us": 1.021,
+      "square_tests": 17,
+      "distance_advanced": 16,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 45389
+    },
+    "new": {
+      "solved": true,
+      "us": 0.821,
+      "square_tests": 17,
+      "distance_advanced": 16,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 45389
+    },
+    "verify_us": 0.0067731
+  },
+  {
+    "bits": 32,
+    "id": 3,
+    "old": {
+      "solved": true,
+      "us": 246.408,
+      "square_tests": 69,
+      "distance_advanced": 427,
+      "wheel_residues": 5760,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 48857
+    },
+    "new": {
+      "solved": true,
+      "us": 1.993,
+      "square_tests": 69,
+      "distance_advanced": 427,
+      "wheel_residues": 192,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 48857
+    },
+    "verify_us": 0.006771200000000001
+  },
+  {
+    "bits": 32,
+    "id": 4,
+    "old": {
+      "solved": true,
+      "us": 1.612,
+      "square_tests": 50,
+      "distance_advanced": 49,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 51679
+    },
+    "new": {
+      "solved": true,
+      "us": 1.272,
+      "square_tests": 50,
+      "distance_advanced": 49,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 51679
+    },
+    "verify_us": 0.007040600000000001
+  },
+  {
+    "bits": 32,
+    "id": 5,
+    "old": {
+      "solved": true,
+      "us": 469.29,
+      "square_tests": 66,
+      "distance_advanced": 217,
+      "wheel_residues": 10368,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 48883
+    },
+    "new": {
+      "solved": true,
+      "us": 1.813,
+      "square_tests": 66,
+      "distance_advanced": 217,
+      "wheel_residues": 288,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 48883
+    },
+    "verify_us": 0.0067721000000000005
+  },
+  {
+    "bits": 32,
+    "id": 6,
+    "old": {
+      "solved": true,
+      "us": 57.085,
+      "square_tests": 65,
+      "distance_advanced": 76,
+      "wheel_residues": 1440,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 53401
+    },
+    "new": {
+      "solved": true,
+      "us": 1.623,
+      "square_tests": 65,
+      "distance_advanced": 76,
+      "wheel_residues": 48,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 53401
+    },
+    "verify_us": 0.0067710999999999995
+  },
+  {
+    "bits": 32,
+    "id": 7,
+    "old": {
+      "solved": true,
+      "us": 265.847,
+      "square_tests": 69,
+      "distance_advanced": 854,
+      "wheel_residues": 6048,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 45361
+    },
+    "new": {
+      "solved": true,
+      "us": 2.104,
+      "square_tests": 69,
+      "distance_advanced": 854,
+      "wheel_residues": 144,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 45361
+    },
+    "verify_us": 0.0067710999999999995
+  },
+  {
+    "bits": 32,
+    "id": 8,
+    "old": {
+      "solved": true,
+      "us": 207.309,
+      "square_tests": 66,
+      "distance_advanced": 474,
+      "wheel_residues": 5040,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 44279
+    },
+    "new": {
+      "solved": true,
+      "us": 1.772,
+      "square_tests": 66,
+      "distance_advanced": 474,
+      "wheel_residues": 144,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 44279
+    },
+    "verify_us": 0.0070444999999999995
+  },
+  {
+    "bits": 32,
+    "id": 9,
+    "old": {
+      "solved": true,
+      "us": 0.782,
+      "square_tests": 10,
+      "distance_advanced": 9,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 62273
+    },
+    "new": {
+      "solved": true,
+      "us": 0.581,
+      "square_tests": 10,
+      "distance_advanced": 9,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 62273
+    },
+    "verify_us": 0.0079128
+  },
+  {
+    "bits": 32,
+    "id": 10,
+    "old": {
+      "solved": true,
+      "us": 1.041,
+      "square_tests": 37,
+      "distance_advanced": 36,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 52501
+    },
+    "new": {
+      "solved": true,
+      "us": 0.962,
+      "square_tests": 37,
+      "distance_advanced": 36,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 52501
+    },
+    "verify_us": 0.0067691
+  },
+  {
+    "bits": 32,
+    "id": 11,
+    "old": {
+      "solved": true,
+      "us": 0.922,
+      "square_tests": 23,
+      "distance_advanced": 22,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 54721
+    },
+    "new": {
+      "solved": true,
+      "us": 0.671,
+      "square_tests": 23,
+      "distance_advanced": 22,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 54721
+    },
+    "verify_us": 0.006770099999999999
+  },
+  {
+    "bits": 48,
+    "id": 0,
+    "old": {
+      "solved": true,
+      "us": 1465.387,
+      "square_tests": 1009,
+      "distance_advanced": 65505,
+      "wheel_residues": 13824,
+      "rho_steps": 12414,
+      "route": 3,
+      "factor": 10761161
+    },
+    "new": {
+      "solved": true,
+      "us": 947.134,
+      "square_tests": 1009,
+      "distance_advanced": 65505,
+      "wheel_residues": 384,
+      "rho_steps": 12414,
+      "route": 3,
+      "factor": 10761161
+    },
+    "verify_us": 0.007046500000000001
+  },
+  {
+    "bits": 48,
+    "id": 1,
+    "old": {
+      "solved": true,
+      "us": 568.398,
+      "square_tests": 220,
+      "distance_advanced": 65525,
+      "wheel_residues": 2304,
+      "rho_steps": 3966,
+      "route": 3,
+      "factor": 12669463
+    },
+    "new": {
+      "solved": true,
+      "us": 487.137,
+      "square_tests": 220,
+      "distance_advanced": 65525,
+      "wheel_residues": 64,
+      "rho_steps": 3966,
+      "route": 3,
+      "factor": 12669463
+    },
+    "verify_us": 0.0070435
+  },
+  {
+    "bits": 48,
+    "id": 2,
+    "old": {
+      "solved": true,
+      "us": 662.699,
+      "square_tests": 524,
+      "distance_advanced": 65364,
+      "wheel_residues": 6720,
+      "rho_steps": 1790,
+      "route": 3,
+      "factor": 14240099
+    },
+    "new": {
+      "solved": true,
+      "us": 414.018,
+      "square_tests": 524,
+      "distance_advanced": 65364,
+      "wheel_residues": 192,
+      "rho_steps": 1790,
+      "route": 3,
+      "factor": 14240099
+    },
+    "verify_us": 0.0086259
+  },
+  {
+    "bits": 48,
+    "id": 3,
+    "old": {
+      "solved": true,
+      "us": 299.097,
+      "square_tests": 271,
+      "distance_advanced": 28841,
+      "wheel_residues": 6912,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 12395389
+    },
+    "new": {
+      "solved": true,
+      "us": 17.056,
+      "square_tests": 271,
+      "distance_advanced": 28841,
+      "wheel_residues": 192,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 12395389
+    },
+    "verify_us": 0.0070435
+  },
+  {
+    "bits": 48,
+    "id": 4,
+    "old": {
+      "solved": true,
+      "us": 1046.482,
+      "square_tests": 1003,
+      "distance_advanced": 65534,
+      "wheel_residues": 13824,
+      "rho_steps": 1662,
+      "route": 3,
+      "factor": 16510903
+    },
+    "new": {
+      "solved": true,
+      "us": 430.873,
+      "square_tests": 1003,
+      "distance_advanced": 65534,
+      "wheel_residues": 384,
+      "rho_steps": 1662,
+      "route": 3,
+      "factor": 16510903
+    },
+    "verify_us": 0.0067731
+  },
+  {
+    "bits": 48,
+    "id": 5,
+    "old": {
+      "solved": true,
+      "us": 594.868,
+      "square_tests": 262,
+      "distance_advanced": 65044,
+      "wheel_residues": 2880,
+      "rho_steps": 3710,
+      "route": 3,
+      "factor": 9865363
+    },
+    "new": {
+      "solved": true,
+      "us": 484.233,
+      "square_tests": 262,
+      "distance_advanced": 65044,
+      "wheel_residues": 96,
+      "rho_steps": 3710,
+      "route": 3,
+      "factor": 9865363
+    },
+    "verify_us": 0.006771200000000001
+  },
+  {
+    "bits": 48,
+    "id": 6,
+    "old": {
+      "solved": true,
+      "us": 911.64,
+      "square_tests": 520,
+      "distance_advanced": 65490,
+      "wheel_residues": 6720,
+      "rho_steps": 6654,
+      "route": 3,
+      "factor": 12448181
+    },
+    "new": {
+      "solved": true,
+      "us": 612.945,
+      "square_tests": 520,
+      "distance_advanced": 65490,
+      "wheel_residues": 192,
+      "rho_steps": 6654,
+      "route": 3,
+      "factor": 12448181
+    },
+    "verify_us": 0.0070425
+  },
+  {
+    "bits": 48,
+    "id": 7,
+    "old": {
+      "solved": true,
+      "us": 129.734,
+      "square_tests": 66,
+      "distance_advanced": 620,
+      "wheel_residues": 3024,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 15049211
+    },
+    "new": {
+      "solved": true,
+      "us": 1.853,
+      "square_tests": 66,
+      "distance_advanced": 620,
+      "wheel_residues": 72,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 15049211
+    },
+    "verify_us": 0.008057
+  },
+  {
+    "bits": 48,
+    "id": 8,
+    "old": {
+      "solved": true,
+      "us": 1123.677,
+      "square_tests": 883,
+      "distance_advanced": 65491,
+      "wheel_residues": 12096,
+      "rho_steps": 6526,
+      "route": 3,
+      "factor": 14088409
+    },
+    "new": {
+      "solved": true,
+      "us": 639.645,
+      "square_tests": 883,
+      "distance_advanced": 65491,
+      "wheel_residues": 288,
+      "rho_steps": 6526,
+      "route": 3,
+      "factor": 14088409
+    },
+    "verify_us": 0.0067710999999999995
+  },
+  {
+    "bits": 48,
+    "id": 9,
+    "old": {
+      "solved": true,
+      "us": 263.703,
+      "square_tests": 106,
+      "distance_advanced": 6544,
+      "wheel_residues": 6048,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 15767963
+    },
+    "new": {
+      "solved": true,
+      "us": 4.747,
+      "square_tests": 106,
+      "distance_advanced": 6544,
+      "wheel_residues": 144,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 15767963
+    },
+    "verify_us": 0.0067710999999999995
+  },
+  {
+    "bits": 48,
+    "id": 10,
+    "old": {
+      "solved": true,
+      "us": 0.371,
+      "square_tests": 1,
+      "distance_advanced": 0,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 2,
+      "factor": 11878927
+    },
+    "new": {
+      "solved": true,
+      "us": 0.291,
+      "square_tests": 1,
+      "distance_advanced": 0,
+      "wheel_residues": 0,
+      "rho_steps": 0,
+      "route": 4,
+      "factor": 11878927
+    },
+    "verify_us": 0.0067710999999999995
+  },
+  {
+    "bits": 48,
+    "id": 11,
+    "old": {
+      "solved": true,
+      "us": 1078.981,
+      "square_tests": 415,
+      "distance_advanced": 65091,
+      "wheel_residues": 5184,
+      "rho_steps": 12798,
+      "route": 3,
+      "factor": 11828407
+    },
+    "new": {
+      "solved": true,
+      "us": 887.475,
+      "square_tests": 415,
+      "distance_advanced": 65091,
+      "wheel_residues": 144,
+      "rho_steps": 12798,
+      "route": 3,
+      "factor": 11828407
+    },
+    "verify_us": 0.0067721000000000005
+  },
+  {
+    "bits": 64,
+    "id": 0,
+    "old": {
+      "solved": true,
+      "us": 5693.617,
+      "square_tests": 856,
+      "distance_advanced": 65519,
+      "wheel_residues": 11520,
+      "rho_steps": 105982,
+      "route": 3,
+      "factor": 3321996761
+    },
+    "new": {
+      "solved": true,
+      "us": 5222.114,
+      "square_tests": 856,
+      "distance_advanced": 65519,
+      "wheel_residues": 384,
+      "rho_steps": 105982,
+      "route": 3,
+      "factor": 3321996761
+    },
+    "verify_us": 0.0067731
+  },
+  {
+    "bits": 64,
+    "id": 1,
+    "old": {
+      "solved": true,
+      "us": 2595.705,
+      "square_tests": 301,
+      "distance_advanced": 65455,
+      "wheel_residues": 3456,
+      "rho_steps": 49406,
+      "route": 3,
+      "factor": 3502056827
+    },
+    "new": {
+      "solved": true,
+      "us": 2450.077,
+      "square_tests": 301,
+      "distance_advanced": 65455,
+      "wheel_residues": 96,
+      "rho_steps": 49406,
+      "route": 3,
+      "factor": 3502056827
+    },
+    "verify_us": 0.006771200000000001
+  },
+  {
+    "bits": 64,
+    "id": 2,
+    "old": {
+      "solved": true,
+      "us": 3825.5,
+      "square_tests": 675,
+      "distance_advanced": 65471,
+      "wheel_residues": 8960,
+      "rho_steps": 63102,
+      "route": 3,
+      "factor": 3355206271
+    },
+    "new": {
+      "solved": true,
+      "us": 3272.715,
+      "square_tests": 675,
+      "distance_advanced": 65471,
+      "wheel_residues": 256,
+      "rho_steps": 63102,
+      "route": 3,
+      "factor": 3355206271
+    },
+    "verify_us": 0.0067762000000000005
+  },
+  {
+    "bits": 64,
+    "id": 3,
+    "old": {
+      "solved": true,
+      "us": 3147.238,
+      "square_tests": 218,
+      "distance_advanced": 65236,
+      "wheel_residues": 2240,
+      "rho_steps": 59774,
+      "route": 3,
+      "factor": 3505589917
+    },
+    "new": {
+      "solved": true,
+      "us": 3048.53,
+      "square_tests": 218,
+      "distance_advanced": 65236,
+      "wheel_residues": 64,
+      "rho_steps": 59774,
+      "route": 3,
+      "factor": 3505589917
+    },
+    "verify_us": 0.0067731
+  },
+  {
+    "bits": 64,
+    "id": 4,
+    "old": {
+      "solved": true,
+      "us": 2866.639,
+      "square_tests": 321,
+      "distance_advanced": 65310,
+      "wheel_residues": 3840,
+      "rho_steps": 49534,
+      "route": 3,
+      "factor": 3921471401
+    },
+    "new": {
+      "solved": true,
+      "us": 2411.559,
+      "square_tests": 321,
+      "distance_advanced": 65310,
+      "wheel_residues": 128,
+      "rho_steps": 49534,
+      "route": 3,
+      "factor": 3921471401
+    },
+    "verify_us": 0.0070476
+  },
+  {
+    "bits": 64,
+    "id": 5,
+    "old": {
+      "solved": true,
+      "us": 5331.136,
+      "square_tests": 356,
+      "distance_advanced": 65283,
+      "wheel_residues": 4320,
+      "rho_steps": 104190,
+      "route": 3,
+      "factor": 2923195073
+    },
+    "new": {
+      "solved": true,
+      "us": 5008.154,
+      "square_tests": 356,
+      "distance_advanced": 65283,
+      "wheel_residues": 144,
+      "rho_steps": 104190,
+      "route": 3,
+      "factor": 2923195073
+    },
+    "verify_us": 0.0067710999999999995
+  },
+  {
+    "bits": 64,
+    "id": 6,
+    "old": {
+      "solved": true,
+      "us": 4703.61,
+      "square_tests": 211,
+      "distance_advanced": 65083,
+      "wheel_residues": 2160,
+      "rho_steps": 103038,
+      "route": 3,
+      "factor": 2504661619
+    },
+    "new": {
+      "solved": true,
+      "us": 4610.572,
+      "square_tests": 211,
+      "distance_advanced": 65083,
+      "wheel_residues": 72,
+      "rho_steps": 103038,
+      "route": 3,
+      "factor": 2504661619
+    },
+    "verify_us": 0.010997400000000001
+  },
+  {
+    "bits": 64,
+    "id": 7,
+    "old": {
+      "solved": true,
+      "us": 2978.495,
+      "square_tests": 215,
+      "distance_advanced": 65124,
+      "wheel_residues": 2304,
+      "rho_steps": 56062,
+      "route": 3,
+      "factor": 3766717177
+    },
+    "new": {
+      "solved": true,
+      "us": 2836.073,
+      "square_tests": 215,
+      "distance_advanced": 65124,
+      "wheel_residues": 64,
+      "rho_steps": 56062,
+      "route": 3,
+      "factor": 3766717177
+    },
+    "verify_us": 0.008174200000000001
+  },
+  {
+    "bits": 64,
+    "id": 8,
+    "old": {
+      "solved": true,
+      "us": 6033.805,
+      "square_tests": 982,
+      "distance_advanced": 65367,
+      "wheel_residues": 13440,
+      "rho_steps": 109182,
+      "route": 3,
+      "factor": 2695280983
+    },
+    "new": {
+      "solved": true,
+      "us": 5424.466,
+      "square_tests": 982,
+      "distance_advanced": 65367,
+      "wheel_residues": 384,
+      "rho_steps": 109182,
+      "route": 3,
+      "factor": 2695280983
+    },
+    "verify_us": 0.0067741
+  },
+  {
+    "bits": 64,
+    "id": 9,
+    "old": {
+      "solved": true,
+      "us": 3728.796,
+      "square_tests": 770,
+      "distance_advanced": 65517,
+      "wheel_residues": 10368,
+      "rho_steps": 59006,
+      "route": 3,
+      "factor": 3990571997
+    },
+    "new": {
+      "solved": true,
+      "us": 3302.299,
+      "square_tests": 770,
+      "distance_advanced": 65517,
+      "wheel_residues": 288,
+      "rho_steps": 59006,
+      "route": 3,
+      "factor": 3990571997
+    },
+    "verify_us": 0.0067731
+  },
+  {
+    "bits": 64,
+    "id": 10,
+    "old": {
+      "solved": true,
+      "us": 5239.86,
+      "square_tests": 1004,
+      "distance_advanced": 65521,
+      "wheel_residues": 13824,
+      "rho_steps": 99070,
+      "route": 3,
+      "factor": 3787403177
+    },
+    "new": {
+      "solved": true,
+      "us": 4654.877,
+      "square_tests": 1004,
+      "distance_advanced": 65521,
+      "wheel_residues": 384,
+      "rho_steps": 99070,
+      "route": 3,
+      "factor": 3787403177
+    },
+    "verify_us": 0.0067741
+  },
+  {
+    "bits": 64,
+    "id": 11,
+    "old": {
+      "solved": true,
+      "us": 9240.702,
+      "square_tests": 216,
+      "distance_advanced": 65455,
+      "wheel_residues": 2240,
+      "rho_steps": 207358,
+      "route": 3,
+      "factor": 3251171899
+    },
+    "new": {
+      "solved": true,
+      "us": 9223.526,
+      "square_tests": 216,
+      "distance_advanced": 65455,
+      "wheel_residues": 64,
+      "rho_steps": 207358,
+      "route": 3,
+      "factor": 3251171899
+    },
+    "verify_us": 0.009290900000000001
+  },
+  {
+    "bits": 80,
+    "id": 0,
+    "old": {
+      "solved": true,
+      "us": 24788.968,
+      "square_tests": 300,
+      "distance_advanced": 65367,
+      "wheel_residues": 3360,
+      "rho_steps": 405886,
+      "route": 3,
+      "factor": 780282198167
+    },
+    "new": {
+      "solved": true,
+      "us": 25274.542,
+      "square_tests": 300,
+      "distance_advanced": 65367,
+      "wheel_residues": 96,
+      "rho_steps": 405886,
+      "route": 3,
+      "factor": 780282198167
+    },
+    "verify_us": 0.0076434
+  },
+  {
+    "bits": 80,
+    "id": 1,
+    "old": {
+      "solved": true,
+      "us": 196816.092,
+      "square_tests": 328,
+      "distance_advanced": 65329,
+      "wheel_residues": 4032,
+      "rho_steps": 3155070,
+      "route": 3,
+      "factor": 738909024703
+    },
+    "new": {
+      "solved": true,
+      "us": 194739.214,
+      "square_tests": 328,
+      "distance_advanced": 65329,
+      "wheel_residues": 96,
+      "rho_steps": 3155070,
+      "route": 3,
+      "factor": 738909024703
+    },
+    "verify_us": 0.007592300000000001
+  },
+  {
+    "bits": 80,
+    "id": 2,
+    "old": {
+      "solved": true,
+      "us": 96778.574,
+      "square_tests": 980,
+      "distance_advanced": 65337,
+      "wheel_residues": 13440,
+      "rho_steps": 1577854,
+      "route": 3,
+      "factor": 697335065039
+    },
+    "new": {
+      "solved": true,
+      "us": 95619.11,
+      "square_tests": 980,
+      "distance_advanced": 65337,
+      "wheel_residues": 384,
+      "rho_steps": 1577854,
+      "route": 3,
+      "factor": 697335065039
+    },
+    "verify_us": 0.0093489
+  },
+  {
+    "bits": 80,
+    "id": 3,
+    "old": {
+      "solved": true,
+      "us": 49719.788,
+      "square_tests": 673,
+      "distance_advanced": 65517,
+      "wheel_residues": 8960,
+      "rho_steps": 796414,
+      "route": 3,
+      "factor": 1034317993979
+    },
+    "new": {
+      "solved": true,
+      "us": 48498.302,
+      "square_tests": 673,
+      "distance_advanced": 65517,
+      "wheel_residues": 256,
+      "rho_steps": 796414,
+      "route": 3,
+      "factor": 1034317993979
+    },
+    "verify_us": 0.0075904
+  },
+  {
+    "bits": 80,
+    "id": 4,
+    "old": {
+      "solved": true,
+      "us": 112537.715,
+      "square_tests": 243,
+      "distance_advanced": 65498,
+      "wheel_residues": 2592,
+      "rho_steps": 1736318,
+      "route": 3,
+      "factor": 861647176253
+    },
+    "new": {
+      "solved": true,
+      "us": 112037.445,
+      "square_tests": 243,
+      "distance_advanced": 65498,
+      "wheel_residues": 72,
+      "rho_steps": 1736318,
+      "route": 3,
+      "factor": 861647176253
+    },
+    "verify_us": 0.007592300000000001
+  },
+  {
+    "bits": 80,
+    "id": 5,
+    "old": {
+      "solved": true,
+      "us": 208358.639,
+      "square_tests": 749,
+      "distance_advanced": 65502,
+      "wheel_residues": 10080,
+      "rho_steps": 3290622,
+      "route": 3,
+      "factor": 800030938991
+    },
+    "new": {
+      "solved": true,
+      "us": 204091.383,
+      "square_tests": 749,
+      "distance_advanced": 65502,
+      "wheel_residues": 288,
+      "rho_steps": 3290622,
+      "route": 3,
+      "factor": 800030938991
+    },
+    "verify_us": 0.0076044
+  },
+  {
+    "bits": 80,
+    "id": 6,
+    "old": {
+      "solved": true,
+      "us": 32464.183,
+      "square_tests": 341,
+      "distance_advanced": 65487,
+      "wheel_residues": 4032,
+      "rho_steps": 474878,
+      "route": 3,
+      "factor": 864586175821
+    },
+    "new": {
+      "solved": true,
+      "us": 31271.642,
+      "square_tests": 341,
+      "distance_advanced": 65487,
+      "wheel_residues": 96,
+      "rho_steps": 474878,
+      "route": 3,
+      "factor": 864586175821
+    },
+    "verify_us": 0.007592300000000001
+  },
+  {
+    "bits": 80,
+    "id": 7,
+    "old": {
+      "solved": true,
+      "us": 121278.931,
+      "square_tests": 844,
+      "distance_advanced": 65489,
+      "wheel_residues": 11520,
+      "rho_steps": 1874046,
+      "route": 3,
+      "factor": 764220674167
+    },
+    "new": {
+      "solved": true,
+      "us": 121844.841,
+      "square_tests": 844,
+      "distance_advanced": 65489,
+      "wheel_residues": 384,
+      "rho_steps": 1874046,
+      "route": 3,
+      "factor": 764220674167
+    },
+    "verify_us": 0.0097806
+  },
+  {
+    "bits": 80,
+    "id": 8,
+    "old": {
+      "solved": true,
+      "us": 52079.549,
+      "square_tests": 304,
+      "distance_advanced": 65072,
+      "wheel_residues": 3456,
+      "rho_steps": 838398,
+      "route": 3,
+      "factor": 1020192558029
+    },
+    "new": {
+      "solved": true,
+      "us": 52488.588,
+      "square_tests": 304,
+      "distance_advanced": 65072,
+      "wheel_residues": 96,
+      "rho_steps": 838398,
+      "route": 3,
+      "factor": 1020192558029
+    },
+    "verify_us": 0.007587300000000001
+  },
+  {
+    "bits": 80,
+    "id": 9,
+    "old": {
+      "solved": true,
+      "us": 192545.689,
+      "square_tests": 613,
+      "distance_advanced": 65217,
+      "wheel_residues": 8064,
+      "rho_steps": 3167870,
+      "route": 3,
+      "factor": 1072429106101
+    },
+    "new": {
+      "solved": true,
+      "us": 191266.643,
+      "square_tests": 613,
+      "distance_advanced": 65217,
+      "wheel_residues": 192,
+      "rho_steps": 3167870,
+      "route": 3,
+      "factor": 1072429106101
+    },
+    "verify_us": 0.007593300000000001
+  },
+  {
+    "bits": 80,
+    "id": 10,
+    "old": {
+      "solved": true,
+      "us": 137142.118,
+      "square_tests": 537,
+      "distance_advanced": 65495,
+      "wheel_residues": 6912,
+      "rho_steps": 2035198,
+      "route": 3,
+      "factor": 680372738527
+    },
+    "new": {
+      "solved": true,
+      "us": 135895.662,
+      "square_tests": 537,
+      "distance_advanced": 65495,
+      "wheel_residues": 192,
+      "rho_steps": 2035198,
+      "route": 3,
+      "factor": 680372738527
+    },
+    "verify_us": 0.0073199
+  },
+  {
+    "bits": 80,
+    "id": 11,
+    "old": {
+      "solved": true,
+      "us": 51861.985,
+      "square_tests": 340,
+      "distance_advanced": 65426,
+      "wheel_residues": 4032,
+      "rho_steps": 828926,
+      "route": 3,
+      "factor": 700186539029
+    },
+    "new": {
+      "solved": true,
+      "us": 50755.422,
+      "square_tests": 340,
+      "distance_advanced": 65426,
+      "wheel_residues": 96,
+      "rho_steps": 828926,
+      "route": 3,
+      "factor": 700186539029
+    },
+    "verify_us": 0.0076044
+  },
+  {
+    "bits": 96,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250023.085,
+      "square_tests": 246,
+      "distance_advanced": 65372,
+      "wheel_residues": 2688,
+      "rho_steps": 3782656,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250021.953,
+      "square_tests": 246,
+      "distance_advanced": 65372,
+      "wheel_residues": 64,
+      "rho_steps": 3816704,
+      "route": 3
+    },
+    "verify_us": 0.007592300000000001
+  },
+  {
+    "bits": 96,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250397.033,
+      "square_tests": 587,
+      "distance_advanced": 65408,
+      "wheel_residues": 7680,
+      "rho_steps": 3692032,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250023.796,
+      "square_tests": 587,
+      "distance_advanced": 65408,
+      "wheel_residues": 256,
+      "rho_steps": 3782144,
+      "route": 3
+    },
+    "verify_us": 0.007071599999999999
+  },
+  {
+    "bits": 96,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250014.251,
+      "square_tests": 796,
+      "distance_advanced": 65529,
+      "wheel_residues": 10752,
+      "rho_steps": 3773696,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250016.465,
+      "square_tests": 796,
+      "distance_advanced": 65529,
+      "wheel_residues": 256,
+      "rho_steps": 3776768,
+      "route": 3
+    },
+    "verify_us": 0.007593300000000001
+  },
+  {
+    "bits": 96,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250012.89,
+      "square_tests": 217,
+      "distance_advanced": 65397,
+      "wheel_residues": 2240,
+      "rho_steps": 3827712,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250026.736,
+      "square_tests": 217,
+      "distance_advanced": 65397,
+      "wheel_residues": 64,
+      "rho_steps": 3824896,
+      "route": 3
+    },
+    "verify_us": 0.0075944
+  },
+  {
+    "bits": 96,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250023.274,
+      "square_tests": 364,
+      "distance_advanced": 65301,
+      "wheel_residues": 4480,
+      "rho_steps": 3737600,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250012.21,
+      "square_tests": 364,
+      "distance_advanced": 65301,
+      "wheel_residues": 128,
+      "rho_steps": 3804928,
+      "route": 3
+    },
+    "verify_us": 0.0075934
+  },
+  {
+    "bits": 96,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250028.287,
+      "square_tests": 342,
+      "distance_advanced": 65507,
+      "wheel_residues": 4032,
+      "rho_steps": 3801856,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250013.741,
+      "square_tests": 342,
+      "distance_advanced": 65507,
+      "wheel_residues": 96,
+      "rho_steps": 3811072,
+      "route": 3
+    },
+    "verify_us": 0.0090025
+  },
+  {
+    "bits": 96,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250022.624,
+      "square_tests": 888,
+      "distance_advanced": 65526,
+      "wheel_residues": 12096,
+      "rho_steps": 3764992,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250026.35,
+      "square_tests": 888,
+      "distance_advanced": 65526,
+      "wheel_residues": 288,
+      "rho_steps": 3731712,
+      "route": 3
+    },
+    "verify_us": 0.007606399999999999
+  },
+  {
+    "bits": 96,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250016.935,
+      "square_tests": 536,
+      "distance_advanced": 65337,
+      "wheel_residues": 6912,
+      "rho_steps": 3760384,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250013.16,
+      "square_tests": 536,
+      "distance_advanced": 65337,
+      "wheel_residues": 192,
+      "rho_steps": 3760384,
+      "route": 3
+    },
+    "verify_us": 0.007324
+  },
+  {
+    "bits": 96,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250020.862,
+      "square_tests": 416,
+      "distance_advanced": 65379,
+      "wheel_residues": 5184,
+      "rho_steps": 3825664,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250024.417,
+      "square_tests": 416,
+      "distance_advanced": 65379,
+      "wheel_residues": 144,
+      "rho_steps": 3770880,
+      "route": 3
+    },
+    "verify_us": 0.0076084
+  },
+  {
+    "bits": 96,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250237.324,
+      "square_tests": 848,
+      "distance_advanced": 65388,
+      "wheel_residues": 11520,
+      "rho_steps": 3708672,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250018.188,
+      "square_tests": 848,
+      "distance_advanced": 65388,
+      "wheel_residues": 384,
+      "rho_steps": 3798784,
+      "route": 3
+    },
+    "verify_us": 0.0076284000000000005
+  },
+  {
+    "bits": 96,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250029.664,
+      "square_tests": 334,
+      "distance_advanced": 65503,
+      "wheel_residues": 4032,
+      "rho_steps": 3820032,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250020.331,
+      "square_tests": 334,
+      "distance_advanced": 65503,
+      "wheel_residues": 96,
+      "rho_steps": 3792896,
+      "route": 3
+    },
+    "verify_us": 0.0083415
+  },
+  {
+    "bits": 96,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250016.714,
+      "square_tests": 264,
+      "distance_advanced": 65202,
+      "wheel_residues": 2880,
+      "rho_steps": 3727104,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250021.032,
+      "square_tests": 264,
+      "distance_advanced": 65202,
+      "wheel_residues": 96,
+      "rho_steps": 3670784,
+      "route": 3
+    },
+    "verify_us": 0.0073230000000000005
+  },
+  {
+    "bits": 112,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250013.909,
+      "square_tests": 409,
+      "distance_advanced": 65509,
+      "wheel_residues": 5040,
+      "rho_steps": 3808000,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250021.172,
+      "square_tests": 409,
+      "distance_advanced": 65509,
+      "wheel_residues": 144,
+      "rho_steps": 3779840,
+      "route": 3
+    },
+    "verify_us": 0.007593300000000001
+  },
+  {
+    "bits": 112,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250007.217,
+      "square_tests": 857,
+      "distance_advanced": 65290,
+      "wheel_residues": 11520,
+      "rho_steps": 3711488,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250021.553,
+      "square_tests": 857,
+      "distance_advanced": 65290,
+      "wheel_residues": 384,
+      "rho_steps": 3474176,
+      "route": 3
+    },
+    "verify_us": 0.007593300000000001
+  },
+  {
+    "bits": 112,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250009.841,
+      "square_tests": 259,
+      "distance_advanced": 65376,
+      "wheel_residues": 2880,
+      "rho_steps": 3751424,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250014.092,
+      "square_tests": 259,
+      "distance_advanced": 65376,
+      "wheel_residues": 96,
+      "rho_steps": 3651328,
+      "route": 3
+    },
+    "verify_us": 0.007593300000000001
+  },
+  {
+    "bits": 112,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250024.022,
+      "square_tests": 217,
+      "distance_advanced": 65206,
+      "wheel_residues": 2304,
+      "rho_steps": 3780608,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250025.227,
+      "square_tests": 217,
+      "distance_advanced": 65206,
+      "wheel_residues": 64,
+      "rho_steps": 3777280,
+      "route": 3
+    },
+    "verify_us": 0.007368
+  },
+  {
+    "bits": 112,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250017.889,
+      "square_tests": 158,
+      "distance_advanced": 65362,
+      "wheel_residues": 1440,
+      "rho_steps": 3808768,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250027.7,
+      "square_tests": 158,
+      "distance_advanced": 65362,
+      "wheel_residues": 48,
+      "rho_steps": 3804160,
+      "route": 3
+    },
+    "verify_us": 0.007593300000000001
+  },
+  {
+    "bits": 112,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250319.799,
+      "square_tests": 220,
+      "distance_advanced": 65088,
+      "wheel_residues": 2304,
+      "rho_steps": 3698688,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250021.621,
+      "square_tests": 220,
+      "distance_advanced": 65088,
+      "wheel_residues": 64,
+      "rho_steps": 3696384,
+      "route": 3
+    },
+    "verify_us": 0.00733
+  },
+  {
+    "bits": 112,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250020.071,
+      "square_tests": 339,
+      "distance_advanced": 65536,
+      "wheel_residues": 4032,
+      "rho_steps": 3779840,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250010.715,
+      "square_tests": 339,
+      "distance_advanced": 65536,
+      "wheel_residues": 96,
+      "rho_steps": 3736832,
+      "route": 3
+    },
+    "verify_us": 0.0073239
+  },
+  {
+    "bits": 112,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250008.275,
+      "square_tests": 429,
+      "distance_advanced": 65440,
+      "wheel_residues": 5376,
+      "rho_steps": 3766016,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250023.083,
+      "square_tests": 429,
+      "distance_advanced": 65440,
+      "wheel_residues": 128,
+      "rho_steps": 3726592,
+      "route": 3
+    },
+    "verify_us": 0.007593300000000001
+  },
+  {
+    "bits": 112,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250022.596,
+      "square_tests": 193,
+      "distance_advanced": 64787,
+      "wheel_residues": 1920,
+      "rho_steps": 3782656,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250018.135,
+      "square_tests": 193,
+      "distance_advanced": 64787,
+      "wheel_residues": 64,
+      "rho_steps": 3749120,
+      "route": 3
+    },
+    "verify_us": 0.007324
+  },
+  {
+    "bits": 112,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250013.362,
+      "square_tests": 980,
+      "distance_advanced": 65465,
+      "wheel_residues": 13440,
+      "rho_steps": 3727360,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250028.361,
+      "square_tests": 980,
+      "distance_advanced": 65465,
+      "wheel_residues": 384,
+      "rho_steps": 3237632,
+      "route": 3
+    },
+    "verify_us": 0.007592400000000001
+  },
+  {
+    "bits": 112,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250019.201,
+      "square_tests": 324,
+      "distance_advanced": 65264,
+      "wheel_residues": 3840,
+      "rho_steps": 3748608,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250006.488,
+      "square_tests": 324,
+      "distance_advanced": 65264,
+      "wheel_residues": 128,
+      "rho_steps": 3732992,
+      "route": 3
+    },
+    "verify_us": 0.0073229
+  },
+  {
+    "bits": 112,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250025.961,
+      "square_tests": 202,
+      "distance_advanced": 64957,
+      "wheel_residues": 2016,
+      "rho_steps": 3795712,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250018.605,
+      "square_tests": 202,
+      "distance_advanced": 64957,
+      "wheel_residues": 48,
+      "rho_steps": 3788288,
+      "route": 3
+    },
+    "verify_us": 0.0073339
+  },
+  {
+    "bits": 128,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250027.057,
+      "square_tests": 345,
+      "distance_advanced": 65231,
+      "wheel_residues": 4032,
+      "rho_steps": 3347456,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250017.565,
+      "square_tests": 345,
+      "distance_advanced": 65231,
+      "wheel_residues": 96,
+      "rho_steps": 3421696,
+      "route": 3
+    },
+    "verify_us": 0.0108201
+  },
+  {
+    "bits": 128,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250192.689,
+      "square_tests": 432,
+      "distance_advanced": 65443,
+      "wheel_residues": 5376,
+      "rho_steps": 3380992,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250011.606,
+      "square_tests": 432,
+      "distance_advanced": 65443,
+      "wheel_residues": 128,
+      "rho_steps": 3529728,
+      "route": 3
+    },
+    "verify_us": 0.0073379000000000005
+  },
+  {
+    "bits": 128,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250008.164,
+      "square_tests": 324,
+      "distance_advanced": 65205,
+      "wheel_residues": 3840,
+      "rho_steps": 3504128,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250024.214,
+      "square_tests": 324,
+      "distance_advanced": 65205,
+      "wheel_residues": 128,
+      "rho_steps": 3492608,
+      "route": 3
+    },
+    "verify_us": 0.007354
+  },
+  {
+    "bits": 128,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250016.416,
+      "square_tests": 384,
+      "distance_advanced": 65529,
+      "wheel_residues": 4608,
+      "rho_steps": 3525888,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250018.517,
+      "square_tests": 384,
+      "distance_advanced": 65529,
+      "wheel_residues": 128,
+      "rho_steps": 3518976,
+      "route": 3
+    },
+    "verify_us": 0.007593300000000001
+  },
+  {
+    "bits": 128,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250007.388,
+      "square_tests": 293,
+      "distance_advanced": 65317,
+      "wheel_residues": 3360,
+      "rho_steps": 3494400,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250025.527,
+      "square_tests": 293,
+      "distance_advanced": 65317,
+      "wheel_residues": 96,
+      "rho_steps": 3513344,
+      "route": 3
+    },
+    "verify_us": 0.0075944
+  },
+  {
+    "bits": 128,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250008.084,
+      "square_tests": 521,
+      "distance_advanced": 65440,
+      "wheel_residues": 6720,
+      "rho_steps": 3560192,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250022.522,
+      "square_tests": 521,
+      "distance_advanced": 65440,
+      "wheel_residues": 192,
+      "rho_steps": 3549696,
+      "route": 3
+    },
+    "verify_us": 0.007593300000000001
+  },
+  {
+    "bits": 128,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250016.527,
+      "square_tests": 397,
+      "distance_advanced": 65358,
+      "wheel_residues": 4608,
+      "rho_steps": 3603712,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250020.369,
+      "square_tests": 397,
+      "distance_advanced": 65358,
+      "wheel_residues": 128,
+      "rho_steps": 3560192,
+      "route": 3
+    },
+    "verify_us": 0.0075934
+  },
+  {
+    "bits": 128,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250024.358,
+      "square_tests": 406,
+      "distance_advanced": 65378,
+      "wheel_residues": 5040,
+      "rho_steps": 3482624,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250170.482,
+      "square_tests": 406,
+      "distance_advanced": 65378,
+      "wheel_residues": 144,
+      "rho_steps": 3524608,
+      "route": 3
+    },
+    "verify_us": 0.0089022
+  },
+  {
+    "bits": 128,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250021.975,
+      "square_tests": 672,
+      "distance_advanced": 65383,
+      "wheel_residues": 8960,
+      "rho_steps": 3632128,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250007.159,
+      "square_tests": 672,
+      "distance_advanced": 65383,
+      "wheel_residues": 256,
+      "rho_steps": 3522816,
+      "route": 3
+    },
+    "verify_us": 0.0073219999999999995
+  },
+  {
+    "bits": 128,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250306.145,
+      "square_tests": 333,
+      "distance_advanced": 64967,
+      "wheel_residues": 4032,
+      "rho_steps": 3454464,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250017.409,
+      "square_tests": 333,
+      "distance_advanced": 64967,
+      "wheel_residues": 96,
+      "rho_steps": 3543040,
+      "route": 3
+    },
+    "verify_us": 0.0070635
+  },
+  {
+    "bits": 128,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250011.429,
+      "square_tests": 407,
+      "distance_advanced": 65228,
+      "wheel_residues": 5040,
+      "rho_steps": 3437568,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250023.138,
+      "square_tests": 407,
+      "distance_advanced": 65228,
+      "wheel_residues": 144,
+      "rho_steps": 3592192,
+      "route": 3
+    },
+    "verify_us": 0.0075934
+  },
+  {
+    "bits": 128,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250013.913,
+      "square_tests": 216,
+      "distance_advanced": 64732,
+      "wheel_residues": 2240,
+      "rho_steps": 3461120,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250015.001,
+      "square_tests": 216,
+      "distance_advanced": 64732,
+      "wheel_residues": 64,
+      "rho_steps": 3539200,
+      "route": 3
+    },
+    "verify_us": 0.0075944
+  },
+  {
+    "bits": 160,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250017.207,
+      "square_tests": 369,
+      "distance_advanced": 65316,
+      "wheel_residues": 4480,
+      "rho_steps": 2165504,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250020.78,
+      "square_tests": 369,
+      "distance_advanced": 65316,
+      "wheel_residues": 128,
+      "rho_steps": 2222848,
+      "route": 3
+    },
+    "verify_us": 0.0081452
+  },
+  {
+    "bits": 160,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250009.446,
+      "square_tests": 292,
+      "distance_advanced": 65524,
+      "wheel_residues": 3360,
+      "rho_steps": 2142720,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250022.492,
+      "square_tests": 292,
+      "distance_advanced": 65524,
+      "wheel_residues": 96,
+      "rho_steps": 2227200,
+      "route": 3
+    },
+    "verify_us": 0.008142100000000001
+  },
+  {
+    "bits": 160,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250018.3,
+      "square_tests": 519,
+      "distance_advanced": 65218,
+      "wheel_residues": 6720,
+      "rho_steps": 2239744,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250007.63,
+      "square_tests": 519,
+      "distance_advanced": 65218,
+      "wheel_residues": 192,
+      "rho_steps": 2315264,
+      "route": 3
+    },
+    "verify_us": 0.0081872
+  },
+  {
+    "bits": 160,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250016.677,
+      "square_tests": 483,
+      "distance_advanced": 65364,
+      "wheel_residues": 6048,
+      "rho_steps": 2215424,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250005.737,
+      "square_tests": 483,
+      "distance_advanced": 65364,
+      "wheel_residues": 144,
+      "rho_steps": 2236672,
+      "route": 3
+    },
+    "verify_us": 0.008142100000000001
+  },
+  {
+    "bits": 160,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250015.755,
+      "square_tests": 611,
+      "distance_advanced": 65479,
+      "wheel_residues": 8064,
+      "rho_steps": 2207232,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250158.711,
+      "square_tests": 611,
+      "distance_advanced": 65479,
+      "wheel_residues": 192,
+      "rho_steps": 1970944,
+      "route": 3
+    },
+    "verify_us": 0.0081622
+  },
+  {
+    "bits": 160,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250207.161,
+      "square_tests": 226,
+      "distance_advanced": 65412,
+      "wheel_residues": 2304,
+      "rho_steps": 2094080,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250009.682,
+      "square_tests": 226,
+      "distance_advanced": 65412,
+      "wheel_residues": 64,
+      "rho_steps": 2203648,
+      "route": 3
+    },
+    "verify_us": 0.008190300000000001
+  },
+  {
+    "bits": 160,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250012.611,
+      "square_tests": 261,
+      "distance_advanced": 65495,
+      "wheel_residues": 2880,
+      "rho_steps": 2200064,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250007.009,
+      "square_tests": 261,
+      "distance_advanced": 65495,
+      "wheel_residues": 96,
+      "rho_steps": 2270464,
+      "route": 3
+    },
+    "verify_us": 0.0081541
+  },
+  {
+    "bits": 160,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250015.395,
+      "square_tests": 889,
+      "distance_advanced": 65456,
+      "wheel_residues": 12096,
+      "rho_steps": 2227200,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250006.769,
+      "square_tests": 889,
+      "distance_advanced": 65456,
+      "wheel_residues": 288,
+      "rho_steps": 2291712,
+      "route": 3
+    },
+    "verify_us": 0.0081862
+  },
+  {
+    "bits": 160,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250008.834,
+      "square_tests": 325,
+      "distance_advanced": 65501,
+      "wheel_residues": 3840,
+      "rho_steps": 2127616,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250021.26,
+      "square_tests": 325,
+      "distance_advanced": 65501,
+      "wheel_residues": 128,
+      "rho_steps": 2264064,
+      "route": 3
+    },
+    "verify_us": 0.0081431
+  },
+  {
+    "bits": 160,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250016.788,
+      "square_tests": 300,
+      "distance_advanced": 65299,
+      "wheel_residues": 3360,
+      "rho_steps": 2253312,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250017.836,
+      "square_tests": 300,
+      "distance_advanced": 65299,
+      "wheel_residues": 96,
+      "rho_steps": 2357760,
+      "route": 3
+    },
+    "verify_us": 0.0081562
+  },
+  {
+    "bits": 160,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250018.199,
+      "square_tests": 369,
+      "distance_advanced": 65482,
+      "wheel_residues": 4480,
+      "rho_steps": 2045184,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250019.447,
+      "square_tests": 369,
+      "distance_advanced": 65482,
+      "wheel_residues": 128,
+      "rho_steps": 2284544,
+      "route": 3
+    },
+    "verify_us": 0.0081672
+  },
+  {
+    "bits": 160,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250012.481,
+      "square_tests": 613,
+      "distance_advanced": 65284,
+      "wheel_residues": 8064,
+      "rho_steps": 2216960,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250013.769,
+      "square_tests": 613,
+      "distance_advanced": 65284,
+      "wheel_residues": 192,
+      "rho_steps": 2337280,
+      "route": 3
+    },
+    "verify_us": 0.0082022
+  },
+  {
+    "bits": 192,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250020.574,
+      "square_tests": 178,
+      "distance_advanced": 64825,
+      "wheel_residues": 1680,
+      "rho_steps": 2446848,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250167.188,
+      "square_tests": 178,
+      "distance_advanced": 64825,
+      "wheel_residues": 48,
+      "rho_steps": 2509824,
+      "route": 3
+    },
+    "verify_us": 0.0081662
+  },
+  {
+    "bits": 192,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250177.071,
+      "square_tests": 236,
+      "distance_advanced": 65132,
+      "wheel_residues": 2592,
+      "rho_steps": 2408704,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250005.577,
+      "square_tests": 236,
+      "distance_advanced": 65132,
+      "wheel_residues": 72,
+      "rho_steps": 2472960,
+      "route": 3
+    },
+    "verify_us": 0.0092398
+  },
+  {
+    "bits": 192,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250009.286,
+      "square_tests": 477,
+      "distance_advanced": 65459,
+      "wheel_residues": 6048,
+      "rho_steps": 2538752,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250012.887,
+      "square_tests": 477,
+      "distance_advanced": 65459,
+      "wheel_residues": 144,
+      "rho_steps": 2392064,
+      "route": 3
+    },
+    "verify_us": 0.008204300000000001
+  },
+  {
+    "bits": 192,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250015.405,
+      "square_tests": 533,
+      "distance_advanced": 65433,
+      "wheel_residues": 6912,
+      "rho_steps": 2278400,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250013.669,
+      "square_tests": 533,
+      "distance_advanced": 65433,
+      "wheel_residues": 192,
+      "rho_steps": 2188032,
+      "route": 3
+    },
+    "verify_us": 0.0081672
+  },
+  {
+    "bits": 192,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250012.621,
+      "square_tests": 268,
+      "distance_advanced": 65354,
+      "wheel_residues": 3024,
+      "rho_steps": 2351872,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250058.927,
+      "square_tests": 268,
+      "distance_advanced": 65354,
+      "wheel_residues": 72,
+      "rho_steps": 2312448,
+      "route": 3
+    },
+    "verify_us": 0.0081411
+  },
+  {
+    "bits": 192,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250011.64,
+      "square_tests": 164,
+      "distance_advanced": 65276,
+      "wheel_residues": 1440,
+      "rho_steps": 2691840,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250010.524,
+      "square_tests": 164,
+      "distance_advanced": 65276,
+      "wheel_residues": 48,
+      "rho_steps": 2654720,
+      "route": 3
+    },
+    "verify_us": 0.0081692
+  },
+  {
+    "bits": 192,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250013.412,
+      "square_tests": 474,
+      "distance_advanced": 64982,
+      "wheel_residues": 6048,
+      "rho_steps": 2550528,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250009.017,
+      "square_tests": 474,
+      "distance_advanced": 64982,
+      "wheel_residues": 144,
+      "rho_steps": 1870592,
+      "route": 3
+    },
+    "verify_us": 0.0081632
+  },
+  {
+    "bits": 192,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250012.531,
+      "square_tests": 301,
+      "distance_advanced": 65525,
+      "wheel_residues": 3456,
+      "rho_steps": 2508544,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250007.259,
+      "square_tests": 301,
+      "distance_advanced": 65525,
+      "wheel_residues": 96,
+      "rho_steps": 2487296,
+      "route": 3
+    },
+    "verify_us": 0.0096064
+  },
+  {
+    "bits": 192,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250007.484,
+      "square_tests": 202,
+      "distance_advanced": 65435,
+      "wheel_residues": 2016,
+      "rho_steps": 2597632,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250153.328,
+      "square_tests": 202,
+      "distance_advanced": 65435,
+      "wheel_residues": 48,
+      "rho_steps": 2543616,
+      "route": 3
+    },
+    "verify_us": 0.0081661
+  },
+  {
+    "bits": 192,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250156.09,
+      "square_tests": 365,
+      "distance_advanced": 65252,
+      "wheel_residues": 4480,
+      "rho_steps": 2311680,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250021.451,
+      "square_tests": 365,
+      "distance_advanced": 65252,
+      "wheel_residues": 128,
+      "rho_steps": 2353408,
+      "route": 3
+    },
+    "verify_us": 0.013263800000000001
+  },
+  {
+    "bits": 192,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250079.607,
+      "square_tests": 1166,
+      "distance_advanced": 65432,
+      "wheel_residues": 16128,
+      "rho_steps": 2392832,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250018.056,
+      "square_tests": 1166,
+      "distance_advanced": 65432,
+      "wheel_residues": 384,
+      "rho_steps": 2460416,
+      "route": 3
+    },
+    "verify_us": 0.008184199999999999
+  },
+  {
+    "bits": 192,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250006.166,
+      "square_tests": 432,
+      "distance_advanced": 65508,
+      "wheel_residues": 5376,
+      "rho_steps": 2282496,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250010.104,
+      "square_tests": 432,
+      "distance_advanced": 65508,
+      "wheel_residues": 128,
+      "rho_steps": 2368000,
+      "route": 3
+    },
+    "verify_us": 0.0081662
+  },
+  {
+    "bits": 256,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250043.937,
+      "square_tests": 165,
+      "distance_advanced": 64221,
+      "wheel_residues": 1440,
+      "rho_steps": 1804800,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250015.622,
+      "square_tests": 165,
+      "distance_advanced": 64221,
+      "wheel_residues": 48,
+      "rho_steps": 1910016,
+      "route": 3
+    },
+    "verify_us": 0.0084376
+  },
+  {
+    "bits": 256,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250042.436,
+      "square_tests": 422,
+      "distance_advanced": 65432,
+      "wheel_residues": 5184,
+      "rho_steps": 1960192,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250026.158,
+      "square_tests": 422,
+      "distance_advanced": 65432,
+      "wheel_residues": 144,
+      "rho_steps": 1968384,
+      "route": 3
+    },
+    "verify_us": 0.0084125
+  },
+  {
+    "bits": 256,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250008.64,
+      "square_tests": 236,
+      "distance_advanced": 64584,
+      "wheel_residues": 2520,
+      "rho_steps": 1935872,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250034.34,
+      "square_tests": 236,
+      "distance_advanced": 64584,
+      "wheel_residues": 72,
+      "rho_steps": 1936640,
+      "route": 3
+    },
+    "verify_us": 0.0097045
+  },
+  {
+    "bits": 256,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250049.446,
+      "square_tests": 367,
+      "distance_advanced": 65382,
+      "wheel_residues": 4480,
+      "rho_steps": 1934080,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250021.28,
+      "square_tests": 367,
+      "distance_advanced": 65382,
+      "wheel_residues": 128,
+      "rho_steps": 1936384,
+      "route": 3
+    },
+    "verify_us": 0.0083043
+  },
+  {
+    "bits": 256,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250034.403,
+      "square_tests": 521,
+      "distance_advanced": 65401,
+      "wheel_residues": 6720,
+      "rho_steps": 1934592,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250124.734,
+      "square_tests": 521,
+      "distance_advanced": 65401,
+      "wheel_residues": 192,
+      "rho_steps": 1920768,
+      "route": 3
+    },
+    "verify_us": 0.0084105
+  },
+  {
+    "bits": 256,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250168.855,
+      "square_tests": 804,
+      "distance_advanced": 65267,
+      "wheel_residues": 10752,
+      "rho_steps": 1876224,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250014.44,
+      "square_tests": 804,
+      "distance_advanced": 65267,
+      "wheel_residues": 256,
+      "rho_steps": 1949696,
+      "route": 3
+    },
+    "verify_us": 0.0084185
+  },
+  {
+    "bits": 256,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250038.71,
+      "square_tests": 889,
+      "distance_advanced": 65493,
+      "wheel_residues": 12096,
+      "rho_steps": 1907712,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250035.392,
+      "square_tests": 889,
+      "distance_advanced": 65493,
+      "wheel_residues": 288,
+      "rho_steps": 1913600,
+      "route": 3
+    },
+    "verify_us": 0.0100249
+  },
+  {
+    "bits": 256,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250039.371,
+      "square_tests": 612,
+      "distance_advanced": 65263,
+      "wheel_residues": 8064,
+      "rho_steps": 1901824,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250032.057,
+      "square_tests": 612,
+      "distance_advanced": 65263,
+      "wheel_residues": 192,
+      "rho_steps": 1786112,
+      "route": 3
+    },
+    "verify_us": 0.0084226
+  },
+  {
+    "bits": 256,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250044.009,
+      "square_tests": 1166,
+      "distance_advanced": 65482,
+      "wheel_residues": 16128,
+      "rho_steps": 1883904,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250017.414,
+      "square_tests": 1166,
+      "distance_advanced": 65482,
+      "wheel_residues": 384,
+      "rho_steps": 1896448,
+      "route": 3
+    },
+    "verify_us": 0.008411499999999999
+  },
+  {
+    "bits": 256,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250044.919,
+      "square_tests": 220,
+      "distance_advanced": 64875,
+      "wheel_residues": 2304,
+      "rho_steps": 1949696,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250011.185,
+      "square_tests": 220,
+      "distance_advanced": 64875,
+      "wheel_residues": 64,
+      "rho_steps": 1984000,
+      "route": 3
+    },
+    "verify_us": 0.008412600000000001
+  },
+  {
+    "bits": 256,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250045.24,
+      "square_tests": 300,
+      "distance_advanced": 65072,
+      "wheel_residues": 3456,
+      "rho_steps": 1863168,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250039.838,
+      "square_tests": 300,
+      "distance_advanced": 65072,
+      "wheel_residues": 96,
+      "rho_steps": 1941760,
+      "route": 3
+    },
+    "verify_us": 0.0097546
+  },
+  {
+    "bits": 256,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250041.213,
+      "square_tests": 1166,
+      "distance_advanced": 65478,
+      "wheel_residues": 16128,
+      "rho_steps": 1919488,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250019.278,
+      "square_tests": 1166,
+      "distance_advanced": 65478,
+      "wheel_residues": 384,
+      "rho_steps": 1966592,
+      "route": 3
+    },
+    "verify_us": 0.0084116
+  },
+  {
+    "bits": 384,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250026.852,
+      "square_tests": 338,
+      "distance_advanced": 65437,
+      "wheel_residues": 4032,
+      "rho_steps": 1428992,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250065.957,
+      "square_tests": 338,
+      "distance_advanced": 65437,
+      "wheel_residues": 96,
+      "rho_steps": 1408512,
+      "route": 3
+    },
+    "verify_us": 0.018078
+  },
+  {
+    "bits": 384,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250205.184,
+      "square_tests": 294,
+      "distance_advanced": 65474,
+      "wheel_residues": 3360,
+      "rho_steps": 1364736,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250024.515,
+      "square_tests": 294,
+      "distance_advanced": 65474,
+      "wheel_residues": 96,
+      "rho_steps": 1389056,
+      "route": 3
+    },
+    "verify_us": 0.014950299999999998
+  },
+  {
+    "bits": 384,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250025.961,
+      "square_tests": 611,
+      "distance_advanced": 65462,
+      "wheel_residues": 8064,
+      "rho_steps": 1425664,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250008.14,
+      "square_tests": 611,
+      "distance_advanced": 65462,
+      "wheel_residues": 192,
+      "rho_steps": 1416960,
+      "route": 3
+    },
+    "verify_us": 0.0184775
+  },
+  {
+    "bits": 384,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250013.734,
+      "square_tests": 301,
+      "distance_advanced": 64934,
+      "wheel_residues": 3456,
+      "rho_steps": 1436928,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250023.433,
+      "square_tests": 301,
+      "distance_advanced": 64934,
+      "wheel_residues": 96,
+      "rho_steps": 1417728,
+      "route": 3
+    },
+    "verify_us": 0.0146559
+  },
+  {
+    "bits": 384,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250005.264,
+      "square_tests": 772,
+      "distance_advanced": 65328,
+      "wheel_residues": 10368,
+      "rho_steps": 1425664,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250025.627,
+      "square_tests": 772,
+      "distance_advanced": 65328,
+      "wheel_residues": 288,
+      "rho_steps": 1427968,
+      "route": 3
+    },
+    "verify_us": 0.014740999999999999
+  },
+  {
+    "bits": 384,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250016.2,
+      "square_tests": 473,
+      "distance_advanced": 65525,
+      "wheel_residues": 6048,
+      "rho_steps": 1402368,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250026.538,
+      "square_tests": 473,
+      "distance_advanced": 65525,
+      "wheel_residues": 144,
+      "rho_steps": 1405696,
+      "route": 3
+    },
+    "verify_us": 0.014532699999999999
+  },
+  {
+    "bits": 384,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250028.048,
+      "square_tests": 677,
+      "distance_advanced": 65353,
+      "wheel_residues": 8960,
+      "rho_steps": 1411072,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250010.268,
+      "square_tests": 677,
+      "distance_advanced": 65353,
+      "wheel_residues": 256,
+      "rho_steps": 1218816,
+      "route": 3
+    },
+    "verify_us": 0.0144646
+  },
+  {
+    "bits": 384,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250015.369,
+      "square_tests": 409,
+      "distance_advanced": 65329,
+      "wheel_residues": 5040,
+      "rho_steps": 1420800,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250017.682,
+      "square_tests": 409,
+      "distance_advanced": 65329,
+      "wheel_residues": 144,
+      "rho_steps": 1419520,
+      "route": 3
+    },
+    "verify_us": 0.0203073
+  },
+  {
+    "bits": 384,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250012.645,
+      "square_tests": 288,
+      "distance_advanced": 65448,
+      "wheel_residues": 3360,
+      "rho_steps": 1414656,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250199.295,
+      "square_tests": 288,
+      "distance_advanced": 65448,
+      "wheel_residues": 96,
+      "rho_steps": 1394688,
+      "route": 3
+    },
+    "verify_us": 0.0146178
+  },
+  {
+    "bits": 384,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250217.27,
+      "square_tests": 235,
+      "distance_advanced": 64684,
+      "wheel_residues": 2520,
+      "rho_steps": 1304576,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250019.137,
+      "square_tests": 235,
+      "distance_advanced": 64684,
+      "wheel_residues": 72,
+      "rho_steps": 1426944,
+      "route": 3
+    },
+    "verify_us": 0.014957300000000001
+  },
+  {
+    "bits": 384,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250013.216,
+      "square_tests": 1169,
+      "distance_advanced": 65513,
+      "wheel_residues": 16128,
+      "rho_steps": 1410816,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250032.441,
+      "square_tests": 1169,
+      "distance_advanced": 65513,
+      "wheel_residues": 384,
+      "rho_steps": 1373184,
+      "route": 3
+    },
+    "verify_us": 0.014968299999999999
+  },
+  {
+    "bits": 384,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250035.067,
+      "square_tests": 543,
+      "distance_advanced": 65391,
+      "wheel_residues": 6912,
+      "rho_steps": 1387776,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250010.593,
+      "square_tests": 543,
+      "distance_advanced": 65391,
+      "wheel_residues": 192,
+      "rho_steps": 1350144,
+      "route": 3
+    },
+    "verify_us": 0.0146639
+  },
+  {
+    "bits": 512,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250068.528,
+      "square_tests": 325,
+      "distance_advanced": 65363,
+      "wheel_residues": 3840,
+      "rho_steps": 961792,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250010.654,
+      "square_tests": 325,
+      "distance_advanced": 65363,
+      "wheel_residues": 128,
+      "rho_steps": 950016,
+      "route": 3
+    },
+    "verify_us": 0.0192658
+  },
+  {
+    "bits": 512,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250041.038,
+      "square_tests": 769,
+      "distance_advanced": 65507,
+      "wheel_residues": 10368,
+      "rho_steps": 966656,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250039.146,
+      "square_tests": 769,
+      "distance_advanced": 65507,
+      "wheel_residues": 288,
+      "rho_steps": 961024,
+      "route": 3
+    },
+    "verify_us": 0.0206117
+  },
+  {
+    "bits": 512,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250087.967,
+      "square_tests": 179,
+      "distance_advanced": 65006,
+      "wheel_residues": 1728,
+      "rho_steps": 972032,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250057.374,
+      "square_tests": 179,
+      "distance_advanced": 65006,
+      "wheel_residues": 48,
+      "rho_steps": 956160,
+      "route": 3
+    },
+    "verify_us": 0.0192076
+  },
+  {
+    "bits": 512,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250025.173,
+      "square_tests": 184,
+      "distance_advanced": 65357,
+      "wheel_residues": 1728,
+      "rho_steps": 969984,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250098.315,
+      "square_tests": 184,
+      "distance_advanced": 65357,
+      "wheel_residues": 48,
+      "rho_steps": 960256,
+      "route": 3
+    },
+    "verify_us": 0.0192297
+  },
+  {
+    "bits": 512,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250055.018,
+      "square_tests": 236,
+      "distance_advanced": 65076,
+      "wheel_residues": 2520,
+      "rho_steps": 963328,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250151.507,
+      "square_tests": 236,
+      "distance_advanced": 65076,
+      "wheel_residues": 72,
+      "rho_steps": 941056,
+      "route": 3
+    },
+    "verify_us": 0.0195041
+  },
+  {
+    "bits": 512,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250228.892,
+      "square_tests": 377,
+      "distance_advanced": 65497,
+      "wheel_residues": 4608,
+      "rho_steps": 956416,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250064.557,
+      "square_tests": 377,
+      "distance_advanced": 65497,
+      "wheel_residues": 128,
+      "rho_steps": 962560,
+      "route": 3
+    },
+    "verify_us": 0.0193349
+  },
+  {
+    "bits": 512,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250033.606,
+      "square_tests": 351,
+      "distance_advanced": 65020,
+      "wheel_residues": 4320,
+      "rho_steps": 967936,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250015.323,
+      "square_tests": 351,
+      "distance_advanced": 65020,
+      "wheel_residues": 144,
+      "rho_steps": 931584,
+      "route": 3
+    },
+    "verify_us": 0.0193709
+  },
+  {
+    "bits": 512,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250067.502,
+      "square_tests": 247,
+      "distance_advanced": 65431,
+      "wheel_residues": 2688,
+      "rho_steps": 978688,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250086.183,
+      "square_tests": 247,
+      "distance_advanced": 65431,
+      "wheel_residues": 64,
+      "rho_steps": 903168,
+      "route": 3
+    },
+    "verify_us": 0.0192898
+  },
+  {
+    "bits": 512,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250022.899,
+      "square_tests": 678,
+      "distance_advanced": 65536,
+      "wheel_residues": 8960,
+      "rho_steps": 965632,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250063.515,
+      "square_tests": 678,
+      "distance_advanced": 65536,
+      "wheel_residues": 256,
+      "rho_steps": 947200,
+      "route": 3
+    },
+    "verify_us": 0.019253700000000002
+  },
+  {
+    "bits": 512,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250021.368,
+      "square_tests": 417,
+      "distance_advanced": 65438,
+      "wheel_residues": 5184,
+      "rho_steps": 967936,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250026.921,
+      "square_tests": 417,
+      "distance_advanced": 65438,
+      "wheel_residues": 144,
+      "rho_steps": 935168,
+      "route": 3
+    },
+    "verify_us": 0.0192507
+  },
+  {
+    "bits": 512,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250087.547,
+      "square_tests": 419,
+      "distance_advanced": 65523,
+      "wheel_residues": 5184,
+      "rho_steps": 966656,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250071.452,
+      "square_tests": 419,
+      "distance_advanced": 65523,
+      "wheel_residues": 144,
+      "rho_steps": 946432,
+      "route": 3
+    },
+    "verify_us": 0.019369900000000002
+  },
+  {
+    "bits": 512,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250038.904,
+      "square_tests": 293,
+      "distance_advanced": 65174,
+      "wheel_residues": 3360,
+      "rho_steps": 968704,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250059.339,
+      "square_tests": 293,
+      "distance_advanced": 65174,
+      "wheel_residues": 96,
+      "rho_steps": 968960,
+      "route": 3
+    },
+    "verify_us": 0.0190745
+  },
+  {
+    "bits": 768,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250014.828,
+      "square_tests": 254,
+      "distance_advanced": 65328,
+      "wheel_residues": 3024,
+      "rho_steps": 568320,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250016.765,
+      "square_tests": 254,
+      "distance_advanced": 65328,
+      "wheel_residues": 72,
+      "rho_steps": 550400,
+      "route": 3
+    },
+    "verify_us": 0.0338595
+  },
+  {
+    "bits": 768,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250061.147,
+      "square_tests": 799,
+      "distance_advanced": 65536,
+      "wheel_residues": 10752,
+      "rho_steps": 550400,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250189.864,
+      "square_tests": 799,
+      "distance_advanced": 65536,
+      "wheel_residues": 256,
+      "rho_steps": 535808,
+      "route": 3
+    },
+    "verify_us": 0.037219600000000005
+  },
+  {
+    "bits": 768,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250073.826,
+      "square_tests": 765,
+      "distance_advanced": 65516,
+      "wheel_residues": 10368,
+      "rho_steps": 561152,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250029.715,
+      "square_tests": 765,
+      "distance_advanced": 65516,
+      "wheel_residues": 288,
+      "rho_steps": 548608,
+      "route": 3
+    },
+    "verify_us": 0.0338625
+  },
+  {
+    "bits": 768,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250025.864,
+      "square_tests": 454,
+      "distance_advanced": 65355,
+      "wheel_residues": 5760,
+      "rho_steps": 560384,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250068.262,
+      "square_tests": 454,
+      "distance_advanced": 65355,
+      "wheel_residues": 192,
+      "rho_steps": 555520,
+      "route": 3
+    },
+    "verify_us": 0.0340398
+  },
+  {
+    "bits": 768,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250004.031,
+      "square_tests": 366,
+      "distance_advanced": 65425,
+      "wheel_residues": 4480,
+      "rho_steps": 566016,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250015.834,
+      "square_tests": 366,
+      "distance_advanced": 65425,
+      "wheel_residues": 128,
+      "rho_steps": 556800,
+      "route": 3
+    },
+    "verify_us": 0.0331806
+  },
+  {
+    "bits": 768,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250069.23,
+      "square_tests": 238,
+      "distance_advanced": 65262,
+      "wheel_residues": 2520,
+      "rho_steps": 573184,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250041.642,
+      "square_tests": 238,
+      "distance_advanced": 65262,
+      "wheel_residues": 72,
+      "rho_steps": 564736,
+      "route": 3
+    },
+    "verify_us": 0.033972699999999995
+  },
+  {
+    "bits": 768,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250102.592,
+      "square_tests": 414,
+      "distance_advanced": 65274,
+      "wheel_residues": 5184,
+      "rho_steps": 553728,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250058.377,
+      "square_tests": 414,
+      "distance_advanced": 65274,
+      "wheel_residues": 144,
+      "rho_steps": 552704,
+      "route": 3
+    },
+    "verify_us": 0.0356722
+  },
+  {
+    "bits": 768,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250070.406,
+      "square_tests": 203,
+      "distance_advanced": 64866,
+      "wheel_residues": 2016,
+      "rho_steps": 556800,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250018.468,
+      "square_tests": 203,
+      "distance_advanced": 64866,
+      "wheel_residues": 48,
+      "rho_steps": 556288,
+      "route": 3
+    },
+    "verify_us": 0.033262599999999996
+  },
+  {
+    "bits": 768,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250032.725,
+      "square_tests": 584,
+      "distance_advanced": 65318,
+      "wheel_residues": 7680,
+      "rho_steps": 576256,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250019.549,
+      "square_tests": 584,
+      "distance_advanced": 65318,
+      "wheel_residues": 256,
+      "rho_steps": 569600,
+      "route": 3
+    },
+    "verify_us": 0.0339266
+  },
+  {
+    "bits": 768,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250041.287,
+      "square_tests": 376,
+      "distance_advanced": 65298,
+      "wheel_residues": 4608,
+      "rho_steps": 569088,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250111.617,
+      "square_tests": 376,
+      "distance_advanced": 65298,
+      "wheel_residues": 128,
+      "rho_steps": 536064,
+      "route": 3
+    },
+    "verify_us": 0.034787
+  },
+  {
+    "bits": 768,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250006.976,
+      "square_tests": 523,
+      "distance_advanced": 65352,
+      "wheel_residues": 6720,
+      "rho_steps": 548608,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250062.374,
+      "square_tests": 523,
+      "distance_advanced": 65352,
+      "wheel_residues": 192,
+      "rho_steps": 540160,
+      "route": 3
+    },
+    "verify_us": 0.0332236
+  },
+  {
+    "bits": 768,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250038.091,
+      "square_tests": 529,
+      "distance_advanced": 65449,
+      "wheel_residues": 6912,
+      "rho_steps": 562432,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250057.876,
+      "square_tests": 529,
+      "distance_advanced": 65449,
+      "wheel_residues": 192,
+      "rho_steps": 568064,
+      "route": 3
+    },
+    "verify_us": 0.034416300000000004
+  },
+  {
+    "bits": 1024,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250130.599,
+      "square_tests": 161,
+      "distance_advanced": 64768,
+      "wheel_residues": 1440,
+      "rho_steps": 401152,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250163.865,
+      "square_tests": 161,
+      "distance_advanced": 64768,
+      "wheel_residues": 48,
+      "rho_steps": 403456,
+      "route": 3
+    },
+    "verify_us": 0.0534688
+  },
+  {
+    "bits": 1024,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250143.865,
+      "square_tests": 259,
+      "distance_advanced": 64833,
+      "wheel_residues": 2880,
+      "rho_steps": 404480,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250235.14,
+      "square_tests": 259,
+      "distance_advanced": 64833,
+      "wheel_residues": 96,
+      "rho_steps": 401920,
+      "route": 3
+    },
+    "verify_us": 0.05171219999999999
+  },
+  {
+    "bits": 1024,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250072.662,
+      "square_tests": 339,
+      "distance_advanced": 64992,
+      "wheel_residues": 4032,
+      "rho_steps": 402944,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250152.047,
+      "square_tests": 339,
+      "distance_advanced": 64992,
+      "wheel_residues": 96,
+      "rho_steps": 403200,
+      "route": 3
+    },
+    "verify_us": 0.052115800000000004
+  },
+  {
+    "bits": 1024,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250172.001,
+      "square_tests": 194,
+      "distance_advanced": 64529,
+      "wheel_residues": 2016,
+      "rho_steps": 406016,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250190.153,
+      "square_tests": 194,
+      "distance_advanced": 64529,
+      "wheel_residues": 48,
+      "rho_steps": 405504,
+      "route": 3
+    },
+    "verify_us": 0.051957500000000004
+  },
+  {
+    "bits": 1024,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250037.16,
+      "square_tests": 295,
+      "distance_advanced": 65442,
+      "wheel_residues": 3360,
+      "rho_steps": 356608,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250171.475,
+      "square_tests": 295,
+      "distance_advanced": 65442,
+      "wheel_residues": 96,
+      "rho_steps": 404480,
+      "route": 3
+    },
+    "verify_us": 0.0548488
+  },
+  {
+    "bits": 1024,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250087.805,
+      "square_tests": 851,
+      "distance_advanced": 65535,
+      "wheel_residues": 11520,
+      "rho_steps": 403200,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250170.338,
+      "square_tests": 851,
+      "distance_advanced": 65535,
+      "wheel_residues": 384,
+      "rho_steps": 397312,
+      "route": 3
+    },
+    "verify_us": 0.0533977
+  },
+  {
+    "bits": 1024,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250220.263,
+      "square_tests": 186,
+      "distance_advanced": 64938,
+      "wheel_residues": 1728,
+      "rho_steps": 400640,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250220.799,
+      "square_tests": 186,
+      "distance_advanced": 64938,
+      "wheel_residues": 48,
+      "rho_steps": 404736,
+      "route": 3
+    },
+    "verify_us": 0.0520897
+  },
+  {
+    "bits": 1024,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250088.731,
+      "square_tests": 238,
+      "distance_advanced": 65217,
+      "wheel_residues": 2592,
+      "rho_steps": 400128,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250218.336,
+      "square_tests": 238,
+      "distance_advanced": 65217,
+      "wheel_residues": 72,
+      "rho_steps": 405248,
+      "route": 3
+    },
+    "verify_us": 0.053546
+  },
+  {
+    "bits": 1024,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250210.088,
+      "square_tests": 657,
+      "distance_advanced": 65461,
+      "wheel_residues": 8640,
+      "rho_steps": 407296,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250239.146,
+      "square_tests": 657,
+      "distance_advanced": 65461,
+      "wheel_residues": 288,
+      "rho_steps": 408576,
+      "route": 3
+    },
+    "verify_us": 0.0537322
+  },
+  {
+    "bits": 1024,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250142.157,
+      "square_tests": 1161,
+      "distance_advanced": 65519,
+      "wheel_residues": 16128,
+      "rho_steps": 402944,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250036.153,
+      "square_tests": 1161,
+      "distance_advanced": 65519,
+      "wheel_residues": 384,
+      "rho_steps": 403712,
+      "route": 3
+    },
+    "verify_us": 0.0546446
+  },
+  {
+    "bits": 1024,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250171.149,
+      "square_tests": 268,
+      "distance_advanced": 65229,
+      "wheel_residues": 3024,
+      "rho_steps": 407296,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250133.078,
+      "square_tests": 268,
+      "distance_advanced": 65229,
+      "wheel_residues": 72,
+      "rho_steps": 407808,
+      "route": 3
+    },
+    "verify_us": 0.0523952
+  },
+  {
+    "bits": 1024,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250066.173,
+      "square_tests": 261,
+      "distance_advanced": 65449,
+      "wheel_residues": 2880,
+      "rho_steps": 406528,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250046.368,
+      "square_tests": 261,
+      "distance_advanced": 65449,
+      "wheel_residues": 96,
+      "rho_steps": 405760,
+      "route": 3
+    },
+    "verify_us": 0.053776300000000006
+  },
+  {
+    "bits": 1536,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250200.033,
+      "square_tests": 620,
+      "distance_advanced": 65335,
+      "wheel_residues": 8064,
+      "rho_steps": 204544,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250258.455,
+      "square_tests": 620,
+      "distance_advanced": 65335,
+      "wheel_residues": 192,
+      "rho_steps": 203008,
+      "route": 3
+    },
+    "verify_us": 0.1049676
+  },
+  {
+    "bits": 1536,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250379.791,
+      "square_tests": 750,
+      "distance_advanced": 65507,
+      "wheel_residues": 10080,
+      "rho_steps": 202752,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250176.172,
+      "square_tests": 750,
+      "distance_advanced": 65507,
+      "wheel_residues": 288,
+      "rho_steps": 201472,
+      "route": 3
+    },
+    "verify_us": 0.10514290000000001
+  },
+  {
+    "bits": 1536,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250441.704,
+      "square_tests": 750,
+      "distance_advanced": 65515,
+      "wheel_residues": 10080,
+      "rho_steps": 205312,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250367.828,
+      "square_tests": 750,
+      "distance_advanced": 65515,
+      "wheel_residues": 288,
+      "rho_steps": 203776,
+      "route": 3
+    },
+    "verify_us": 0.1044619
+  },
+  {
+    "bits": 1536,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250632.998,
+      "square_tests": 293,
+      "distance_advanced": 65472,
+      "wheel_residues": 3360,
+      "rho_steps": 199936,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250039.007,
+      "square_tests": 293,
+      "distance_advanced": 65472,
+      "wheel_residues": 96,
+      "rho_steps": 205056,
+      "route": 3
+    },
+    "verify_us": 0.10625060000000001
+  },
+  {
+    "bits": 1536,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250195.255,
+      "square_tests": 888,
+      "distance_advanced": 65491,
+      "wheel_residues": 12096,
+      "rho_steps": 202240,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250101.391,
+      "square_tests": 888,
+      "distance_advanced": 65491,
+      "wheel_residues": 288,
+      "rho_steps": 203264,
+      "route": 3
+    },
+    "verify_us": 0.1050929
+  },
+  {
+    "bits": 1536,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250093.864,
+      "square_tests": 982,
+      "distance_advanced": 65502,
+      "wheel_residues": 13440,
+      "rho_steps": 203008,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250134.45,
+      "square_tests": 982,
+      "distance_advanced": 65502,
+      "wheel_residues": 384,
+      "rho_steps": 203776,
+      "route": 3
+    },
+    "verify_us": 0.10479839999999999
+  },
+  {
+    "bits": 1536,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250215.346,
+      "square_tests": 526,
+      "distance_advanced": 65519,
+      "wheel_residues": 6720,
+      "rho_steps": 202240,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250436.11,
+      "square_tests": 526,
+      "distance_advanced": 65519,
+      "wheel_residues": 192,
+      "rho_steps": 203520,
+      "route": 3
+    },
+    "verify_us": 0.1043307
+  },
+  {
+    "bits": 1536,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250485.098,
+      "square_tests": 213,
+      "distance_advanced": 65143,
+      "wheel_residues": 2240,
+      "rho_steps": 203776,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250276.202,
+      "square_tests": 213,
+      "distance_advanced": 65143,
+      "wheel_residues": 64,
+      "rho_steps": 204288,
+      "route": 3
+    },
+    "verify_us": 0.1042266
+  },
+  {
+    "bits": 1536,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250311.068,
+      "square_tests": 220,
+      "distance_advanced": 65277,
+      "wheel_residues": 2304,
+      "rho_steps": 201728,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250447.887,
+      "square_tests": 220,
+      "distance_advanced": 65277,
+      "wheel_residues": 64,
+      "rho_steps": 199936,
+      "route": 3
+    },
+    "verify_us": 0.10427460000000001
+  },
+  {
+    "bits": 1536,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250173.488,
+      "square_tests": 534,
+      "distance_advanced": 65176,
+      "wheel_residues": 6912,
+      "rho_steps": 202752,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250597.131,
+      "square_tests": 534,
+      "distance_advanced": 65176,
+      "wheel_residues": 192,
+      "rho_steps": 202240,
+      "route": 3
+    },
+    "verify_us": 0.1071799
+  },
+  {
+    "bits": 1536,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250090.118,
+      "square_tests": 357,
+      "distance_advanced": 65496,
+      "wheel_residues": 4320,
+      "rho_steps": 205312,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250104.986,
+      "square_tests": 357,
+      "distance_advanced": 65496,
+      "wheel_residues": 144,
+      "rho_steps": 204800,
+      "route": 3
+    },
+    "verify_us": 0.1069817
+  },
+  {
+    "bits": 1536,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250446.71,
+      "square_tests": 244,
+      "distance_advanced": 64954,
+      "wheel_residues": 2688,
+      "rho_steps": 203008,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250296.112,
+      "square_tests": 244,
+      "distance_advanced": 64954,
+      "wheel_residues": 64,
+      "rho_steps": 205056,
+      "route": 3
+    },
+    "verify_us": 0.1050278
+  },
+  {
+    "bits": 2048,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250351.099,
+      "square_tests": 222,
+      "distance_advanced": 64915,
+      "wheel_residues": 2240,
+      "rho_steps": 118016,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250573.891,
+      "square_tests": 222,
+      "distance_advanced": 64915,
+      "wheel_residues": 64,
+      "rho_steps": 117248,
+      "route": 3
+    },
+    "verify_us": 0.17565519999999998
+  },
+  {
+    "bits": 2048,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250750.544,
+      "square_tests": 427,
+      "distance_advanced": 65381,
+      "wheel_residues": 5376,
+      "rho_steps": 118016,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 252701.286,
+      "square_tests": 427,
+      "distance_advanced": 65381,
+      "wheel_residues": 128,
+      "rho_steps": 113152,
+      "route": 3
+    },
+    "verify_us": 0.1774328
+  },
+  {
+    "bits": 2048,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250681.38,
+      "square_tests": 523,
+      "distance_advanced": 65480,
+      "wheel_residues": 6720,
+      "rho_steps": 117504,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250378.494,
+      "square_tests": 523,
+      "distance_advanced": 65480,
+      "wheel_residues": 192,
+      "rho_steps": 108288,
+      "route": 3
+    },
+    "verify_us": 0.1785234
+  },
+  {
+    "bits": 2048,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250646.437,
+      "square_tests": 370,
+      "distance_advanced": 65237,
+      "wheel_residues": 4480,
+      "rho_steps": 117504,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 251998.827,
+      "square_tests": 370,
+      "distance_advanced": 65237,
+      "wheel_residues": 128,
+      "rho_steps": 110080,
+      "route": 3
+    },
+    "verify_us": 0.17994359999999998
+  },
+  {
+    "bits": 2048,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 250178.339,
+      "square_tests": 413,
+      "distance_advanced": 65142,
+      "wheel_residues": 5184,
+      "rho_steps": 117504,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250132.167,
+      "square_tests": 413,
+      "distance_advanced": 65142,
+      "wheel_residues": 144,
+      "rho_steps": 106496,
+      "route": 3
+    },
+    "verify_us": 0.1759796
+  },
+  {
+    "bits": 2048,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250300.955,
+      "square_tests": 750,
+      "distance_advanced": 65352,
+      "wheel_residues": 10080,
+      "rho_steps": 113152,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250230.624,
+      "square_tests": 750,
+      "distance_advanced": 65352,
+      "wheel_residues": 288,
+      "rho_steps": 111360,
+      "route": 3
+    },
+    "verify_us": 0.1778905
+  },
+  {
+    "bits": 2048,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250707.818,
+      "square_tests": 456,
+      "distance_advanced": 65491,
+      "wheel_residues": 5760,
+      "rho_steps": 116224,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250184.385,
+      "square_tests": 456,
+      "distance_advanced": 65491,
+      "wheel_residues": 192,
+      "rho_steps": 111872,
+      "route": 3
+    },
+    "verify_us": 0.1785514
+  },
+  {
+    "bits": 2048,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250771.103,
+      "square_tests": 409,
+      "distance_advanced": 65471,
+      "wheel_residues": 5040,
+      "rho_steps": 115200,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250556.9,
+      "square_tests": 409,
+      "distance_advanced": 65471,
+      "wheel_residues": 144,
+      "rho_steps": 115968,
+      "route": 3
+    },
+    "verify_us": 0.1811063
+  },
+  {
+    "bits": 2048,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250257.637,
+      "square_tests": 242,
+      "distance_advanced": 65199,
+      "wheel_residues": 2688,
+      "rho_steps": 115200,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250527.927,
+      "square_tests": 242,
+      "distance_advanced": 65199,
+      "wheel_residues": 64,
+      "rho_steps": 112896,
+      "route": 3
+    },
+    "verify_us": 0.1864943
+  },
+  {
+    "bits": 2048,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250033.111,
+      "square_tests": 249,
+      "distance_advanced": 65411,
+      "wheel_residues": 2688,
+      "rho_steps": 114432,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250359.997,
+      "square_tests": 249,
+      "distance_advanced": 65411,
+      "wheel_residues": 64,
+      "rho_steps": 114944,
+      "route": 3
+    },
+    "verify_us": 0.1901508
+  },
+  {
+    "bits": 2048,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250307.476,
+      "square_tests": 258,
+      "distance_advanced": 65158,
+      "wheel_residues": 2880,
+      "rho_steps": 113920,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250110.354,
+      "square_tests": 258,
+      "distance_advanced": 65158,
+      "wheel_residues": 96,
+      "rho_steps": 114432,
+      "route": 3
+    },
+    "verify_us": 0.1786837
+  },
+  {
+    "bits": 2048,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250050.798,
+      "square_tests": 440,
+      "distance_advanced": 65289,
+      "wheel_residues": 5376,
+      "rho_steps": 117504,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250540.636,
+      "square_tests": 440,
+      "distance_advanced": 65289,
+      "wheel_residues": 128,
+      "rho_steps": 115712,
+      "route": 3
+    },
+    "verify_us": 0.1783512
+  },
+  {
+    "bits": 3072,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 251112.172,
+      "square_tests": 432,
+      "distance_advanced": 65399,
+      "wheel_residues": 5376,
+      "rho_steps": 59904,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250431.964,
+      "square_tests": 432,
+      "distance_advanced": 65399,
+      "wheel_residues": 128,
+      "rho_steps": 59648,
+      "route": 3
+    },
+    "verify_us": 0.3997536
+  },
+  {
+    "bits": 3072,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 251325.53,
+      "square_tests": 520,
+      "distance_advanced": 65392,
+      "wheel_residues": 6720,
+      "rho_steps": 60416,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250798.292,
+      "square_tests": 520,
+      "distance_advanced": 65392,
+      "wheel_residues": 192,
+      "rho_steps": 58368,
+      "route": 3
+    },
+    "verify_us": 0.3940541
+  },
+  {
+    "bits": 3072,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250235.474,
+      "square_tests": 356,
+      "distance_advanced": 65301,
+      "wheel_residues": 4320,
+      "rho_steps": 60416,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250906.412,
+      "square_tests": 356,
+      "distance_advanced": 65301,
+      "wheel_residues": 144,
+      "rho_steps": 59392,
+      "route": 3
+    },
+    "verify_us": 0.393911
+  },
+  {
+    "bits": 3072,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250625.35,
+      "square_tests": 328,
+      "distance_advanced": 65265,
+      "wheel_residues": 3840,
+      "rho_steps": 59136,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 251132.04,
+      "square_tests": 328,
+      "distance_advanced": 65265,
+      "wheel_residues": 128,
+      "rho_steps": 59648,
+      "route": 3
+    },
+    "verify_us": 0.3938598
+  },
+  {
+    "bits": 3072,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 251177.59,
+      "square_tests": 237,
+      "distance_advanced": 65171,
+      "wheel_residues": 2520,
+      "rho_steps": 59904,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250767.736,
+      "square_tests": 237,
+      "distance_advanced": 65171,
+      "wheel_residues": 72,
+      "rho_steps": 58880,
+      "route": 3
+    },
+    "verify_us": 0.3927331
+  },
+  {
+    "bits": 3072,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250146.682,
+      "square_tests": 220,
+      "distance_advanced": 65199,
+      "wheel_residues": 2304,
+      "rho_steps": 60160,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 251257.477,
+      "square_tests": 220,
+      "distance_advanced": 65199,
+      "wheel_residues": 64,
+      "rho_steps": 59392,
+      "route": 3
+    },
+    "verify_us": 0.3968192
+  },
+  {
+    "bits": 3072,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250875.314,
+      "square_tests": 300,
+      "distance_advanced": 65323,
+      "wheel_residues": 3360,
+      "rho_steps": 60416,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250247.399,
+      "square_tests": 300,
+      "distance_advanced": 65323,
+      "wheel_residues": 96,
+      "rho_steps": 59136,
+      "route": 3
+    },
+    "verify_us": 0.3939539
+  },
+  {
+    "bits": 3072,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 251140.855,
+      "square_tests": 420,
+      "distance_advanced": 65418,
+      "wheel_residues": 5184,
+      "rho_steps": 60416,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250708.598,
+      "square_tests": 420,
+      "distance_advanced": 65418,
+      "wheel_residues": 144,
+      "rho_steps": 58112,
+      "route": 3
+    },
+    "verify_us": 0.3931307
+  },
+  {
+    "bits": 3072,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 251635.132,
+      "square_tests": 324,
+      "distance_advanced": 65482,
+      "wheel_residues": 3840,
+      "rho_steps": 59648,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 251060.743,
+      "square_tests": 324,
+      "distance_advanced": 65482,
+      "wheel_residues": 128,
+      "rho_steps": 59648,
+      "route": 3
+    },
+    "verify_us": 0.3961443
+  },
+  {
+    "bits": 3072,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250294.777,
+      "square_tests": 173,
+      "distance_advanced": 65230,
+      "wheel_residues": 1680,
+      "rho_steps": 59904,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250679.514,
+      "square_tests": 173,
+      "distance_advanced": 65230,
+      "wheel_residues": 48,
+      "rho_steps": 57856,
+      "route": 3
+    },
+    "verify_us": 0.3928032
+  },
+  {
+    "bits": 3072,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250497.146,
+      "square_tests": 756,
+      "distance_advanced": 65443,
+      "wheel_residues": 10080,
+      "rho_steps": 59904,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 251198.409,
+      "square_tests": 756,
+      "distance_advanced": 65443,
+      "wheel_residues": 288,
+      "rho_steps": 59392,
+      "route": 3
+    },
+    "verify_us": 0.3925759
+  },
+  {
+    "bits": 3072,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250700.88,
+      "square_tests": 755,
+      "distance_advanced": 65516,
+      "wheel_residues": 10080,
+      "rho_steps": 60416,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 251310.846,
+      "square_tests": 755,
+      "distance_advanced": 65516,
+      "wheel_residues": 288,
+      "rho_steps": 59648,
+      "route": 3
+    },
+    "verify_us": 0.3938238
+  },
+  {
+    "bits": 4096,
+    "id": 0,
+    "old": {
+      "solved": false,
+      "us": 250961.839,
+      "square_tests": 304,
+      "distance_advanced": 65489,
+      "wheel_residues": 3456,
+      "rho_steps": 39424,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250542.73,
+      "square_tests": 304,
+      "distance_advanced": 65489,
+      "wheel_residues": 96,
+      "rho_steps": 38656,
+      "route": 3
+    },
+    "verify_us": 0.5371417
+  },
+  {
+    "bits": 4096,
+    "id": 1,
+    "old": {
+      "solved": false,
+      "us": 250776.863,
+      "square_tests": 297,
+      "distance_advanced": 65185,
+      "wheel_residues": 3360,
+      "rho_steps": 38656,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250462.16,
+      "square_tests": 297,
+      "distance_advanced": 65185,
+      "wheel_residues": 96,
+      "rho_steps": 38656,
+      "route": 3
+    },
+    "verify_us": 0.5307681
+  },
+  {
+    "bits": 4096,
+    "id": 2,
+    "old": {
+      "solved": false,
+      "us": 250138.435,
+      "square_tests": 455,
+      "distance_advanced": 65237,
+      "wheel_residues": 5760,
+      "rho_steps": 38912,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250797.61,
+      "square_tests": 455,
+      "distance_advanced": 65237,
+      "wheel_residues": 192,
+      "rho_steps": 39168,
+      "route": 3
+    },
+    "verify_us": 0.5426339
+  },
+  {
+    "bits": 4096,
+    "id": 3,
+    "old": {
+      "solved": false,
+      "us": 250208.88,
+      "square_tests": 534,
+      "distance_advanced": 65285,
+      "wheel_residues": 6912,
+      "rho_steps": 39168,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250377.924,
+      "square_tests": 534,
+      "distance_advanced": 65285,
+      "wheel_residues": 192,
+      "rho_steps": 38656,
+      "route": 3
+    },
+    "verify_us": 0.5448592
+  },
+  {
+    "bits": 4096,
+    "id": 4,
+    "old": {
+      "solved": false,
+      "us": 251085.528,
+      "square_tests": 408,
+      "distance_advanced": 65346,
+      "wheel_residues": 5040,
+      "rho_steps": 38912,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250869.017,
+      "square_tests": 408,
+      "distance_advanced": 65346,
+      "wheel_residues": 144,
+      "rho_steps": 38912,
+      "route": 3
+    },
+    "verify_us": 0.542034
+  },
+  {
+    "bits": 4096,
+    "id": 5,
+    "old": {
+      "solved": false,
+      "us": 250230.482,
+      "square_tests": 519,
+      "distance_advanced": 65441,
+      "wheel_residues": 6720,
+      "rho_steps": 39168,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250960.368,
+      "square_tests": 519,
+      "distance_advanced": 65441,
+      "wheel_residues": 192,
+      "rho_steps": 36352,
+      "route": 3
+    },
+    "verify_us": 0.5441102
+  },
+  {
+    "bits": 4096,
+    "id": 6,
+    "old": {
+      "solved": false,
+      "us": 250557.721,
+      "square_tests": 294,
+      "distance_advanced": 65404,
+      "wheel_residues": 3360,
+      "rho_steps": 39168,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250972.24,
+      "square_tests": 294,
+      "distance_advanced": 65404,
+      "wheel_residues": 96,
+      "rho_steps": 37120,
+      "route": 3
+    },
+    "verify_us": 0.5437756
+  },
+  {
+    "bits": 4096,
+    "id": 7,
+    "old": {
+      "solved": false,
+      "us": 250379.465,
+      "square_tests": 378,
+      "distance_advanced": 65419,
+      "wheel_residues": 4608,
+      "rho_steps": 39424,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250170.925,
+      "square_tests": 378,
+      "distance_advanced": 65419,
+      "wheel_residues": 128,
+      "rho_steps": 37888,
+      "route": 3
+    },
+    "verify_us": 0.5368253
+  },
+  {
+    "bits": 4096,
+    "id": 8,
+    "old": {
+      "solved": false,
+      "us": 250018.857,
+      "square_tests": 532,
+      "distance_advanced": 65382,
+      "wheel_residues": 6912,
+      "rho_steps": 39168,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250050.996,
+      "square_tests": 532,
+      "distance_advanced": 65382,
+      "wheel_residues": 192,
+      "rho_steps": 38144,
+      "route": 3
+    },
+    "verify_us": 0.5387221
+  },
+  {
+    "bits": 4096,
+    "id": 9,
+    "old": {
+      "solved": false,
+      "us": 250779.612,
+      "square_tests": 361,
+      "distance_advanced": 65361,
+      "wheel_residues": 4320,
+      "rho_steps": 38912,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250466.886,
+      "square_tests": 361,
+      "distance_advanced": 65361,
+      "wheel_residues": 144,
+      "rho_steps": 37120,
+      "route": 3
+    },
+    "verify_us": 0.5480449
+  },
+  {
+    "bits": 4096,
+    "id": 10,
+    "old": {
+      "solved": false,
+      "us": 250208.779,
+      "square_tests": 527,
+      "distance_advanced": 65451,
+      "wheel_residues": 6912,
+      "rho_steps": 39424,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 251072.18,
+      "square_tests": 527,
+      "distance_advanced": 65451,
+      "wheel_residues": 192,
+      "rho_steps": 37376,
+      "route": 3
+    },
+    "verify_us": 0.5326761000000001
+  },
+  {
+    "bits": 4096,
+    "id": 11,
+    "old": {
+      "solved": false,
+      "us": 250482.548,
+      "square_tests": 315,
+      "distance_advanced": 65510,
+      "wheel_residues": 3840,
+      "rho_steps": 38912,
+      "route": 3
+    },
+    "new": {
+      "solved": false,
+      "us": 250017.696,
+      "square_tests": 315,
+      "distance_advanced": 65510,
+      "wheel_residues": 128,
+      "rho_steps": 37632,
+      "route": 3
+    },
+    "verify_us": 0.5585617
+  }
+]

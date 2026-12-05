@@ -1,0 +1,10210 @@
+[
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 0,
+    "verify_us": 0.182918,
+    "0/1": {
+      "us": 14.973,
+      "cpu_us": 14.091,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.629,
+      "cpu_us": 6.159,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.11,
+      "cpu_us": 6.74,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.03,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 1,
+    "verify_us": 0.1832535,
+    "0/1": {
+      "us": 19.048,
+      "cpu_us": 17.857,
+      "nodes": 8,
+      "branches": 13
+    },
+    "0/2": {
+      "us": 10.345,
+      "cpu_us": 9.944,
+      "nodes": 8,
+      "branches": 14
+    },
+    "1/1": {
+      "us": 12.288,
+      "cpu_us": 11.928,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.653,
+      "cpu_us": 8.302,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 2,
+    "verify_us": 0.18310300000000002,
+    "0/1": {
+      "us": 12.198,
+      "cpu_us": 11.677,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.509,
+      "cpu_us": 6.129,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.131,
+      "cpu_us": 6.781,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.97,
+      "cpu_us": 6.649,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 3,
+    "verify_us": 0.19124549999999998,
+    "0/1": {
+      "us": 20.15,
+      "cpu_us": 19.639,
+      "nodes": 13,
+      "branches": 24
+    },
+    "0/2": {
+      "us": 12.539,
+      "cpu_us": 12.158,
+      "nodes": 13,
+      "branches": 24
+    },
+    "1/1": {
+      "us": 12.658,
+      "cpu_us": 12.258,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.352,
+      "cpu_us": 8.032,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 4,
+    "verify_us": 0.186784,
+    "0/1": {
+      "us": 11.046,
+      "cpu_us": 10.556,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.339,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.201,
+      "cpu_us": 6.82,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.091,
+      "cpu_us": 6.74,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 5,
+    "verify_us": 0.193549,
+    "0/1": {
+      "us": 10.245,
+      "cpu_us": 9.855,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 10.175,
+      "cpu_us": 9.764,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 21.211,
+      "cpu_us": 20.681,
+      "nodes": 6,
+      "branches": 8
+    },
+    "1/2": {
+      "us": 19.909,
+      "cpu_us": 19.459,
+      "nodes": 6,
+      "branches": 10
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 6,
+    "verify_us": 0.18356899999999998,
+    "0/1": {
+      "us": 11.327,
+      "cpu_us": 10.917,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.379,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.471,
+      "cpu_us": 7.071,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.021,
+      "cpu_us": 6.639,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 7,
+    "verify_us": 0.1831235,
+    "0/1": {
+      "us": 12.188,
+      "cpu_us": 11.697,
+      "nodes": 4,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 8.813,
+      "cpu_us": 8.432,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 16.654,
+      "cpu_us": 16.295,
+      "nodes": 4,
+      "branches": 5
+    },
+    "1/2": {
+      "us": 24.406,
+      "cpu_us": 24.026,
+      "nodes": 6,
+      "branches": 10
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 8,
+    "verify_us": 0.1830035,
+    "0/1": {
+      "us": 12.899,
+      "cpu_us": 12.508,
+      "nodes": 4,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 8.012,
+      "cpu_us": 7.582,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 17.436,
+      "cpu_us": 16.946,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/2": {
+      "us": 14.532,
+      "cpu_us": 14.201,
+      "nodes": 4,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 9,
+    "verify_us": 0.18380449999999998,
+    "0/1": {
+      "us": 10.266,
+      "cpu_us": 9.865,
+      "nodes": 6,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 13.591,
+      "cpu_us": 13.22,
+      "nodes": 9,
+      "branches": 16
+    },
+    "1/1": {
+      "us": 21.903,
+      "cpu_us": 21.451,
+      "nodes": 6,
+      "branches": 9
+    },
+    "1/2": {
+      "us": 20.601,
+      "cpu_us": 20.19,
+      "nodes": 6,
+      "branches": 10
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 10,
+    "verify_us": 0.182698,
+    "0/1": {
+      "us": 9.344,
+      "cpu_us": 8.914,
+      "nodes": 5,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 8.382,
+      "cpu_us": 8.022,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 11.467,
+      "cpu_us": 11.136,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.483,
+      "cpu_us": 8.072,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 11,
+    "verify_us": 0.1837495,
+    "0/1": {
+      "us": 11.717,
+      "cpu_us": 11.237,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.5,
+      "cpu_us": 6.039,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.07,
+      "cpu_us": 6.73,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.951,
+      "cpu_us": 6.619,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 12,
+    "verify_us": 0.182963,
+    "0/1": {
+      "us": 10.085,
+      "cpu_us": 9.634,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.56,
+      "cpu_us": 6.129,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.1,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.021,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 13,
+    "verify_us": 0.1952065,
+    "0/1": {
+      "us": 9.554,
+      "cpu_us": 9.093,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.481,
+      "cpu_us": 7.061,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.817,
+      "cpu_us": 10.446,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 9.625,
+      "cpu_us": 9.254,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 14,
+    "verify_us": 0.18308349999999998,
+    "0/1": {
+      "us": 10.105,
+      "cpu_us": 9.705,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.69,
+      "cpu_us": 6.28,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 8.643,
+      "cpu_us": 8.273,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 8.362,
+      "cpu_us": 8.012,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 15,
+    "verify_us": 0.183108,
+    "0/1": {
+      "us": 9.734,
+      "cpu_us": 9.324,
+      "nodes": 6,
+      "branches": 8
+    },
+    "0/2": {
+      "us": 8.242,
+      "cpu_us": 7.851,
+      "nodes": 6,
+      "branches": 10
+    },
+    "1/1": {
+      "us": 9.885,
+      "cpu_us": 9.524,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.453,
+      "cpu_us": 8.092,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 16,
+    "verify_us": 0.1826425,
+    "0/1": {
+      "us": 8.913,
+      "cpu_us": 8.483,
+      "nodes": 4,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 7.942,
+      "cpu_us": 7.551,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 13.39,
+      "cpu_us": 13.029,
+      "nodes": 4,
+      "branches": 5
+    },
+    "1/2": {
+      "us": 13.54,
+      "cpu_us": 13.17,
+      "nodes": 4,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 17,
+    "verify_us": 0.18384899999999998,
+    "0/1": {
+      "us": 7.241,
+      "cpu_us": 6.86,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 8.142,
+      "cpu_us": 7.762,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 9.665,
+      "cpu_us": 9.304,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.322,
+      "cpu_us": 7.962,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 18,
+    "verify_us": 0.182848,
+    "0/1": {
+      "us": 7.361,
+      "cpu_us": 6.971,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.36,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.09,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.041,
+      "cpu_us": 6.67,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 19,
+    "verify_us": 0.183088,
+    "0/1": {
+      "us": 7.471,
+      "cpu_us": 7.041,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.7,
+      "cpu_us": 6.309,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 8.602,
+      "cpu_us": 8.232,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 8.372,
+      "cpu_us": 8.002,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 20,
+    "verify_us": 0.18293299999999998,
+    "0/1": {
+      "us": 12.799,
+      "cpu_us": 12.428,
+      "nodes": 11,
+      "branches": 14
+    },
+    "0/2": {
+      "us": 29.374,
+      "cpu_us": 28.813,
+      "nodes": 30,
+      "branches": 58
+    },
+    "1/1": {
+      "us": 22.925,
+      "cpu_us": 22.433,
+      "nodes": 6,
+      "branches": 8
+    },
+    "1/2": {
+      "us": 40.38,
+      "cpu_us": 39.699,
+      "nodes": 14,
+      "branches": 22
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 21,
+    "verify_us": 0.18290299999999998,
+    "0/1": {
+      "us": 8.583,
+      "cpu_us": 8.172,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.812,
+      "cpu_us": 7.341,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 9.274,
+      "cpu_us": 8.883,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 12.278,
+      "cpu_us": 11.807,
+      "nodes": 4,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 22,
+    "verify_us": 0.182998,
+    "0/1": {
+      "us": 10.375,
+      "cpu_us": 9.994,
+      "nodes": 6,
+      "branches": 9
+    },
+    "0/2": {
+      "us": 13.239,
+      "cpu_us": 12.869,
+      "nodes": 10,
+      "branches": 18
+    },
+    "1/1": {
+      "us": 10.215,
+      "cpu_us": 9.844,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.373,
+      "cpu_us": 7.941,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 23,
+    "verify_us": 0.185612,
+    "0/1": {
+      "us": 22.013,
+      "cpu_us": 19.269,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.761,
+      "cpu_us": 6.32,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 12.058,
+      "cpu_us": 11.647,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 9.845,
+      "cpu_us": 9.464,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 24,
+    "verify_us": 0.1829385,
+    "0/1": {
+      "us": 9.314,
+      "cpu_us": 8.883,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.36,
+      "cpu_us": 5.978,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 8.874,
+      "cpu_us": 8.362,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.051,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 25,
+    "verify_us": 0.1830285,
+    "0/1": {
+      "us": 9.595,
+      "cpu_us": 9.144,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.63,
+      "cpu_us": 6.199,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 11.337,
+      "cpu_us": 10.946,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 8.973,
+      "cpu_us": 8.612,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 26,
+    "verify_us": 0.182788,
+    "0/1": {
+      "us": 9.284,
+      "cpu_us": 8.853,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.5,
+      "cpu_us": 6.069,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.02,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.95,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 27,
+    "verify_us": 0.18285300000000002,
+    "0/1": {
+      "us": 13.27,
+      "cpu_us": 12.609,
+      "nodes": 4,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 9.985,
+      "cpu_us": 9.554,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 17.567,
+      "cpu_us": 17.146,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/2": {
+      "us": 13.079,
+      "cpu_us": 12.709,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 28,
+    "verify_us": 0.182823,
+    "0/1": {
+      "us": 7.621,
+      "cpu_us": 7.231,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.429,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.01,
+      "cpu_us": 6.64,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.091,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 29,
+    "verify_us": 0.1919515,
+    "0/1": {
+      "us": 11.477,
+      "cpu_us": 10.997,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.449,
+      "cpu_us": 6.029,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.12,
+      "cpu_us": 6.72,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.02,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 30,
+    "verify_us": 0.2038595,
+    "0/1": {
+      "us": 12.259,
+      "cpu_us": 11.688,
+      "nodes": 4,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 8.352,
+      "cpu_us": 7.972,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 13.951,
+      "cpu_us": 13.45,
+      "nodes": 4,
+      "branches": 3
+    },
+    "1/2": {
+      "us": 13.069,
+      "cpu_us": 12.709,
+      "nodes": 4,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 31,
+    "verify_us": 0.2005445,
+    "0/1": {
+      "us": 12.759,
+      "cpu_us": 12.269,
+      "nodes": 4,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 7.681,
+      "cpu_us": 7.301,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 16.474,
+      "cpu_us": 16.044,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/2": {
+      "us": 15.243,
+      "cpu_us": 14.821,
+      "nodes": 4,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 32,
+    "verify_us": 0.18291300000000002,
+    "0/1": {
+      "us": 7.952,
+      "cpu_us": 7.501,
+      "nodes": 4,
+      "branches": 4
+    },
+    "0/2": {
+      "us": 7.982,
+      "cpu_us": 7.561,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 20.1,
+      "cpu_us": 13.22,
+      "nodes": 3,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 11.517,
+      "cpu_us": 11.026,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 33,
+    "verify_us": 0.1832585,
+    "0/1": {
+      "us": 14.231,
+      "cpu_us": 13.78,
+      "nodes": 6,
+      "branches": 10
+    },
+    "0/2": {
+      "us": 9.224,
+      "cpu_us": 8.803,
+      "nodes": 6,
+      "branches": 10
+    },
+    "1/1": {
+      "us": 12.358,
+      "cpu_us": 12.008,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.393,
+      "cpu_us": 8.032,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 34,
+    "verify_us": 0.1953365,
+    "0/1": {
+      "us": 11.427,
+      "cpu_us": 10.936,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.67,
+      "cpu_us": 6.289,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.356,
+      "cpu_us": 10.005,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 9.835,
+      "cpu_us": 9.444,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 35,
+    "verify_us": 0.1824925,
+    "0/1": {
+      "us": 21.172,
+      "cpu_us": 20.711,
+      "nodes": 15,
+      "branches": 26
+    },
+    "0/2": {
+      "us": 20.46,
+      "cpu_us": 19.99,
+      "nodes": 15,
+      "branches": 28
+    },
+    "1/1": {
+      "us": 12.969,
+      "cpu_us": 12.469,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.302,
+      "cpu_us": 7.912,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 36,
+    "verify_us": 0.1947005,
+    "0/1": {
+      "us": 13.21,
+      "cpu_us": 12.739,
+      "nodes": 4,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 8.122,
+      "cpu_us": 7.721,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 12.679,
+      "cpu_us": 12.268,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.283,
+      "cpu_us": 7.851,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 37,
+    "verify_us": 0.183048,
+    "0/1": {
+      "us": 12.189,
+      "cpu_us": 11.678,
+      "nodes": 4,
+      "branches": 4
+    },
+    "0/2": {
+      "us": 7.13,
+      "cpu_us": 6.75,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 12.048,
+      "cpu_us": 11.477,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.433,
+      "cpu_us": 7.912,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 38,
+    "verify_us": 0.182978,
+    "0/1": {
+      "us": 8.112,
+      "cpu_us": 7.682,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.93,
+      "cpu_us": 6.499,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.534,
+      "cpu_us": 9.163,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.392,
+      "cpu_us": 7.982,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 39,
+    "verify_us": 0.18303350000000002,
+    "0/1": {
+      "us": 13.59,
+      "cpu_us": 12.759,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.449,
+      "cpu_us": 6.069,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.241,
+      "cpu_us": 6.78,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.08,
+      "cpu_us": 6.619,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 40,
+    "verify_us": 0.1828125,
+    "0/1": {
+      "us": 11.908,
+      "cpu_us": 11.497,
+      "nodes": 5,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 12.218,
+      "cpu_us": 11.738,
+      "nodes": 6,
+      "branches": 10
+    },
+    "1/1": {
+      "us": 16.925,
+      "cpu_us": 16.424,
+      "nodes": 5,
+      "branches": 7
+    },
+    "1/2": {
+      "us": 21.632,
+      "cpu_us": 21.202,
+      "nodes": 6,
+      "branches": 10
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 41,
+    "verify_us": 0.182763,
+    "0/1": {
+      "us": 10.396,
+      "cpu_us": 9.915,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.529,
+      "cpu_us": 6.069,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.692,
+      "cpu_us": 7.291,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.191,
+      "cpu_us": 6.72,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 42,
+    "verify_us": 0.18434,
+    "0/1": {
+      "us": 8.733,
+      "cpu_us": 8.343,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.37,
+      "cpu_us": 5.969,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 6.941,
+      "cpu_us": 6.58,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.91,
+      "cpu_us": 6.56,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 43,
+    "verify_us": 0.182893,
+    "0/1": {
+      "us": 9.224,
+      "cpu_us": 8.793,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.43,
+      "cpu_us": 6.009,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 6.99,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.941,
+      "cpu_us": 6.589,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 44,
+    "verify_us": 0.18290299999999998,
+    "0/1": {
+      "us": 11.087,
+      "cpu_us": 10.535,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.58,
+      "cpu_us": 6.109,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.231,
+      "cpu_us": 6.83,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.07,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 45,
+    "verify_us": 0.184095,
+    "0/1": {
+      "us": 21.592,
+      "cpu_us": 21.081,
+      "nodes": 16,
+      "branches": 27
+    },
+    "0/2": {
+      "us": 34.411,
+      "cpu_us": 33.971,
+      "nodes": 34,
+      "branches": 66
+    },
+    "1/1": {
+      "us": 33.329,
+      "cpu_us": 32.869,
+      "nodes": 10,
+      "branches": 17
+    },
+    "1/2": {
+      "us": 39.819,
+      "cpu_us": 39.328,
+      "nodes": 14,
+      "branches": 26
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 46,
+    "verify_us": 0.1912955,
+    "0/1": {
+      "us": 9.494,
+      "cpu_us": 9.083,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.369,
+      "cpu_us": 5.989,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.1,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.961,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 47,
+    "verify_us": 0.18293299999999998,
+    "0/1": {
+      "us": 7.671,
+      "cpu_us": 7.281,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.41,
+      "cpu_us": 5.989,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.07,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.05,
+      "cpu_us": 6.67,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 48,
+    "verify_us": 0.182888,
+    "0/1": {
+      "us": 7.351,
+      "cpu_us": 6.91,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 6.6,
+      "cpu_us": 6.209,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.906,
+      "cpu_us": 10.546,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.403,
+      "cpu_us": 8.032,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 49,
+    "verify_us": 0.1903045,
+    "0/1": {
+      "us": 12.138,
+      "cpu_us": 11.607,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.72,
+      "cpu_us": 6.259,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.231,
+      "cpu_us": 6.82,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.98,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 50,
+    "verify_us": 0.192352,
+    "0/1": {
+      "us": 10.115,
+      "cpu_us": 9.695,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.47,
+      "cpu_us": 6.029,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.201,
+      "cpu_us": 6.73,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.97,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 51,
+    "verify_us": 0.1828425,
+    "0/1": {
+      "us": 10.045,
+      "cpu_us": 9.614,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.65,
+      "cpu_us": 6.239,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.005,
+      "cpu_us": 9.604,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 9.384,
+      "cpu_us": 9.034,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 52,
+    "verify_us": 0.18267750000000002,
+    "0/1": {
+      "us": 8.102,
+      "cpu_us": 7.682,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.449,
+      "cpu_us": 6.079,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.13,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.04,
+      "cpu_us": 6.57,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 53,
+    "verify_us": 0.18428999999999998,
+    "0/1": {
+      "us": 8.933,
+      "cpu_us": 8.553,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.45,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.07,
+      "cpu_us": 6.64,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.991,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 54,
+    "verify_us": 0.182928,
+    "0/1": {
+      "us": 9.685,
+      "cpu_us": 9.284,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.439,
+      "cpu_us": 6.029,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.021,
+      "cpu_us": 6.649,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.931,
+      "cpu_us": 6.56,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 55,
+    "verify_us": 0.1832385,
+    "0/1": {
+      "us": 9.364,
+      "cpu_us": 8.973,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.44,
+      "cpu_us": 6.028,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.071,
+      "cpu_us": 6.69,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.071,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 56,
+    "verify_us": 0.18775999999999998,
+    "0/1": {
+      "us": 11.577,
+      "cpu_us": 11.177,
+      "nodes": 6,
+      "branches": 8
+    },
+    "0/2": {
+      "us": 12.9,
+      "cpu_us": 12.409,
+      "nodes": 9,
+      "branches": 16
+    },
+    "1/1": {
+      "us": 10.596,
+      "cpu_us": 10.215,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.922,
+      "cpu_us": 7.542,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 57,
+    "verify_us": 0.1832485,
+    "0/1": {
+      "us": 9.374,
+      "cpu_us": 8.974,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.44,
+      "cpu_us": 6.029,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.171,
+      "cpu_us": 6.72,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.12,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 58,
+    "verify_us": 0.182848,
+    "0/1": {
+      "us": 9.895,
+      "cpu_us": 9.434,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 9.865,
+      "cpu_us": 9.403,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 14.592,
+      "cpu_us": 14.151,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 11.537,
+      "cpu_us": 11.117,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 59,
+    "verify_us": 0.18270750000000002,
+    "0/1": {
+      "us": 13.76,
+      "cpu_us": 12.909,
+      "nodes": 4,
+      "branches": 4
+    },
+    "0/2": {
+      "us": 10.466,
+      "cpu_us": 9.965,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 13.48,
+      "cpu_us": 13.1,
+      "nodes": 4,
+      "branches": 4
+    },
+    "1/2": {
+      "us": 13.771,
+      "cpu_us": 13.37,
+      "nodes": 4,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 60,
+    "verify_us": 0.182893,
+    "0/1": {
+      "us": 9.824,
+      "cpu_us": 9.414,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.51,
+      "cpu_us": 6.089,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.181,
+      "cpu_us": 6.81,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.09,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 61,
+    "verify_us": 0.1835185,
+    "0/1": {
+      "us": 9.254,
+      "cpu_us": 8.793,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.429,
+      "cpu_us": 6.028,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.12,
+      "cpu_us": 6.71,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.01,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 62,
+    "verify_us": 0.18238200000000002,
+    "0/1": {
+      "us": 8.713,
+      "cpu_us": 8.292,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.58,
+      "cpu_us": 6.219,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.797,
+      "cpu_us": 10.396,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.623,
+      "cpu_us": 8.232,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas",
+    "label": 63,
+    "verify_us": 0.18311850000000002,
+    "0/1": {
+      "us": 14.983,
+      "cpu_us": 14.511,
+      "nodes": 7,
+      "branches": 10
+    },
+    "0/2": {
+      "us": 10.836,
+      "cpu_us": 10.485,
+      "nodes": 9,
+      "branches": 16
+    },
+    "1/1": {
+      "us": 14.101,
+      "cpu_us": 13.72,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.453,
+      "cpu_us": 8.092,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 0,
+    "verify_us": 0.18399449999999998,
+    "0/1": {
+      "us": 12.218,
+      "cpu_us": 11.767,
+      "nodes": 8,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 236.783,
+      "cpu_us": 236.301,
+      "nodes": 112,
+      "branches": 222
+    },
+    "1/1": {
+      "us": 24.817,
+      "cpu_us": 24.276,
+      "nodes": 7,
+      "branches": 6
+    },
+    "1/2": {
+      "us": 425.536,
+      "cpu_us": 424.9,
+      "nodes": 111,
+      "branches": 200
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 1,
+    "verify_us": 0.206353,
+    "0/1": {
+      "us": 191.866,
+      "cpu_us": 191.103,
+      "nodes": 118,
+      "branches": 229
+    },
+    "0/2": {
+      "us": 432.936,
+      "cpu_us": 432.441,
+      "nodes": 278,
+      "branches": 554
+    },
+    "1/1": {
+      "us": 382.431,
+      "cpu_us": 381.736,
+      "nodes": 110,
+      "branches": 206
+    },
+    "1/2": {
+      "us": 1056.497,
+      "cpu_us": 1055.244,
+      "nodes": 273,
+      "branches": 526
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 2,
+    "verify_us": 0.189578,
+    "0/1": {
+      "us": 83.755,
+      "cpu_us": 83.213,
+      "nodes": 75,
+      "branches": 144
+    },
+    "0/2": {
+      "us": 231.605,
+      "cpu_us": 231.112,
+      "nodes": 166,
+      "branches": 330
+    },
+    "1/1": {
+      "us": 237.976,
+      "cpu_us": 237.462,
+      "nodes": 76,
+      "branches": 141
+    },
+    "1/2": {
+      "us": 473.697,
+      "cpu_us": 473.101,
+      "nodes": 162,
+      "branches": 312
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 3,
+    "verify_us": 0.18424000000000001,
+    "0/1": {
+      "us": 102.232,
+      "cpu_us": 101.681,
+      "nodes": 148,
+      "branches": 291
+    },
+    "0/2": {
+      "us": 897.68,
+      "cpu_us": 896.829,
+      "nodes": 921,
+      "branches": 1840
+    },
+    "1/1": {
+      "us": 284.205,
+      "cpu_us": 283.66,
+      "nodes": 131,
+      "branches": 247
+    },
+    "1/2": {
+      "us": 1871.754,
+      "cpu_us": 1870.762,
+      "nodes": 663,
+      "branches": 1204
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 4,
+    "verify_us": 0.184165,
+    "0/1": {
+      "us": 1004.158,
+      "cpu_us": 1003.367,
+      "nodes": 902,
+      "branches": 1796
+    },
+    "0/2": {
+      "us": 977.569,
+      "cpu_us": 976.808,
+      "nodes": 914,
+      "branches": 1826
+    },
+    "1/1": {
+      "us": 1312.99,
+      "cpu_us": 1311.604,
+      "nodes": 427,
+      "branches": 766
+    },
+    "1/2": {
+      "us": 1499.188,
+      "cpu_us": 1498.33,
+      "nodes": 506,
+      "branches": 914
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 5,
+    "verify_us": 0.18430000000000002,
+    "0/1": {
+      "us": 117.496,
+      "cpu_us": 117.013,
+      "nodes": 92,
+      "branches": 178
+    },
+    "0/2": {
+      "us": 354.499,
+      "cpu_us": 353.925,
+      "nodes": 286,
+      "branches": 570
+    },
+    "1/1": {
+      "us": 233.728,
+      "cpu_us": 233.196,
+      "nodes": 72,
+      "branches": 121
+    },
+    "1/2": {
+      "us": 846.453,
+      "cpu_us": 845.473,
+      "nodes": 222,
+      "branches": 386
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 6,
+    "verify_us": 0.18405000000000002,
+    "0/1": {
+      "us": 151.105,
+      "cpu_us": 150.554,
+      "nodes": 96,
+      "branches": 185
+    },
+    "0/2": {
+      "us": 160.179,
+      "cpu_us": 159.616,
+      "nodes": 135,
+      "branches": 268
+    },
+    "1/1": {
+      "us": 251.446,
+      "cpu_us": 250.852,
+      "nodes": 72,
+      "branches": 127
+    },
+    "1/2": {
+      "us": 349.702,
+      "cpu_us": 348.977,
+      "nodes": 106,
+      "branches": 194
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 7,
+    "verify_us": 0.1838895,
+    "0/1": {
+      "us": 282.581,
+      "cpu_us": 281.947,
+      "nodes": 248,
+      "branches": 490
+    },
+    "0/2": {
+      "us": 531.864,
+      "cpu_us": 531.267,
+      "nodes": 450,
+      "branches": 898
+    },
+    "1/1": {
+      "us": 673.636,
+      "cpu_us": 673.028,
+      "nodes": 241,
+      "branches": 454
+    },
+    "1/2": {
+      "us": 1230.025,
+      "cpu_us": 1229.132,
+      "nodes": 420,
+      "branches": 792
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 8,
+    "verify_us": 0.191826,
+    "0/1": {
+      "us": 274.129,
+      "cpu_us": 273.475,
+      "nodes": 239,
+      "branches": 473
+    },
+    "0/2": {
+      "us": 249.202,
+      "cpu_us": 248.719,
+      "nodes": 269,
+      "branches": 536
+    },
+    "1/1": {
+      "us": 687.836,
+      "cpu_us": 687.048,
+      "nodes": 234,
+      "branches": 431
+    },
+    "1/2": {
+      "us": 755.398,
+      "cpu_us": 754.508,
+      "nodes": 256,
+      "branches": 474
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 9,
+    "verify_us": 0.18430000000000002,
+    "0/1": {
+      "us": 469.02,
+      "cpu_us": 468.214,
+      "nodes": 490,
+      "branches": 969
+    },
+    "0/2": {
+      "us": 777.04,
+      "cpu_us": 776.491,
+      "nodes": 844,
+      "branches": 1686
+    },
+    "1/1": {
+      "us": 1152.74,
+      "cpu_us": 1151.687,
+      "nodes": 444,
+      "branches": 873
+    },
+    "1/2": {
+      "us": 1898.724,
+      "cpu_us": 1897.662,
+      "nodes": 753,
+      "branches": 1484
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 10,
+    "verify_us": 0.18390450000000003,
+    "0/1": {
+      "us": 299.377,
+      "cpu_us": 297.961,
+      "nodes": 251,
+      "branches": 488
+    },
+    "0/2": {
+      "us": 779.904,
+      "cpu_us": 778.344,
+      "nodes": 724,
+      "branches": 1446
+    },
+    "1/1": {
+      "us": 726.334,
+      "cpu_us": 725.616,
+      "nodes": 279,
+      "branches": 522
+    },
+    "1/2": {
+      "us": 1980.906,
+      "cpu_us": 1979.724,
+      "nodes": 661,
+      "branches": 1258
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 11,
+    "verify_us": 0.18448050000000002,
+    "0/1": {
+      "us": 822.938,
+      "cpu_us": 822.379,
+      "nodes": 872,
+      "branches": 1740
+    },
+    "0/2": {
+      "us": 834.726,
+      "cpu_us": 834.016,
+      "nodes": 899,
+      "branches": 1796
+    },
+    "1/1": {
+      "us": 2039.293,
+      "cpu_us": 2038.23,
+      "nodes": 796,
+      "branches": 1582
+    },
+    "1/2": {
+      "us": 2076.619,
+      "cpu_us": 2075.476,
+      "nodes": 811,
+      "branches": 1614
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 12,
+    "verify_us": 0.19087,
+    "0/1": {
+      "us": 17.446,
+      "cpu_us": 16.965,
+      "nodes": 19,
+      "branches": 33
+    },
+    "0/2": {
+      "us": 606.686,
+      "cpu_us": 606.099,
+      "nodes": 578,
+      "branches": 1154
+    },
+    "1/1": {
+      "us": 44.066,
+      "cpu_us": 43.574,
+      "nodes": 17,
+      "branches": 27
+    },
+    "1/2": {
+      "us": 1372.999,
+      "cpu_us": 1371.823,
+      "nodes": 481,
+      "branches": 928
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 13,
+    "verify_us": 0.184085,
+    "0/1": {
+      "us": 457.983,
+      "cpu_us": 457.398,
+      "nodes": 367,
+      "branches": 725
+    },
+    "0/2": {
+      "us": 682.008,
+      "cpu_us": 681.38,
+      "nodes": 500,
+      "branches": 998
+    },
+    "1/1": {
+      "us": 524.963,
+      "cpu_us": 524.077,
+      "nodes": 185,
+      "branches": 342
+    },
+    "1/2": {
+      "us": 804.551,
+      "cpu_us": 803.631,
+      "nodes": 250,
+      "branches": 464
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 14,
+    "verify_us": 0.18441,
+    "0/1": {
+      "us": 228.301,
+      "cpu_us": 227.777,
+      "nodes": 152,
+      "branches": 300
+    },
+    "0/2": {
+      "us": 436.081,
+      "cpu_us": 435.315,
+      "nodes": 326,
+      "branches": 650
+    },
+    "1/1": {
+      "us": 459.395,
+      "cpu_us": 458.85,
+      "nodes": 143,
+      "branches": 250
+    },
+    "1/2": {
+      "us": 971.349,
+      "cpu_us": 970.338,
+      "nodes": 298,
+      "branches": 528
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 15,
+    "verify_us": 0.1837895,
+    "0/1": {
+      "us": 430.012,
+      "cpu_us": 429.146,
+      "nodes": 247,
+      "branches": 486
+    },
+    "0/2": {
+      "us": 387.308,
+      "cpu_us": 386.512,
+      "nodes": 269,
+      "branches": 536
+    },
+    "1/1": {
+      "us": 522.661,
+      "cpu_us": 521.803,
+      "nodes": 119,
+      "branches": 225
+    },
+    "1/2": {
+      "us": 795.397,
+      "cpu_us": 794.718,
+      "nodes": 220,
+      "branches": 420
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 16,
+    "verify_us": 0.1846005,
+    "0/1": {
+      "us": 207.309,
+      "cpu_us": 206.787,
+      "nodes": 149,
+      "branches": 289
+    },
+    "0/2": {
+      "us": 247.349,
+      "cpu_us": 246.826,
+      "nodes": 212,
+      "branches": 422
+    },
+    "1/1": {
+      "us": 433.106,
+      "cpu_us": 432.561,
+      "nodes": 134,
+      "branches": 257
+    },
+    "1/2": {
+      "us": 651.372,
+      "cpu_us": 650.624,
+      "nodes": 189,
+      "branches": 370
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 17,
+    "verify_us": 0.18406450000000002,
+    "0/1": {
+      "us": 197.675,
+      "cpu_us": 197.192,
+      "nodes": 154,
+      "branches": 303
+    },
+    "0/2": {
+      "us": 185.497,
+      "cpu_us": 185.004,
+      "nodes": 176,
+      "branches": 350
+    },
+    "1/1": {
+      "us": 338.876,
+      "cpu_us": 338.301,
+      "nodes": 113,
+      "branches": 195
+    },
+    "1/2": {
+      "us": 399.246,
+      "cpu_us": 398.43,
+      "nodes": 134,
+      "branches": 236
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 18,
+    "verify_us": 0.1840145,
+    "0/1": {
+      "us": 222.052,
+      "cpu_us": 221.338,
+      "nodes": 148,
+      "branches": 286
+    },
+    "0/2": {
+      "us": 322.251,
+      "cpu_us": 321.647,
+      "nodes": 287,
+      "branches": 572
+    },
+    "1/1": {
+      "us": 817.881,
+      "cpu_us": 816.89,
+      "nodes": 253,
+      "branches": 473
+    },
+    "1/2": {
+      "us": 1001.575,
+      "cpu_us": 1000.313,
+      "nodes": 307,
+      "branches": 580
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 19,
+    "verify_us": 0.18417,
+    "0/1": {
+      "us": 161.511,
+      "cpu_us": 160.969,
+      "nodes": 133,
+      "branches": 261
+    },
+    "0/2": {
+      "us": 230.494,
+      "cpu_us": 230.001,
+      "nodes": 269,
+      "branches": 536
+    },
+    "1/1": {
+      "us": 330.483,
+      "cpu_us": 329.789,
+      "nodes": 98,
+      "branches": 179
+    },
+    "1/2": {
+      "us": 700.555,
+      "cpu_us": 699.757,
+      "nodes": 226,
+      "branches": 436
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 20,
+    "verify_us": 0.1845305,
+    "0/1": {
+      "us": 11.907,
+      "cpu_us": 11.457,
+      "nodes": 11,
+      "branches": 14
+    },
+    "0/2": {
+      "us": 429.451,
+      "cpu_us": 428.886,
+      "nodes": 361,
+      "branches": 720
+    },
+    "1/1": {
+      "us": 446.417,
+      "cpu_us": 445.13,
+      "nodes": 152,
+      "branches": 248
+    },
+    "1/2": {
+      "us": 1758.705,
+      "cpu_us": 1757.445,
+      "nodes": 540,
+      "branches": 934
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 21,
+    "verify_us": 0.18499100000000002,
+    "0/1": {
+      "us": 856.328,
+      "cpu_us": 855.388,
+      "nodes": 872,
+      "branches": 1740
+    },
+    "0/2": {
+      "us": 845.332,
+      "cpu_us": 844.341,
+      "nodes": 899,
+      "branches": 1796
+    },
+    "1/1": {
+      "us": 2064.522,
+      "cpu_us": 2063.147,
+      "nodes": 796,
+      "branches": 1582
+    },
+    "1/2": {
+      "us": 2128.456,
+      "cpu_us": 2127.182,
+      "nodes": 811,
+      "branches": 1614
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 22,
+    "verify_us": 0.19471100000000002,
+    "0/1": {
+      "us": 482.58,
+      "cpu_us": 481.103,
+      "nodes": 352,
+      "branches": 697
+    },
+    "0/2": {
+      "us": 689.869,
+      "cpu_us": 689.081,
+      "nodes": 553,
+      "branches": 1104
+    },
+    "1/1": {
+      "us": 924.84,
+      "cpu_us": 923.889,
+      "nodes": 273,
+      "branches": 505
+    },
+    "1/2": {
+      "us": 1792.475,
+      "cpu_us": 1791.815,
+      "nodes": 564,
+      "branches": 1036
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 23,
+    "verify_us": 0.184315,
+    "0/1": {
+      "us": 516.3,
+      "cpu_us": 515.624,
+      "nodes": 437,
+      "branches": 861
+    },
+    "0/2": {
+      "us": 698.602,
+      "cpu_us": 698.004,
+      "nodes": 600,
+      "branches": 1198
+    },
+    "1/1": {
+      "us": 1033.933,
+      "cpu_us": 1033.361,
+      "nodes": 339,
+      "branches": 635
+    },
+    "1/2": {
+      "us": 1536.734,
+      "cpu_us": 1535.786,
+      "nodes": 482,
+      "branches": 908
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 24,
+    "verify_us": 0.1841795,
+    "0/1": {
+      "us": 1075.055,
+      "cpu_us": 1074.072,
+      "nodes": 824,
+      "branches": 1642
+    },
+    "0/2": {
+      "us": 1358.758,
+      "cpu_us": 1358.062,
+      "nodes": 1145,
+      "branches": 2288
+    },
+    "1/1": {
+      "us": 1588.862,
+      "cpu_us": 1587.382,
+      "nodes": 484,
+      "branches": 832
+    },
+    "1/2": {
+      "us": 1903.251,
+      "cpu_us": 1901.889,
+      "nodes": 592,
+      "branches": 1010
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 25,
+    "verify_us": 0.184375,
+    "0/1": {
+      "us": 430.051,
+      "cpu_us": 428.836,
+      "nodes": 337,
+      "branches": 666
+    },
+    "0/2": {
+      "us": 454.659,
+      "cpu_us": 453.692,
+      "nodes": 375,
+      "branches": 748
+    },
+    "1/1": {
+      "us": 774.516,
+      "cpu_us": 773.797,
+      "nodes": 228,
+      "branches": 406
+    },
+    "1/2": {
+      "us": 879.002,
+      "cpu_us": 878.271,
+      "nodes": 263,
+      "branches": 474
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 26,
+    "verify_us": 0.183634,
+    "0/1": {
+      "us": 175.562,
+      "cpu_us": 175.07,
+      "nodes": 136,
+      "branches": 263
+    },
+    "0/2": {
+      "us": 404.313,
+      "cpu_us": 403.418,
+      "nodes": 248,
+      "branches": 494
+    },
+    "1/1": {
+      "us": 397.043,
+      "cpu_us": 396.547,
+      "nodes": 117,
+      "branches": 221
+    },
+    "1/2": {
+      "us": 746.815,
+      "cpu_us": 746.186,
+      "nodes": 211,
+      "branches": 408
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 27,
+    "verify_us": 0.1839295,
+    "0/1": {
+      "us": 128.682,
+      "cpu_us": 128.19,
+      "nodes": 95,
+      "branches": 185
+    },
+    "0/2": {
+      "us": 182.262,
+      "cpu_us": 181.709,
+      "nodes": 164,
+      "branches": 326
+    },
+    "1/1": {
+      "us": 270.414,
+      "cpu_us": 269.389,
+      "nodes": 86,
+      "branches": 151
+    },
+    "1/2": {
+      "us": 422.44,
+      "cpu_us": 421.625,
+      "nodes": 135,
+      "branches": 240
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 28,
+    "verify_us": 0.183764,
+    "0/1": {
+      "us": 70.785,
+      "cpu_us": 70.334,
+      "nodes": 72,
+      "branches": 137
+    },
+    "0/2": {
+      "us": 214.17,
+      "cpu_us": 213.677,
+      "nodes": 227,
+      "branches": 452
+    },
+    "1/1": {
+      "us": 167.33,
+      "cpu_us": 166.827,
+      "nodes": 63,
+      "branches": 113
+    },
+    "1/2": {
+      "us": 514.628,
+      "cpu_us": 513.971,
+      "nodes": 180,
+      "branches": 326
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 29,
+    "verify_us": 0.184856,
+    "0/1": {
+      "us": 172.838,
+      "cpu_us": 172.355,
+      "nodes": 112,
+      "branches": 218
+    },
+    "0/2": {
+      "us": 194.22,
+      "cpu_us": 193.687,
+      "nodes": 163,
+      "branches": 324
+    },
+    "1/1": {
+      "us": 299.006,
+      "cpu_us": 298.403,
+      "nodes": 97,
+      "branches": 181
+    },
+    "1/2": {
+      "us": 441.088,
+      "cpu_us": 440.573,
+      "nodes": 145,
+      "branches": 276
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 30,
+    "verify_us": 0.183619,
+    "0/1": {
+      "us": 345.175,
+      "cpu_us": 344.621,
+      "nodes": 384,
+      "branches": 763
+    },
+    "0/2": {
+      "us": 325.646,
+      "cpu_us": 324.481,
+      "nodes": 392,
+      "branches": 782
+    },
+    "1/1": {
+      "us": 767.236,
+      "cpu_us": 766.406,
+      "nodes": 234,
+      "branches": 401
+    },
+    "1/2": {
+      "us": 763.65,
+      "cpu_us": 762.7,
+      "nodes": 238,
+      "branches": 410
+    }
+  },
+  {
+    "family": "Sudoku extremos",
+    "label": 31,
+    "verify_us": 0.184215,
+    "0/1": {
+      "us": 212.437,
+      "cpu_us": 211.693,
+      "nodes": 142,
+      "branches": 280
+    },
+    "0/2": {
+      "us": 113.85,
+      "cpu_us": 113.348,
+      "nodes": 147,
+      "branches": 292
+    },
+    "1/1": {
+      "us": 122.222,
+      "cpu_us": 121.721,
+      "nodes": 40,
+      "branches": 65
+    },
+    "1/2": {
+      "us": 455.66,
+      "cpu_us": 454.964,
+      "nodes": 129,
+      "branches": 240
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 0,
+    "verify_us": 0.18283750000000001,
+    "0/1": {
+      "us": 24.877,
+      "cpu_us": 24.366,
+      "nodes": 22,
+      "branches": 39
+    },
+    "0/2": {
+      "us": 23.295,
+      "cpu_us": 22.744,
+      "nodes": 26,
+      "branches": 50
+    },
+    "1/1": {
+      "us": 11.987,
+      "cpu_us": 11.547,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.523,
+      "cpu_us": 8.182,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 1,
+    "verify_us": 0.182818,
+    "0/1": {
+      "us": 45.208,
+      "cpu_us": 24.086,
+      "nodes": 7,
+      "branches": 12
+    },
+    "0/2": {
+      "us": 9.244,
+      "cpu_us": 8.773,
+      "nodes": 7,
+      "branches": 12
+    },
+    "1/1": {
+      "us": 12.478,
+      "cpu_us": 12.098,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 10.466,
+      "cpu_us": 10.045,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 2,
+    "verify_us": 0.182778,
+    "0/1": {
+      "us": 8.933,
+      "cpu_us": 8.482,
+      "nodes": 7,
+      "branches": 8
+    },
+    "0/2": {
+      "us": 16.044,
+      "cpu_us": 15.563,
+      "nodes": 11,
+      "branches": 20
+    },
+    "1/1": {
+      "us": 11.658,
+      "cpu_us": 11.246,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 9.725,
+      "cpu_us": 9.374,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 3,
+    "verify_us": 0.1829935,
+    "0/1": {
+      "us": 9.785,
+      "cpu_us": 9.374,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.439,
+      "cpu_us": 6.009,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.07,
+      "cpu_us": 6.72,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.951,
+      "cpu_us": 6.61,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 4,
+    "verify_us": 0.182978,
+    "0/1": {
+      "us": 9.484,
+      "cpu_us": 9.074,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 9.664,
+      "cpu_us": 9.203,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 11.908,
+      "cpu_us": 11.467,
+      "nodes": 3,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 14.001,
+      "cpu_us": 13.61,
+      "nodes": 4,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 5,
+    "verify_us": 0.182908,
+    "0/1": {
+      "us": 8.934,
+      "cpu_us": 8.523,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.111,
+      "cpu_us": 6.73,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 11.166,
+      "cpu_us": 10.796,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 9.854,
+      "cpu_us": 9.504,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 6,
+    "verify_us": 0.182923,
+    "0/1": {
+      "us": 19.199,
+      "cpu_us": 18.758,
+      "nodes": 17,
+      "branches": 30
+    },
+    "0/2": {
+      "us": 16.004,
+      "cpu_us": 15.583,
+      "nodes": 18,
+      "branches": 34
+    },
+    "1/1": {
+      "us": 11.588,
+      "cpu_us": 11.206,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.373,
+      "cpu_us": 7.992,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 7,
+    "verify_us": 0.19435,
+    "0/1": {
+      "us": 9.694,
+      "cpu_us": 9.304,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.399,
+      "cpu_us": 6.009,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.07,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.431,
+      "cpu_us": 7.08,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 8,
+    "verify_us": 0.182888,
+    "0/1": {
+      "us": 11.988,
+      "cpu_us": 11.597,
+      "nodes": 4,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 8.332,
+      "cpu_us": 7.922,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 10.766,
+      "cpu_us": 10.345,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 9.804,
+      "cpu_us": 9.414,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 9,
+    "verify_us": 0.1831885,
+    "0/1": {
+      "us": 9.624,
+      "cpu_us": 9.174,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.399,
+      "cpu_us": 6.009,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.191,
+      "cpu_us": 6.81,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.011,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 10,
+    "verify_us": 0.1842705,
+    "0/1": {
+      "us": 9.444,
+      "cpu_us": 8.993,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.5,
+      "cpu_us": 6.109,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.331,
+      "cpu_us": 6.901,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.981,
+      "cpu_us": 6.61,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 11,
+    "verify_us": 0.18278299999999997,
+    "0/1": {
+      "us": 7.231,
+      "cpu_us": 6.84,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 7.482,
+      "cpu_us": 7.001,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.17,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.071,
+      "cpu_us": 6.69,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 12,
+    "verify_us": 0.182808,
+    "0/1": {
+      "us": 9.104,
+      "cpu_us": 8.693,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.902,
+      "cpu_us": 7.271,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 11.978,
+      "cpu_us": 11.436,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.613,
+      "cpu_us": 8.042,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 13,
+    "verify_us": 0.18312299999999998,
+    "0/1": {
+      "us": 9.795,
+      "cpu_us": 9.364,
+      "nodes": 3,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 7.571,
+      "cpu_us": 7.161,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 11.988,
+      "cpu_us": 11.597,
+      "nodes": 3,
+      "branches": 3
+    },
+    "1/2": {
+      "us": 11.807,
+      "cpu_us": 11.377,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 14,
+    "verify_us": 0.18306350000000002,
+    "0/1": {
+      "us": 9.904,
+      "cpu_us": 9.494,
+      "nodes": 5,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 12.298,
+      "cpu_us": 11.897,
+      "nodes": 7,
+      "branches": 12
+    },
+    "1/1": {
+      "us": 12.639,
+      "cpu_us": 12.088,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/2": {
+      "us": 11.437,
+      "cpu_us": 11.017,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 15,
+    "verify_us": 0.182938,
+    "0/1": {
+      "us": 20.03,
+      "cpu_us": 19.519,
+      "nodes": 17,
+      "branches": 31
+    },
+    "0/2": {
+      "us": 15.944,
+      "cpu_us": 15.313,
+      "nodes": 17,
+      "branches": 32
+    },
+    "1/1": {
+      "us": 10.986,
+      "cpu_us": 10.566,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.313,
+      "cpu_us": 7.952,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 16,
+    "verify_us": 0.182733,
+    "0/1": {
+      "us": 9.344,
+      "cpu_us": 8.953,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.48,
+      "cpu_us": 6.089,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.301,
+      "cpu_us": 6.89,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.99,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 17,
+    "verify_us": 0.18303350000000002,
+    "0/1": {
+      "us": 9.354,
+      "cpu_us": 8.803,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 6.99,
+      "cpu_us": 6.55,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.917,
+      "cpu_us": 10.526,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.353,
+      "cpu_us": 7.991,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 18,
+    "verify_us": 0.1837395,
+    "0/1": {
+      "us": 8.623,
+      "cpu_us": 8.242,
+      "nodes": 3,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 6.95,
+      "cpu_us": 6.55,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 11.286,
+      "cpu_us": 10.916,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.442,
+      "cpu_us": 8.102,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 19,
+    "verify_us": 0.182778,
+    "0/1": {
+      "us": 8.683,
+      "cpu_us": 8.272,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 6.44,
+      "cpu_us": 6.058,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 8.863,
+      "cpu_us": 8.472,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.253,
+      "cpu_us": 7.901,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 20,
+    "verify_us": 0.183023,
+    "0/1": {
+      "us": 9.964,
+      "cpu_us": 9.564,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.389,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.101,
+      "cpu_us": 6.73,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.911,
+      "cpu_us": 6.55,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 21,
+    "verify_us": 0.1915805,
+    "0/1": {
+      "us": 10.165,
+      "cpu_us": 9.744,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.34,
+      "cpu_us": 5.948,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.03,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.89,
+      "cpu_us": 6.54,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 22,
+    "verify_us": 0.18294300000000002,
+    "0/1": {
+      "us": 13.35,
+      "cpu_us": 12.919,
+      "nodes": 12,
+      "branches": 18
+    },
+    "0/2": {
+      "us": 15.183,
+      "cpu_us": 14.741,
+      "nodes": 16,
+      "branches": 30
+    },
+    "1/1": {
+      "us": 32.929,
+      "cpu_us": 32.378,
+      "nodes": 8,
+      "branches": 10
+    },
+    "1/2": {
+      "us": 28.392,
+      "cpu_us": 27.951,
+      "nodes": 8,
+      "branches": 12
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 23,
+    "verify_us": 0.18312799999999999,
+    "0/1": {
+      "us": 7.761,
+      "cpu_us": 7.361,
+      "nodes": 3,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 6.89,
+      "cpu_us": 6.519,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 9.905,
+      "cpu_us": 9.514,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.452,
+      "cpu_us": 8.002,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 24,
+    "verify_us": 0.1829535,
+    "0/1": {
+      "us": 8.032,
+      "cpu_us": 7.631,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 7.021,
+      "cpu_us": 6.5,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.275,
+      "cpu_us": 9.804,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 9.895,
+      "cpu_us": 9.494,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 25,
+    "verify_us": 0.183684,
+    "0/1": {
+      "us": 9.564,
+      "cpu_us": 9.154,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.01,
+      "cpu_us": 6.58,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.085,
+      "cpu_us": 9.684,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.132,
+      "cpu_us": 7.741,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 26,
+    "verify_us": 0.18270750000000002,
+    "0/1": {
+      "us": 8.272,
+      "cpu_us": 7.891,
+      "nodes": 4,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 11.257,
+      "cpu_us": 10.436,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 14.492,
+      "cpu_us": 14.051,
+      "nodes": 4,
+      "branches": 5
+    },
+    "1/2": {
+      "us": 13.49,
+      "cpu_us": 13.1,
+      "nodes": 4,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 27,
+    "verify_us": 0.1832585,
+    "0/1": {
+      "us": 9.795,
+      "cpu_us": 9.263,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.46,
+      "cpu_us": 6.069,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.171,
+      "cpu_us": 6.77,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.361,
+      "cpu_us": 6.91,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 28,
+    "verify_us": 0.18287799999999999,
+    "0/1": {
+      "us": 9.084,
+      "cpu_us": 8.683,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.45,
+      "cpu_us": 6.059,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.17,
+      "cpu_us": 6.77,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.01,
+      "cpu_us": 6.619,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 29,
+    "verify_us": 0.18307849999999998,
+    "0/1": {
+      "us": 10.155,
+      "cpu_us": 9.755,
+      "nodes": 4,
+      "branches": 4
+    },
+    "0/2": {
+      "us": 7.552,
+      "cpu_us": 7.171,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 11.327,
+      "cpu_us": 10.936,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.492,
+      "cpu_us": 8.102,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 30,
+    "verify_us": 0.1827725,
+    "0/1": {
+      "us": 10.015,
+      "cpu_us": 9.584,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.41,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.161,
+      "cpu_us": 6.71,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.991,
+      "cpu_us": 6.61,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 31,
+    "verify_us": 0.182993,
+    "0/1": {
+      "us": 8.582,
+      "cpu_us": 8.222,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 8.072,
+      "cpu_us": 7.672,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.246,
+      "cpu_us": 9.874,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.493,
+      "cpu_us": 8.102,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 32,
+    "verify_us": 0.182738,
+    "0/1": {
+      "us": 9.404,
+      "cpu_us": 8.994,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.47,
+      "cpu_us": 6.049,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.041,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.961,
+      "cpu_us": 6.59,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 33,
+    "verify_us": 0.183639,
+    "0/1": {
+      "us": 8.803,
+      "cpu_us": 8.433,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.33,
+      "cpu_us": 5.939,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.101,
+      "cpu_us": 6.67,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.98,
+      "cpu_us": 6.61,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 34,
+    "verify_us": 0.1827625,
+    "0/1": {
+      "us": 10.355,
+      "cpu_us": 9.855,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 7.061,
+      "cpu_us": 6.68,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 10.856,
+      "cpu_us": 10.466,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.272,
+      "cpu_us": 7.912,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 35,
+    "verify_us": 0.183449,
+    "0/1": {
+      "us": 10.196,
+      "cpu_us": 9.814,
+      "nodes": 4,
+      "branches": 4
+    },
+    "0/2": {
+      "us": 9.684,
+      "cpu_us": 9.234,
+      "nodes": 6,
+      "branches": 10
+    },
+    "1/1": {
+      "us": 10.596,
+      "cpu_us": 10.185,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.232,
+      "cpu_us": 7.872,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 36,
+    "verify_us": 0.182848,
+    "0/1": {
+      "us": 10.336,
+      "cpu_us": 9.905,
+      "nodes": 5,
+      "branches": 8
+    },
+    "0/2": {
+      "us": 8.322,
+      "cpu_us": 7.932,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 9.544,
+      "cpu_us": 9.173,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.313,
+      "cpu_us": 7.952,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 37,
+    "verify_us": 0.183013,
+    "0/1": {
+      "us": 9.524,
+      "cpu_us": 9.123,
+      "nodes": 3,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 11.367,
+      "cpu_us": 10.966,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 12.409,
+      "cpu_us": 12.028,
+      "nodes": 3,
+      "branches": 3
+    },
+    "1/2": {
+      "us": 18.117,
+      "cpu_us": 17.657,
+      "nodes": 5,
+      "branches": 8
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 38,
+    "verify_us": 0.189508,
+    "0/1": {
+      "us": 8.162,
+      "cpu_us": 7.792,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 9.094,
+      "cpu_us": 8.673,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 11.627,
+      "cpu_us": 11.207,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 9.524,
+      "cpu_us": 9.174,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 39,
+    "verify_us": 0.18308850000000002,
+    "0/1": {
+      "us": 8.222,
+      "cpu_us": 7.811,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 6.77,
+      "cpu_us": 6.38,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 8.523,
+      "cpu_us": 8.142,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 8.452,
+      "cpu_us": 8.092,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 40,
+    "verify_us": 0.182863,
+    "0/1": {
+      "us": 13.72,
+      "cpu_us": 12.458,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.621,
+      "cpu_us": 7.0,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 12.349,
+      "cpu_us": 11.958,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 9.524,
+      "cpu_us": 9.113,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 41,
+    "verify_us": 0.1831035,
+    "0/1": {
+      "us": 7.731,
+      "cpu_us": 7.371,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.35,
+      "cpu_us": 5.938,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 6.98,
+      "cpu_us": 6.569,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.97,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 42,
+    "verify_us": 0.1834135,
+    "0/1": {
+      "us": 7.28,
+      "cpu_us": 6.901,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.36,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.011,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.951,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 43,
+    "verify_us": 0.18308850000000002,
+    "0/1": {
+      "us": 11.407,
+      "cpu_us": 10.936,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.48,
+      "cpu_us": 6.059,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.14,
+      "cpu_us": 6.73,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.011,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 44,
+    "verify_us": 0.182918,
+    "0/1": {
+      "us": 9.224,
+      "cpu_us": 8.843,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.41,
+      "cpu_us": 6.009,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.081,
+      "cpu_us": 6.679,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.97,
+      "cpu_us": 6.619,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 45,
+    "verify_us": 0.182252,
+    "0/1": {
+      "us": 17.876,
+      "cpu_us": 17.326,
+      "nodes": 12,
+      "branches": 21
+    },
+    "0/2": {
+      "us": 16.675,
+      "cpu_us": 16.264,
+      "nodes": 14,
+      "branches": 26
+    },
+    "1/1": {
+      "us": 13.54,
+      "cpu_us": 13.11,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 10.175,
+      "cpu_us": 9.784,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 46,
+    "verify_us": 0.183779,
+    "0/1": {
+      "us": 15.102,
+      "cpu_us": 14.581,
+      "nodes": 5,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 8.803,
+      "cpu_us": 8.102,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 14.312,
+      "cpu_us": 13.31,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.373,
+      "cpu_us": 7.992,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 47,
+    "verify_us": 0.182868,
+    "0/1": {
+      "us": 10.125,
+      "cpu_us": 9.684,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.01,
+      "cpu_us": 6.559,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 11.558,
+      "cpu_us": 11.146,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.413,
+      "cpu_us": 8.022,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 48,
+    "verify_us": 0.18273750000000002,
+    "0/1": {
+      "us": 9.494,
+      "cpu_us": 9.103,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.379,
+      "cpu_us": 5.999,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.451,
+      "cpu_us": 6.961,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.981,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 49,
+    "verify_us": 0.18889699999999998,
+    "0/1": {
+      "us": 10.375,
+      "cpu_us": 9.975,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.4,
+      "cpu_us": 5.969,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.221,
+      "cpu_us": 6.84,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.01,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 50,
+    "verify_us": 0.1952065,
+    "0/1": {
+      "us": 9.815,
+      "cpu_us": 9.374,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.409,
+      "cpu_us": 5.999,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.191,
+      "cpu_us": 6.8,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.991,
+      "cpu_us": 6.619,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 51,
+    "verify_us": 0.182898,
+    "0/1": {
+      "us": 9.975,
+      "cpu_us": 9.554,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.37,
+      "cpu_us": 5.969,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.101,
+      "cpu_us": 6.71,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.99,
+      "cpu_us": 6.609,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 52,
+    "verify_us": 0.1916815,
+    "0/1": {
+      "us": 8.733,
+      "cpu_us": 8.292,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.459,
+      "cpu_us": 6.049,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.161,
+      "cpu_us": 6.73,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.991,
+      "cpu_us": 6.619,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 53,
+    "verify_us": 0.182748,
+    "0/1": {
+      "us": 9.043,
+      "cpu_us": 8.653,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.339,
+      "cpu_us": 5.949,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.031,
+      "cpu_us": 6.59,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.071,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 54,
+    "verify_us": 0.1824425,
+    "0/1": {
+      "us": 8.592,
+      "cpu_us": 8.223,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.379,
+      "cpu_us": 6.009,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.01,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.941,
+      "cpu_us": 6.579,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 55,
+    "verify_us": 0.1908695,
+    "0/1": {
+      "us": 7.892,
+      "cpu_us": 7.512,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.319,
+      "cpu_us": 5.949,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.02,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.99,
+      "cpu_us": 6.58,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 56,
+    "verify_us": 0.182968,
+    "0/1": {
+      "us": 8.683,
+      "cpu_us": 8.292,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.359,
+      "cpu_us": 5.959,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.031,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.001,
+      "cpu_us": 6.64,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 57,
+    "verify_us": 0.182998,
+    "0/1": {
+      "us": 7.231,
+      "cpu_us": 6.76,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.4,
+      "cpu_us": 5.989,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.091,
+      "cpu_us": 6.67,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.931,
+      "cpu_us": 6.559,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 58,
+    "verify_us": 0.19088999999999998,
+    "0/1": {
+      "us": 9.364,
+      "cpu_us": 8.954,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.369,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.12,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.991,
+      "cpu_us": 6.61,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 59,
+    "verify_us": 0.182923,
+    "0/1": {
+      "us": 6.89,
+      "cpu_us": 6.55,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.4,
+      "cpu_us": 6.049,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.111,
+      "cpu_us": 6.73,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.001,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 60,
+    "verify_us": 0.182828,
+    "0/1": {
+      "us": 6.65,
+      "cpu_us": 6.27,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.3,
+      "cpu_us": 5.939,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 6.99,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.921,
+      "cpu_us": 6.57,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 61,
+    "verify_us": 0.18473050000000002,
+    "0/1": {
+      "us": 12.749,
+      "cpu_us": 12.358,
+      "nodes": 5,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 8.483,
+      "cpu_us": 8.072,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 12.709,
+      "cpu_us": 12.309,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 9.675,
+      "cpu_us": 9.314,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 62,
+    "verify_us": 0.1831635,
+    "0/1": {
+      "us": 10.475,
+      "cpu_us": 10.095,
+      "nodes": 4,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 7.09,
+      "cpu_us": 6.71,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 10.736,
+      "cpu_us": 10.366,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.182,
+      "cpu_us": 7.811,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 63,
+    "verify_us": 0.213614,
+    "0/1": {
+      "us": 17.827,
+      "cpu_us": 16.474,
+      "nodes": 5,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 18.848,
+      "cpu_us": 18.247,
+      "nodes": 10,
+      "branches": 18
+    },
+    "1/1": {
+      "us": 13.43,
+      "cpu_us": 12.999,
+      "nodes": 3,
+      "branches": 3
+    },
+    "1/2": {
+      "us": 17.516,
+      "cpu_us": 17.015,
+      "nodes": 5,
+      "branches": 8
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 64,
+    "verify_us": 0.18308850000000002,
+    "0/1": {
+      "us": 9.524,
+      "cpu_us": 9.094,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 6.82,
+      "cpu_us": 6.429,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 8.713,
+      "cpu_us": 8.292,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 8.443,
+      "cpu_us": 8.092,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 65,
+    "verify_us": 0.182763,
+    "0/1": {
+      "us": 9.323,
+      "cpu_us": 8.903,
+      "nodes": 5,
+      "branches": 8
+    },
+    "0/2": {
+      "us": 7.151,
+      "cpu_us": 6.74,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 11.086,
+      "cpu_us": 10.586,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.382,
+      "cpu_us": 8.012,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 66,
+    "verify_us": 0.21197649999999998,
+    "0/1": {
+      "us": 10.796,
+      "cpu_us": 10.376,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 8.303,
+      "cpu_us": 7.681,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.245,
+      "cpu_us": 9.844,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 9.294,
+      "cpu_us": 8.943,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 67,
+    "verify_us": 0.182367,
+    "0/1": {
+      "us": 7.811,
+      "cpu_us": 7.411,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.38,
+      "cpu_us": 5.989,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.14,
+      "cpu_us": 6.76,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.981,
+      "cpu_us": 6.64,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 68,
+    "verify_us": 0.1830685,
+    "0/1": {
+      "us": 9.935,
+      "cpu_us": 9.574,
+      "nodes": 5,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 12.508,
+      "cpu_us": 12.138,
+      "nodes": 9,
+      "branches": 16
+    },
+    "1/1": {
+      "us": 12.018,
+      "cpu_us": 11.647,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 11.106,
+      "cpu_us": 10.716,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 69,
+    "verify_us": 0.19309800000000002,
+    "0/1": {
+      "us": 11.828,
+      "cpu_us": 11.397,
+      "nodes": 5,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 8.933,
+      "cpu_us": 8.553,
+      "nodes": 6,
+      "branches": 10
+    },
+    "1/1": {
+      "us": 11.957,
+      "cpu_us": 11.608,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.352,
+      "cpu_us": 7.992,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 70,
+    "verify_us": 0.18287299999999998,
+    "0/1": {
+      "us": 10.055,
+      "cpu_us": 9.665,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 6.45,
+      "cpu_us": 6.069,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 8.843,
+      "cpu_us": 8.482,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 8.472,
+      "cpu_us": 7.962,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 71,
+    "verify_us": 0.1838795,
+    "0/1": {
+      "us": 10.926,
+      "cpu_us": 10.555,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.59,
+      "cpu_us": 6.219,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.15,
+      "cpu_us": 6.76,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.991,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 72,
+    "verify_us": 0.183038,
+    "0/1": {
+      "us": 10.996,
+      "cpu_us": 10.626,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.43,
+      "cpu_us": 6.059,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.131,
+      "cpu_us": 6.71,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.031,
+      "cpu_us": 6.669,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 73,
+    "verify_us": 0.1828125,
+    "0/1": {
+      "us": 8.303,
+      "cpu_us": 7.922,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.51,
+      "cpu_us": 6.139,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.115,
+      "cpu_us": 9.685,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 9.594,
+      "cpu_us": 9.204,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 74,
+    "verify_us": 0.18220699999999998,
+    "0/1": {
+      "us": 9.545,
+      "cpu_us": 9.144,
+      "nodes": 4,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 7.191,
+      "cpu_us": 6.81,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 12.188,
+      "cpu_us": 11.788,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 9.704,
+      "cpu_us": 9.353,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 75,
+    "verify_us": 0.182948,
+    "0/1": {
+      "us": 8.012,
+      "cpu_us": 7.621,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.319,
+      "cpu_us": 5.939,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.051,
+      "cpu_us": 6.67,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.001,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 76,
+    "verify_us": 0.182968,
+    "0/1": {
+      "us": 7.421,
+      "cpu_us": 7.01,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.449,
+      "cpu_us": 6.079,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.195,
+      "cpu_us": 9.784,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.442,
+      "cpu_us": 8.082,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 77,
+    "verify_us": 0.18291300000000002,
+    "0/1": {
+      "us": 7.812,
+      "cpu_us": 7.411,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.79,
+      "cpu_us": 6.409,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.896,
+      "cpu_us": 10.485,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 10.195,
+      "cpu_us": 9.844,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 78,
+    "verify_us": 0.1829885,
+    "0/1": {
+      "us": 8.703,
+      "cpu_us": 8.262,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.34,
+      "cpu_us": 5.949,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.041,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.991,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 79,
+    "verify_us": 0.1894075,
+    "0/1": {
+      "us": 140.079,
+      "cpu_us": 139.056,
+      "nodes": 107,
+      "branches": 209
+    },
+    "0/2": {
+      "us": 95.262,
+      "cpu_us": 94.8,
+      "nodes": 131,
+      "branches": 260
+    },
+    "1/1": {
+      "us": 176.203,
+      "cpu_us": 175.731,
+      "nodes": 47,
+      "branches": 80
+    },
+    "1/2": {
+      "us": 149.323,
+      "cpu_us": 148.861,
+      "nodes": 52,
+      "branches": 92
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 80,
+    "verify_us": 0.18311349999999998,
+    "0/1": {
+      "us": 10.035,
+      "cpu_us": 9.544,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.399,
+      "cpu_us": 6.028,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.14,
+      "cpu_us": 6.75,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.98,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 81,
+    "verify_us": 0.182923,
+    "0/1": {
+      "us": 11.327,
+      "cpu_us": 10.886,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.499,
+      "cpu_us": 6.059,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.191,
+      "cpu_us": 6.79,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.041,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 82,
+    "verify_us": 0.1830985,
+    "0/1": {
+      "us": 8.753,
+      "cpu_us": 8.342,
+      "nodes": 3,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 8.733,
+      "cpu_us": 8.323,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 11.056,
+      "cpu_us": 10.615,
+      "nodes": 3,
+      "branches": 3
+    },
+    "1/2": {
+      "us": 11.937,
+      "cpu_us": 11.517,
+      "nodes": 4,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 83,
+    "verify_us": 0.182758,
+    "0/1": {
+      "us": 8.122,
+      "cpu_us": 7.651,
+      "nodes": 4,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 10.096,
+      "cpu_us": 9.645,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 11.878,
+      "cpu_us": 11.487,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.924,
+      "cpu_us": 8.543,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 84,
+    "verify_us": 0.182923,
+    "0/1": {
+      "us": 9.504,
+      "cpu_us": 9.044,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.449,
+      "cpu_us": 6.059,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.071,
+      "cpu_us": 6.69,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.97,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 85,
+    "verify_us": 0.182803,
+    "0/1": {
+      "us": 18.958,
+      "cpu_us": 18.437,
+      "nodes": 13,
+      "branches": 23
+    },
+    "0/2": {
+      "us": 12.339,
+      "cpu_us": 11.677,
+      "nodes": 13,
+      "branches": 24
+    },
+    "1/1": {
+      "us": 9.404,
+      "cpu_us": 9.003,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.432,
+      "cpu_us": 8.052,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 86,
+    "verify_us": 0.182688,
+    "0/1": {
+      "us": 9.364,
+      "cpu_us": 8.953,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.45,
+      "cpu_us": 6.028,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.13,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.05,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 87,
+    "verify_us": 0.18294300000000002,
+    "0/1": {
+      "us": 7.401,
+      "cpu_us": 7.021,
+      "nodes": 4,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 10.296,
+      "cpu_us": 9.895,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 11.638,
+      "cpu_us": 11.227,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 11.347,
+      "cpu_us": 10.976,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 88,
+    "verify_us": 0.189553,
+    "0/1": {
+      "us": 9.515,
+      "cpu_us": 9.143,
+      "nodes": 3,
+      "branches": 4
+    },
+    "0/2": {
+      "us": 7.28,
+      "cpu_us": 6.901,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 9.234,
+      "cpu_us": 8.783,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.242,
+      "cpu_us": 7.862,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 89,
+    "verify_us": 0.182923,
+    "0/1": {
+      "us": 7.692,
+      "cpu_us": 7.271,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.329,
+      "cpu_us": 5.939,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.05,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.981,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 90,
+    "verify_us": 0.182963,
+    "0/1": {
+      "us": 8.964,
+      "cpu_us": 8.523,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.41,
+      "cpu_us": 6.029,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.06,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.99,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 91,
+    "verify_us": 0.19014850000000003,
+    "0/1": {
+      "us": 7.331,
+      "cpu_us": 6.75,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.43,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.081,
+      "cpu_us": 6.69,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.961,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 92,
+    "verify_us": 0.18278299999999997,
+    "0/1": {
+      "us": 9.614,
+      "cpu_us": 9.234,
+      "nodes": 10,
+      "branches": 15
+    },
+    "0/2": {
+      "us": 15.743,
+      "cpu_us": 15.373,
+      "nodes": 11,
+      "branches": 20
+    },
+    "1/1": {
+      "us": 11.347,
+      "cpu_us": 10.926,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 9.694,
+      "cpu_us": 9.334,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 93,
+    "verify_us": 0.1838995,
+    "0/1": {
+      "us": 9.134,
+      "cpu_us": 8.783,
+      "nodes": 5,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 8.493,
+      "cpu_us": 8.122,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 9.184,
+      "cpu_us": 8.813,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.523,
+      "cpu_us": 8.152,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 94,
+    "verify_us": 0.1828175,
+    "0/1": {
+      "us": 7.171,
+      "cpu_us": 6.77,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.41,
+      "cpu_us": 6.049,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.07,
+      "cpu_us": 6.67,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.981,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 95,
+    "verify_us": 0.182748,
+    "0/1": {
+      "us": 11.247,
+      "cpu_us": 10.846,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.379,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.131,
+      "cpu_us": 6.72,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.99,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 96,
+    "verify_us": 0.183023,
+    "0/1": {
+      "us": 11.397,
+      "cpu_us": 10.987,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 12.318,
+      "cpu_us": 11.878,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 19.569,
+      "cpu_us": 19.108,
+      "nodes": 5,
+      "branches": 7
+    },
+    "1/2": {
+      "us": 28.072,
+      "cpu_us": 27.521,
+      "nodes": 9,
+      "branches": 16
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 97,
+    "verify_us": 0.1823725,
+    "0/1": {
+      "us": 12.398,
+      "cpu_us": 11.968,
+      "nodes": 4,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 7.872,
+      "cpu_us": 7.481,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 15.063,
+      "cpu_us": 14.662,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 10.997,
+      "cpu_us": 10.596,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 98,
+    "verify_us": 0.18328350000000002,
+    "0/1": {
+      "us": 10.766,
+      "cpu_us": 10.355,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.429,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.13,
+      "cpu_us": 6.74,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.94,
+      "cpu_us": 6.55,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 99,
+    "verify_us": 0.20115,
+    "0/1": {
+      "us": 18.247,
+      "cpu_us": 17.817,
+      "nodes": 11,
+      "branches": 20
+    },
+    "0/2": {
+      "us": 10.997,
+      "cpu_us": 10.606,
+      "nodes": 11,
+      "branches": 20
+    },
+    "1/1": {
+      "us": 13.51,
+      "cpu_us": 13.079,
+      "nodes": 3,
+      "branches": 3
+    },
+    "1/2": {
+      "us": 16.955,
+      "cpu_us": 16.434,
+      "nodes": 5,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 100,
+    "verify_us": 0.1826625,
+    "0/1": {
+      "us": 9.725,
+      "cpu_us": 9.334,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 7.431,
+      "cpu_us": 7.05,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 12.048,
+      "cpu_us": 11.648,
+      "nodes": 3,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 13.85,
+      "cpu_us": 13.49,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 101,
+    "verify_us": 0.182953,
+    "0/1": {
+      "us": 7.281,
+      "cpu_us": 6.84,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 6.439,
+      "cpu_us": 6.029,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.524,
+      "cpu_us": 9.113,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.193,
+      "cpu_us": 7.832,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 102,
+    "verify_us": 0.183008,
+    "0/1": {
+      "us": 7.632,
+      "cpu_us": 7.261,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 7.001,
+      "cpu_us": 6.619,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 9.294,
+      "cpu_us": 8.913,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.183,
+      "cpu_us": 7.811,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 103,
+    "verify_us": 0.18316849999999998,
+    "0/1": {
+      "us": 67.53,
+      "cpu_us": 66.959,
+      "nodes": 23,
+      "branches": 43
+    },
+    "0/2": {
+      "us": 19.649,
+      "cpu_us": 19.129,
+      "nodes": 23,
+      "branches": 44
+    },
+    "1/1": {
+      "us": 26.37,
+      "cpu_us": 25.859,
+      "nodes": 6,
+      "branches": 9
+    },
+    "1/2": {
+      "us": 24.467,
+      "cpu_us": 24.006,
+      "nodes": 6,
+      "branches": 10
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 104,
+    "verify_us": 0.182983,
+    "0/1": {
+      "us": 11.006,
+      "cpu_us": 10.516,
+      "nodes": 5,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 10.065,
+      "cpu_us": 9.675,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 11.848,
+      "cpu_us": 11.457,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.352,
+      "cpu_us": 7.992,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 105,
+    "verify_us": 0.1837295,
+    "0/1": {
+      "us": 8.432,
+      "cpu_us": 8.002,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 6.66,
+      "cpu_us": 6.299,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.745,
+      "cpu_us": 9.364,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.333,
+      "cpu_us": 7.971,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 106,
+    "verify_us": 0.18284299999999998,
+    "0/1": {
+      "us": 13.69,
+      "cpu_us": 13.15,
+      "nodes": 6,
+      "branches": 9
+    },
+    "0/2": {
+      "us": 11.547,
+      "cpu_us": 11.076,
+      "nodes": 9,
+      "branches": 16
+    },
+    "1/1": {
+      "us": 9.864,
+      "cpu_us": 9.484,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.422,
+      "cpu_us": 8.062,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 107,
+    "verify_us": 0.182838,
+    "0/1": {
+      "us": 8.763,
+      "cpu_us": 8.393,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.81,
+      "cpu_us": 6.349,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.043,
+      "cpu_us": 8.663,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 8.643,
+      "cpu_us": 8.272,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 108,
+    "verify_us": 0.18288300000000002,
+    "0/1": {
+      "us": 8.933,
+      "cpu_us": 8.562,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.37,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.05,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.351,
+      "cpu_us": 6.74,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 109,
+    "verify_us": 0.182893,
+    "0/1": {
+      "us": 9.384,
+      "cpu_us": 8.964,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.509,
+      "cpu_us": 6.079,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.19,
+      "cpu_us": 6.8,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.031,
+      "cpu_us": 6.67,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 110,
+    "verify_us": 0.182848,
+    "0/1": {
+      "us": 45.388,
+      "cpu_us": 44.426,
+      "nodes": 33,
+      "branches": 60
+    },
+    "0/2": {
+      "us": 28.963,
+      "cpu_us": 28.442,
+      "nodes": 43,
+      "branches": 84
+    },
+    "1/1": {
+      "us": 16.425,
+      "cpu_us": 16.004,
+      "nodes": 4,
+      "branches": 5
+    },
+    "1/2": {
+      "us": 14.862,
+      "cpu_us": 14.481,
+      "nodes": 4,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 111,
+    "verify_us": 0.1829985,
+    "0/1": {
+      "us": 8.773,
+      "cpu_us": 8.362,
+      "nodes": 4,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 7.471,
+      "cpu_us": 7.081,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 10.176,
+      "cpu_us": 9.764,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.313,
+      "cpu_us": 7.952,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 112,
+    "verify_us": 0.18287299999999998,
+    "0/1": {
+      "us": 9.664,
+      "cpu_us": 9.254,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.539,
+      "cpu_us": 6.149,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.191,
+      "cpu_us": 6.79,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.001,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 113,
+    "verify_us": 0.1832535,
+    "0/1": {
+      "us": 9.394,
+      "cpu_us": 8.994,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.429,
+      "cpu_us": 5.969,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.1,
+      "cpu_us": 6.69,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.97,
+      "cpu_us": 6.56,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 114,
+    "verify_us": 0.183118,
+    "0/1": {
+      "us": 8.623,
+      "cpu_us": 8.202,
+      "nodes": 4,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 15.183,
+      "cpu_us": 14.782,
+      "nodes": 9,
+      "branches": 16
+    },
+    "1/1": {
+      "us": 11.517,
+      "cpu_us": 11.116,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.473,
+      "cpu_us": 8.072,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 115,
+    "verify_us": 0.1830235,
+    "0/1": {
+      "us": 16.995,
+      "cpu_us": 16.544,
+      "nodes": 12,
+      "branches": 19
+    },
+    "0/2": {
+      "us": 16.976,
+      "cpu_us": 16.515,
+      "nodes": 12,
+      "branches": 22
+    },
+    "1/1": {
+      "us": 9.374,
+      "cpu_us": 9.004,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 13.47,
+      "cpu_us": 12.508,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 116,
+    "verify_us": 0.182838,
+    "0/1": {
+      "us": 9.885,
+      "cpu_us": 9.444,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.44,
+      "cpu_us": 6.039,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.271,
+      "cpu_us": 6.921,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.02,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 117,
+    "verify_us": 0.182968,
+    "0/1": {
+      "us": 8.984,
+      "cpu_us": 8.573,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.54,
+      "cpu_us": 6.179,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.044,
+      "cpu_us": 8.653,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 8.383,
+      "cpu_us": 8.012,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 118,
+    "verify_us": 0.182858,
+    "0/1": {
+      "us": 9.735,
+      "cpu_us": 9.324,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.561,
+      "cpu_us": 7.12,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.254,
+      "cpu_us": 8.833,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 8.573,
+      "cpu_us": 8.192,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 119,
+    "verify_us": 0.182803,
+    "0/1": {
+      "us": 12.91,
+      "cpu_us": 11.968,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.33,
+      "cpu_us": 5.959,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.051,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.931,
+      "cpu_us": 6.569,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 120,
+    "verify_us": 0.1827675,
+    "0/1": {
+      "us": 9.334,
+      "cpu_us": 8.913,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.359,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.051,
+      "cpu_us": 6.67,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.971,
+      "cpu_us": 6.61,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 121,
+    "verify_us": 0.182848,
+    "0/1": {
+      "us": 8.954,
+      "cpu_us": 8.573,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.369,
+      "cpu_us": 5.969,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.02,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.98,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 122,
+    "verify_us": 0.182978,
+    "0/1": {
+      "us": 8.773,
+      "cpu_us": 8.332,
+      "nodes": 3,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 8.973,
+      "cpu_us": 8.603,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 11.808,
+      "cpu_us": 11.457,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.463,
+      "cpu_us": 8.112,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 123,
+    "verify_us": 0.1825375,
+    "0/1": {
+      "us": 7.702,
+      "cpu_us": 7.281,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.359,
+      "cpu_us": 5.959,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.161,
+      "cpu_us": 6.77,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.001,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 124,
+    "verify_us": 0.1827425,
+    "0/1": {
+      "us": 9.354,
+      "cpu_us": 8.994,
+      "nodes": 6,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 9.665,
+      "cpu_us": 9.304,
+      "nodes": 6,
+      "branches": 10
+    },
+    "1/1": {
+      "us": 9.754,
+      "cpu_us": 9.394,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.323,
+      "cpu_us": 7.962,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 125,
+    "verify_us": 0.18316849999999998,
+    "0/1": {
+      "us": 9.514,
+      "cpu_us": 9.094,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 9.364,
+      "cpu_us": 8.943,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 42.654,
+      "cpu_us": 42.172,
+      "nodes": 13,
+      "branches": 21
+    },
+    "1/2": {
+      "us": 49.674,
+      "cpu_us": 49.132,
+      "nodes": 16,
+      "branches": 30
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 126,
+    "verify_us": 0.1829835,
+    "0/1": {
+      "us": 9.294,
+      "cpu_us": 8.893,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.369,
+      "cpu_us": 5.999,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.08,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.99,
+      "cpu_us": 6.659,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 127,
+    "verify_us": 0.1894475,
+    "0/1": {
+      "us": 19.939,
+      "cpu_us": 19.399,
+      "nodes": 16,
+      "branches": 27
+    },
+    "0/2": {
+      "us": 16.855,
+      "cpu_us": 16.334,
+      "nodes": 16,
+      "branches": 30
+    },
+    "1/1": {
+      "us": 12.419,
+      "cpu_us": 12.018,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 9.765,
+      "cpu_us": 9.384,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 128,
+    "verify_us": 0.18293299999999998,
+    "0/1": {
+      "us": 9.284,
+      "cpu_us": 8.853,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.44,
+      "cpu_us": 6.039,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.111,
+      "cpu_us": 6.74,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.15,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 129,
+    "verify_us": 0.182327,
+    "0/1": {
+      "us": 10.025,
+      "cpu_us": 9.554,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.389,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.441,
+      "cpu_us": 6.79,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.441,
+      "cpu_us": 7.091,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 130,
+    "verify_us": 0.184636,
+    "0/1": {
+      "us": 7.331,
+      "cpu_us": 6.98,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.449,
+      "cpu_us": 6.059,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.061,
+      "cpu_us": 6.71,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.041,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 131,
+    "verify_us": 0.182918,
+    "0/1": {
+      "us": 10.095,
+      "cpu_us": 9.734,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.9,
+      "cpu_us": 6.519,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 11.427,
+      "cpu_us": 11.006,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 10.175,
+      "cpu_us": 9.805,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 132,
+    "verify_us": 0.182758,
+    "0/1": {
+      "us": 7.952,
+      "cpu_us": 7.551,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.389,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.071,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.021,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 133,
+    "verify_us": 0.18303299999999997,
+    "0/1": {
+      "us": 8.142,
+      "cpu_us": 7.761,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 9.544,
+      "cpu_us": 9.134,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 11.007,
+      "cpu_us": 10.575,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.263,
+      "cpu_us": 7.912,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 134,
+    "verify_us": 0.182963,
+    "0/1": {
+      "us": 9.073,
+      "cpu_us": 8.683,
+      "nodes": 4,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 8.203,
+      "cpu_us": 7.842,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 11.327,
+      "cpu_us": 10.916,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 9.504,
+      "cpu_us": 9.143,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 135,
+    "verify_us": 0.1831635,
+    "0/1": {
+      "us": 10.345,
+      "cpu_us": 9.984,
+      "nodes": 7,
+      "branches": 10
+    },
+    "0/2": {
+      "us": 15.383,
+      "cpu_us": 14.862,
+      "nodes": 8,
+      "branches": 14
+    },
+    "1/1": {
+      "us": 19.79,
+      "cpu_us": 19.169,
+      "nodes": 4,
+      "branches": 4
+    },
+    "1/2": {
+      "us": 24.857,
+      "cpu_us": 24.156,
+      "nodes": 5,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 136,
+    "verify_us": 0.183724,
+    "0/1": {
+      "us": 11.126,
+      "cpu_us": 10.666,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.47,
+      "cpu_us": 6.009,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.15,
+      "cpu_us": 6.71,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.95,
+      "cpu_us": 6.58,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 137,
+    "verify_us": 0.182718,
+    "0/1": {
+      "us": 12.649,
+      "cpu_us": 12.188,
+      "nodes": 6,
+      "branches": 9
+    },
+    "0/2": {
+      "us": 37.806,
+      "cpu_us": 37.335,
+      "nodes": 30,
+      "branches": 58
+    },
+    "1/1": {
+      "us": 13.18,
+      "cpu_us": 12.759,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.463,
+      "cpu_us": 8.082,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 138,
+    "verify_us": 0.182763,
+    "0/1": {
+      "us": 11.297,
+      "cpu_us": 10.826,
+      "nodes": 5,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 7.952,
+      "cpu_us": 7.551,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 14.662,
+      "cpu_us": 14.262,
+      "nodes": 3,
+      "branches": 3
+    },
+    "1/2": {
+      "us": 13.62,
+      "cpu_us": 13.259,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 139,
+    "verify_us": 0.182928,
+    "0/1": {
+      "us": 9.565,
+      "cpu_us": 9.144,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.41,
+      "cpu_us": 5.999,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.17,
+      "cpu_us": 6.79,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.93,
+      "cpu_us": 6.58,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 140,
+    "verify_us": 0.183003,
+    "0/1": {
+      "us": 27.201,
+      "cpu_us": 26.7,
+      "nodes": 23,
+      "branches": 43
+    },
+    "0/2": {
+      "us": 19.108,
+      "cpu_us": 18.608,
+      "nodes": 23,
+      "branches": 44
+    },
+    "1/1": {
+      "us": 14.702,
+      "cpu_us": 14.301,
+      "nodes": 4,
+      "branches": 4
+    },
+    "1/2": {
+      "us": 35.193,
+      "cpu_us": 34.671,
+      "nodes": 10,
+      "branches": 18
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 141,
+    "verify_us": 0.200464,
+    "0/1": {
+      "us": 11.607,
+      "cpu_us": 11.166,
+      "nodes": 4,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 10.145,
+      "cpu_us": 9.724,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 13.831,
+      "cpu_us": 13.33,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 12.128,
+      "cpu_us": 11.757,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 142,
+    "verify_us": 0.1832335,
+    "0/1": {
+      "us": 8.743,
+      "cpu_us": 8.252,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.409,
+      "cpu_us": 6.029,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.191,
+      "cpu_us": 6.8,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.281,
+      "cpu_us": 6.73,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 143,
+    "verify_us": 0.18291300000000002,
+    "0/1": {
+      "us": 10.846,
+      "cpu_us": 10.476,
+      "nodes": 5,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 9.544,
+      "cpu_us": 9.144,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 12.008,
+      "cpu_us": 11.617,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 9.254,
+      "cpu_us": 8.893,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 144,
+    "verify_us": 0.182918,
+    "0/1": {
+      "us": 9.764,
+      "cpu_us": 9.364,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.381,
+      "cpu_us": 7.001,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.355,
+      "cpu_us": 9.975,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.142,
+      "cpu_us": 7.781,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 145,
+    "verify_us": 0.1828025,
+    "0/1": {
+      "us": 9.044,
+      "cpu_us": 8.632,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.449,
+      "cpu_us": 6.039,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.021,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.01,
+      "cpu_us": 6.64,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 146,
+    "verify_us": 0.1828175,
+    "0/1": {
+      "us": 11.157,
+      "cpu_us": 10.746,
+      "nodes": 6,
+      "branches": 8
+    },
+    "0/2": {
+      "us": 15.233,
+      "cpu_us": 14.852,
+      "nodes": 9,
+      "branches": 16
+    },
+    "1/1": {
+      "us": 17.897,
+      "cpu_us": 17.486,
+      "nodes": 6,
+      "branches": 8
+    },
+    "1/2": {
+      "us": 19.339,
+      "cpu_us": 18.928,
+      "nodes": 7,
+      "branches": 10
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 147,
+    "verify_us": 0.1827025,
+    "0/1": {
+      "us": 13.961,
+      "cpu_us": 13.57,
+      "nodes": 8,
+      "branches": 12
+    },
+    "0/2": {
+      "us": 16.715,
+      "cpu_us": 16.264,
+      "nodes": 10,
+      "branches": 18
+    },
+    "1/1": {
+      "us": 22.935,
+      "cpu_us": 22.444,
+      "nodes": 6,
+      "branches": 9
+    },
+    "1/2": {
+      "us": 54.621,
+      "cpu_us": 54.18,
+      "nodes": 14,
+      "branches": 26
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 148,
+    "verify_us": 0.183013,
+    "0/1": {
+      "us": 11.006,
+      "cpu_us": 10.595,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.359,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.06,
+      "cpu_us": 6.69,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.961,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 149,
+    "verify_us": 0.19107,
+    "0/1": {
+      "us": 11.327,
+      "cpu_us": 10.946,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.55,
+      "cpu_us": 6.109,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.091,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.061,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 150,
+    "verify_us": 0.182863,
+    "0/1": {
+      "us": 9.785,
+      "cpu_us": 9.354,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.75,
+      "cpu_us": 6.359,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.414,
+      "cpu_us": 8.984,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 8.503,
+      "cpu_us": 8.122,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 151,
+    "verify_us": 0.18297300000000002,
+    "0/1": {
+      "us": 13.44,
+      "cpu_us": 12.959,
+      "nodes": 4,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 8.042,
+      "cpu_us": 7.481,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 12.178,
+      "cpu_us": 11.677,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.282,
+      "cpu_us": 7.941,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 152,
+    "verify_us": 0.1959125,
+    "0/1": {
+      "us": 10.286,
+      "cpu_us": 9.815,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.45,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.13,
+      "cpu_us": 6.72,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.99,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 153,
+    "verify_us": 0.182833,
+    "0/1": {
+      "us": 12.629,
+      "cpu_us": 12.228,
+      "nodes": 7,
+      "branches": 10
+    },
+    "0/2": {
+      "us": 11.126,
+      "cpu_us": 10.686,
+      "nodes": 9,
+      "branches": 16
+    },
+    "1/1": {
+      "us": 9.824,
+      "cpu_us": 9.444,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.403,
+      "cpu_us": 8.062,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 154,
+    "verify_us": 0.1828925,
+    "0/1": {
+      "us": 8.813,
+      "cpu_us": 8.372,
+      "nodes": 4,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 10.957,
+      "cpu_us": 10.576,
+      "nodes": 6,
+      "branches": 10
+    },
+    "1/1": {
+      "us": 11.477,
+      "cpu_us": 11.077,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 10.025,
+      "cpu_us": 9.655,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 155,
+    "verify_us": 0.182938,
+    "0/1": {
+      "us": 7.781,
+      "cpu_us": 7.401,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.42,
+      "cpu_us": 6.029,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.021,
+      "cpu_us": 6.64,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.99,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 156,
+    "verify_us": 0.182778,
+    "0/1": {
+      "us": 9.284,
+      "cpu_us": 8.883,
+      "nodes": 9,
+      "branches": 13
+    },
+    "0/2": {
+      "us": 10.456,
+      "cpu_us": 10.034,
+      "nodes": 9,
+      "branches": 16
+    },
+    "1/1": {
+      "us": 15.574,
+      "cpu_us": 15.183,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/2": {
+      "us": 13.511,
+      "cpu_us": 13.109,
+      "nodes": 4,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 157,
+    "verify_us": 0.1827325,
+    "0/1": {
+      "us": 8.062,
+      "cpu_us": 7.551,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.53,
+      "cpu_us": 6.069,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.07,
+      "cpu_us": 6.64,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.99,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 158,
+    "verify_us": 0.18495599999999998,
+    "0/1": {
+      "us": 11.096,
+      "cpu_us": 10.686,
+      "nodes": 7,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 12.869,
+      "cpu_us": 12.459,
+      "nodes": 7,
+      "branches": 12
+    },
+    "1/1": {
+      "us": 17.977,
+      "cpu_us": 17.586,
+      "nodes": 5,
+      "branches": 5
+    },
+    "1/2": {
+      "us": 16.545,
+      "cpu_us": 16.154,
+      "nodes": 5,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 159,
+    "verify_us": 0.18303299999999997,
+    "0/1": {
+      "us": 7.33,
+      "cpu_us": 6.94,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.329,
+      "cpu_us": 5.959,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.17,
+      "cpu_us": 6.77,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.211,
+      "cpu_us": 6.83,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 160,
+    "verify_us": 0.182818,
+    "0/1": {
+      "us": 7.011,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.309,
+      "cpu_us": 5.949,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.041,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.0,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 161,
+    "verify_us": 0.183078,
+    "0/1": {
+      "us": 7.431,
+      "cpu_us": 6.961,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.45,
+      "cpu_us": 6.049,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.071,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.96,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 162,
+    "verify_us": 0.18390450000000003,
+    "0/1": {
+      "us": 7.922,
+      "cpu_us": 7.561,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 8.613,
+      "cpu_us": 8.232,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 9.654,
+      "cpu_us": 9.294,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.363,
+      "cpu_us": 8.022,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 163,
+    "verify_us": 0.1830185,
+    "0/1": {
+      "us": 9.414,
+      "cpu_us": 8.973,
+      "nodes": 7,
+      "branches": 9
+    },
+    "0/2": {
+      "us": 16.244,
+      "cpu_us": 15.834,
+      "nodes": 10,
+      "branches": 18
+    },
+    "1/1": {
+      "us": 9.534,
+      "cpu_us": 9.144,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.763,
+      "cpu_us": 8.382,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 164,
+    "verify_us": 0.18350899999999998,
+    "0/1": {
+      "us": 8.032,
+      "cpu_us": 7.651,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.369,
+      "cpu_us": 5.989,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.0,
+      "cpu_us": 6.61,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.95,
+      "cpu_us": 6.59,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 165,
+    "verify_us": 0.182963,
+    "0/1": {
+      "us": 10.456,
+      "cpu_us": 10.045,
+      "nodes": 4,
+      "branches": 5
+    },
+    "0/2": {
+      "us": 9.654,
+      "cpu_us": 9.253,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 11.547,
+      "cpu_us": 11.146,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.473,
+      "cpu_us": 8.112,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 166,
+    "verify_us": 0.183008,
+    "0/1": {
+      "us": 8.412,
+      "cpu_us": 8.022,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.54,
+      "cpu_us": 6.139,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 13.18,
+      "cpu_us": 12.779,
+      "nodes": 3,
+      "branches": 3
+    },
+    "1/2": {
+      "us": 33.369,
+      "cpu_us": 21.762,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 167,
+    "verify_us": 0.19813550000000002,
+    "0/1": {
+      "us": 9.144,
+      "cpu_us": 8.643,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.409,
+      "cpu_us": 5.999,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.311,
+      "cpu_us": 6.93,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.071,
+      "cpu_us": 6.64,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 168,
+    "verify_us": 0.1838495,
+    "0/1": {
+      "us": 9.674,
+      "cpu_us": 9.284,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.63,
+      "cpu_us": 6.239,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.806,
+      "cpu_us": 10.436,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.243,
+      "cpu_us": 7.882,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 169,
+    "verify_us": 0.182763,
+    "0/1": {
+      "us": 8.883,
+      "cpu_us": 8.453,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.682,
+      "cpu_us": 7.261,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.286,
+      "cpu_us": 9.404,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 10.225,
+      "cpu_us": 9.835,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 170,
+    "verify_us": 0.18288300000000002,
+    "0/1": {
+      "us": 9.734,
+      "cpu_us": 9.143,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.54,
+      "cpu_us": 6.139,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.461,
+      "cpu_us": 6.98,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.131,
+      "cpu_us": 6.72,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 171,
+    "verify_us": 0.182788,
+    "0/1": {
+      "us": 7.431,
+      "cpu_us": 7.041,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.24,
+      "cpu_us": 6.86,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 8.954,
+      "cpu_us": 8.552,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 8.483,
+      "cpu_us": 8.102,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 172,
+    "verify_us": 0.18287799999999999,
+    "0/1": {
+      "us": 9.844,
+      "cpu_us": 9.454,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.419,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.06,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.12,
+      "cpu_us": 6.73,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 173,
+    "verify_us": 0.183038,
+    "0/1": {
+      "us": 7.712,
+      "cpu_us": 7.281,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.37,
+      "cpu_us": 5.969,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.12,
+      "cpu_us": 6.74,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.95,
+      "cpu_us": 6.58,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 174,
+    "verify_us": 0.182788,
+    "0/1": {
+      "us": 9.834,
+      "cpu_us": 9.404,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.42,
+      "cpu_us": 6.029,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.061,
+      "cpu_us": 6.679,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.94,
+      "cpu_us": 6.58,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 175,
+    "verify_us": 0.184005,
+    "0/1": {
+      "us": 13.16,
+      "cpu_us": 12.729,
+      "nodes": 9,
+      "branches": 14
+    },
+    "0/2": {
+      "us": 17.647,
+      "cpu_us": 17.215,
+      "nodes": 13,
+      "branches": 24
+    },
+    "1/1": {
+      "us": 18.457,
+      "cpu_us": 17.996,
+      "nodes": 4,
+      "branches": 4
+    },
+    "1/2": {
+      "us": 19.098,
+      "cpu_us": 18.657,
+      "nodes": 5,
+      "branches": 6
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 176,
+    "verify_us": 0.182898,
+    "0/1": {
+      "us": 8.012,
+      "cpu_us": 7.652,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.8,
+      "cpu_us": 6.359,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 8.643,
+      "cpu_us": 8.262,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.012,
+      "cpu_us": 7.661,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 177,
+    "verify_us": 0.1828075,
+    "0/1": {
+      "us": 12.108,
+      "cpu_us": 11.727,
+      "nodes": 6,
+      "branches": 8
+    },
+    "0/2": {
+      "us": 9.354,
+      "cpu_us": 8.963,
+      "nodes": 7,
+      "branches": 12
+    },
+    "1/1": {
+      "us": 10.246,
+      "cpu_us": 9.855,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.332,
+      "cpu_us": 7.962,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 178,
+    "verify_us": 0.190099,
+    "0/1": {
+      "us": 9.885,
+      "cpu_us": 9.505,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.38,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.091,
+      "cpu_us": 6.72,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.99,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 179,
+    "verify_us": 0.182287,
+    "0/1": {
+      "us": 8.212,
+      "cpu_us": 7.822,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.66,
+      "cpu_us": 6.279,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.071,
+      "cpu_us": 6.689,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.02,
+      "cpu_us": 6.63,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 180,
+    "verify_us": 0.183053,
+    "0/1": {
+      "us": 8.152,
+      "cpu_us": 7.621,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.339,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.08,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.94,
+      "cpu_us": 6.58,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 181,
+    "verify_us": 0.18960300000000002,
+    "0/1": {
+      "us": 8.252,
+      "cpu_us": 7.862,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.43,
+      "cpu_us": 6.009,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.03,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.001,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 182,
+    "verify_us": 0.18273750000000002,
+    "0/1": {
+      "us": 8.713,
+      "cpu_us": 8.333,
+      "nodes": 3,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 9.194,
+      "cpu_us": 8.752,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 13.34,
+      "cpu_us": 12.949,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 15.012,
+      "cpu_us": 14.642,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 183,
+    "verify_us": 0.183053,
+    "0/1": {
+      "us": 13.03,
+      "cpu_us": 12.608,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 7.521,
+      "cpu_us": 7.11,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 13.6,
+      "cpu_us": 13.17,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.442,
+      "cpu_us": 8.072,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 184,
+    "verify_us": 0.1840395,
+    "0/1": {
+      "us": 11.397,
+      "cpu_us": 10.997,
+      "nodes": 4,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 8.072,
+      "cpu_us": 7.661,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 14.462,
+      "cpu_us": 12.188,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.523,
+      "cpu_us": 8.112,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 185,
+    "verify_us": 0.1828525,
+    "0/1": {
+      "us": 21.752,
+      "cpu_us": 21.281,
+      "nodes": 24,
+      "branches": 42
+    },
+    "0/2": {
+      "us": 20.471,
+      "cpu_us": 20.1,
+      "nodes": 31,
+      "branches": 60
+    },
+    "1/1": {
+      "us": 9.615,
+      "cpu_us": 9.234,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.203,
+      "cpu_us": 7.842,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 186,
+    "verify_us": 0.182938,
+    "0/1": {
+      "us": 9.204,
+      "cpu_us": 8.833,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 7.071,
+      "cpu_us": 6.68,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 12.378,
+      "cpu_us": 12.017,
+      "nodes": 3,
+      "branches": 3
+    },
+    "1/2": {
+      "us": 12.048,
+      "cpu_us": 11.668,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 187,
+    "verify_us": 0.1831435,
+    "0/1": {
+      "us": 9.364,
+      "cpu_us": 8.973,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.44,
+      "cpu_us": 6.009,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.171,
+      "cpu_us": 6.77,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.001,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 188,
+    "verify_us": 0.183023,
+    "0/1": {
+      "us": 182.953,
+      "cpu_us": 182.36,
+      "nodes": 214,
+      "branches": 421
+    },
+    "0/2": {
+      "us": 156.063,
+      "cpu_us": 155.56,
+      "nodes": 235,
+      "branches": 468
+    },
+    "1/1": {
+      "us": 683.079,
+      "cpu_us": 682.321,
+      "nodes": 242,
+      "branches": 470
+    },
+    "1/2": {
+      "us": 621.337,
+      "cpu_us": 620.78,
+      "nodes": 252,
+      "branches": 494
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 189,
+    "verify_us": 0.1907845,
+    "0/1": {
+      "us": 10.495,
+      "cpu_us": 10.065,
+      "nodes": 3,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 8.793,
+      "cpu_us": 8.422,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 11.687,
+      "cpu_us": 11.317,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.372,
+      "cpu_us": 7.991,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 190,
+    "verify_us": 0.182893,
+    "0/1": {
+      "us": 9.424,
+      "cpu_us": 9.004,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.43,
+      "cpu_us": 6.069,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.081,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.0,
+      "cpu_us": 6.61,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 191,
+    "verify_us": 0.1827975,
+    "0/1": {
+      "us": 8.352,
+      "cpu_us": 7.942,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 9.314,
+      "cpu_us": 8.953,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 9.995,
+      "cpu_us": 9.614,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 14.742,
+      "cpu_us": 14.371,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 192,
+    "verify_us": 0.1827025,
+    "0/1": {
+      "us": 7.061,
+      "cpu_us": 6.69,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 6.54,
+      "cpu_us": 6.19,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.494,
+      "cpu_us": 9.124,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 9.855,
+      "cpu_us": 9.464,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 193,
+    "verify_us": 0.183098,
+    "0/1": {
+      "us": 10.176,
+      "cpu_us": 9.514,
+      "nodes": 3,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 7.562,
+      "cpu_us": 7.14,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 11.407,
+      "cpu_us": 10.986,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 10.255,
+      "cpu_us": 9.824,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 194,
+    "verify_us": 0.182888,
+    "0/1": {
+      "us": 10.426,
+      "cpu_us": 10.015,
+      "nodes": 6,
+      "branches": 9
+    },
+    "0/2": {
+      "us": 10.666,
+      "cpu_us": 10.285,
+      "nodes": 9,
+      "branches": 16
+    },
+    "1/1": {
+      "us": 13.681,
+      "cpu_us": 13.079,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 9.394,
+      "cpu_us": 8.973,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 195,
+    "verify_us": 0.18288300000000002,
+    "0/1": {
+      "us": 8.393,
+      "cpu_us": 7.952,
+      "nodes": 3,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 8.203,
+      "cpu_us": 7.831,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 9.945,
+      "cpu_us": 9.585,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.442,
+      "cpu_us": 8.052,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 196,
+    "verify_us": 0.1827825,
+    "0/1": {
+      "us": 15.664,
+      "cpu_us": 15.073,
+      "nodes": 5,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 9.734,
+      "cpu_us": 9.344,
+      "nodes": 7,
+      "branches": 12
+    },
+    "1/1": {
+      "us": 18.067,
+      "cpu_us": 17.636,
+      "nodes": 5,
+      "branches": 6
+    },
+    "1/2": {
+      "us": 21.232,
+      "cpu_us": 20.741,
+      "nodes": 6,
+      "branches": 8
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 197,
+    "verify_us": 0.1830985,
+    "0/1": {
+      "us": 9.624,
+      "cpu_us": 9.174,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.37,
+      "cpu_us": 5.959,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.051,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.98,
+      "cpu_us": 6.619,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 198,
+    "verify_us": 0.1828475,
+    "0/1": {
+      "us": 10.135,
+      "cpu_us": 9.685,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.55,
+      "cpu_us": 6.018,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.131,
+      "cpu_us": 6.71,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.97,
+      "cpu_us": 6.6,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 199,
+    "verify_us": 0.1834835,
+    "0/1": {
+      "us": 9.334,
+      "cpu_us": 8.903,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.61,
+      "cpu_us": 6.199,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.1,
+      "cpu_us": 6.71,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.0,
+      "cpu_us": 6.629,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 200,
+    "verify_us": 0.18377449999999998,
+    "0/1": {
+      "us": 11.587,
+      "cpu_us": 11.166,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.85,
+      "cpu_us": 6.409,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.356,
+      "cpu_us": 9.925,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 9.564,
+      "cpu_us": 9.204,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 201,
+    "verify_us": 0.1828925,
+    "0/1": {
+      "us": 7.611,
+      "cpu_us": 7.031,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.459,
+      "cpu_us": 6.069,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.031,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.0,
+      "cpu_us": 6.64,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 202,
+    "verify_us": 0.182863,
+    "0/1": {
+      "us": 7.691,
+      "cpu_us": 7.321,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 20.951,
+      "cpu_us": 20.48,
+      "nodes": 17,
+      "branches": 32
+    },
+    "1/1": {
+      "us": 11.417,
+      "cpu_us": 11.046,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 10.515,
+      "cpu_us": 10.005,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 203,
+    "verify_us": 0.19138550000000001,
+    "0/1": {
+      "us": 11.827,
+      "cpu_us": 11.397,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.82,
+      "cpu_us": 6.429,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.446,
+      "cpu_us": 10.015,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.193,
+      "cpu_us": 7.821,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 204,
+    "verify_us": 0.182963,
+    "0/1": {
+      "us": 10.545,
+      "cpu_us": 10.135,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.529,
+      "cpu_us": 6.119,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.191,
+      "cpu_us": 6.77,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.99,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 205,
+    "verify_us": 0.18287299999999998,
+    "0/1": {
+      "us": 9.785,
+      "cpu_us": 9.333,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.399,
+      "cpu_us": 5.999,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.031,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.02,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 206,
+    "verify_us": 0.1834135,
+    "0/1": {
+      "us": 12.719,
+      "cpu_us": 12.348,
+      "nodes": 6,
+      "branches": 9
+    },
+    "0/2": {
+      "us": 8.582,
+      "cpu_us": 8.222,
+      "nodes": 6,
+      "branches": 10
+    },
+    "1/1": {
+      "us": 17.376,
+      "cpu_us": 17.005,
+      "nodes": 5,
+      "branches": 7
+    },
+    "1/2": {
+      "us": 15.243,
+      "cpu_us": 14.862,
+      "nodes": 5,
+      "branches": 8
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 207,
+    "verify_us": 0.182958,
+    "0/1": {
+      "us": 7.311,
+      "cpu_us": 6.9,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.271,
+      "cpu_us": 6.83,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.995,
+      "cpu_us": 9.574,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.452,
+      "cpu_us": 8.092,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 208,
+    "verify_us": 0.182968,
+    "0/1": {
+      "us": 8.032,
+      "cpu_us": 7.621,
+      "nodes": 3,
+      "branches": 3
+    },
+    "0/2": {
+      "us": 8.453,
+      "cpu_us": 8.042,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 13.059,
+      "cpu_us": 12.679,
+      "nodes": 3,
+      "branches": 3
+    },
+    "1/2": {
+      "us": 12.939,
+      "cpu_us": 12.509,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 209,
+    "verify_us": 0.182953,
+    "0/1": {
+      "us": 12.929,
+      "cpu_us": 12.509,
+      "nodes": 5,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 10.415,
+      "cpu_us": 10.045,
+      "nodes": 7,
+      "branches": 12
+    },
+    "1/1": {
+      "us": 10.095,
+      "cpu_us": 9.715,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.553,
+      "cpu_us": 8.122,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 210,
+    "verify_us": 0.182993,
+    "0/1": {
+      "us": 8.873,
+      "cpu_us": 8.492,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 7.512,
+      "cpu_us": 6.99,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 10.446,
+      "cpu_us": 10.055,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.342,
+      "cpu_us": 7.972,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 211,
+    "verify_us": 0.183008,
+    "0/1": {
+      "us": 13.36,
+      "cpu_us": 12.919,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.41,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.08,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.95,
+      "cpu_us": 6.59,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 212,
+    "verify_us": 0.18293299999999998,
+    "0/1": {
+      "us": 8.483,
+      "cpu_us": 8.032,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.439,
+      "cpu_us": 6.039,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.662,
+      "cpu_us": 6.86,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.0,
+      "cpu_us": 6.619,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 213,
+    "verify_us": 0.1838645,
+    "0/1": {
+      "us": 9.103,
+      "cpu_us": 8.763,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 8.052,
+      "cpu_us": 7.671,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 11.687,
+      "cpu_us": 11.307,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.553,
+      "cpu_us": 8.192,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 214,
+    "verify_us": 0.1826875,
+    "0/1": {
+      "us": 9.284,
+      "cpu_us": 8.843,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.37,
+      "cpu_us": 6.009,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.071,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.001,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 215,
+    "verify_us": 0.18303350000000002,
+    "0/1": {
+      "us": 7.361,
+      "cpu_us": 6.93,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.36,
+      "cpu_us": 5.999,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.0,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.92,
+      "cpu_us": 6.57,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 216,
+    "verify_us": 0.1831935,
+    "0/1": {
+      "us": 11.677,
+      "cpu_us": 11.197,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.47,
+      "cpu_us": 6.069,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.12,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.081,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 217,
+    "verify_us": 0.182893,
+    "0/1": {
+      "us": 9.023,
+      "cpu_us": 8.573,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.39,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.001,
+      "cpu_us": 6.629,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.951,
+      "cpu_us": 6.59,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 218,
+    "verify_us": 0.18290299999999998,
+    "0/1": {
+      "us": 7.862,
+      "cpu_us": 7.391,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.43,
+      "cpu_us": 6.039,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.15,
+      "cpu_us": 6.79,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.151,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 219,
+    "verify_us": 0.182923,
+    "0/1": {
+      "us": 11.016,
+      "cpu_us": 10.585,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.1,
+      "cpu_us": 6.73,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.014,
+      "cpu_us": 8.583,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 8.423,
+      "cpu_us": 8.062,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 220,
+    "verify_us": 0.183023,
+    "0/1": {
+      "us": 9.534,
+      "cpu_us": 9.144,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.42,
+      "cpu_us": 6.049,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.091,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.12,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 221,
+    "verify_us": 0.1836845,
+    "0/1": {
+      "us": 8.482,
+      "cpu_us": 8.112,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.409,
+      "cpu_us": 6.019,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.061,
+      "cpu_us": 6.67,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.011,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 222,
+    "verify_us": 0.183003,
+    "0/1": {
+      "us": 12.949,
+      "cpu_us": 12.579,
+      "nodes": 9,
+      "branches": 14
+    },
+    "0/2": {
+      "us": 13.44,
+      "cpu_us": 13.049,
+      "nodes": 12,
+      "branches": 22
+    },
+    "1/1": {
+      "us": 13.069,
+      "cpu_us": 12.649,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.513,
+      "cpu_us": 8.062,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 223,
+    "verify_us": 0.1846305,
+    "0/1": {
+      "us": 10.546,
+      "cpu_us": 10.145,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.58,
+      "cpu_us": 6.039,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.201,
+      "cpu_us": 6.76,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.091,
+      "cpu_us": 6.72,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 224,
+    "verify_us": 0.18275249999999998,
+    "0/1": {
+      "us": 9.224,
+      "cpu_us": 8.813,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 8.293,
+      "cpu_us": 7.892,
+      "nodes": 3,
+      "branches": 4
+    },
+    "1/1": {
+      "us": 15.713,
+      "cpu_us": 15.323,
+      "nodes": 3,
+      "branches": 3
+    },
+    "1/2": {
+      "us": 14.151,
+      "cpu_us": 13.79,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 225,
+    "verify_us": 0.183664,
+    "0/1": {
+      "us": 17.045,
+      "cpu_us": 16.535,
+      "nodes": 11,
+      "branches": 17
+    },
+    "0/2": {
+      "us": 18.688,
+      "cpu_us": 18.227,
+      "nodes": 19,
+      "branches": 36
+    },
+    "1/1": {
+      "us": 10.105,
+      "cpu_us": 9.685,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.442,
+      "cpu_us": 8.092,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 226,
+    "verify_us": 0.182993,
+    "0/1": {
+      "us": 9.314,
+      "cpu_us": 8.913,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.39,
+      "cpu_us": 6.009,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.041,
+      "cpu_us": 6.639,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.681,
+      "cpu_us": 6.67,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 227,
+    "verify_us": 0.182958,
+    "0/1": {
+      "us": 18.007,
+      "cpu_us": 17.466,
+      "nodes": 10,
+      "branches": 15
+    },
+    "0/2": {
+      "us": 23.095,
+      "cpu_us": 22.584,
+      "nodes": 19,
+      "branches": 36
+    },
+    "1/1": {
+      "us": 29.604,
+      "cpu_us": 29.183,
+      "nodes": 6,
+      "branches": 9
+    },
+    "1/2": {
+      "us": 34.501,
+      "cpu_us": 33.991,
+      "nodes": 8,
+      "branches": 12
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 228,
+    "verify_us": 0.18282749999999998,
+    "0/1": {
+      "us": 8.412,
+      "cpu_us": 7.902,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 46.419,
+      "cpu_us": 45.918,
+      "nodes": 56,
+      "branches": 110
+    },
+    "1/1": {
+      "us": 10.366,
+      "cpu_us": 9.955,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.623,
+      "cpu_us": 8.242,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 229,
+    "verify_us": 0.188977,
+    "0/1": {
+      "us": 11.096,
+      "cpu_us": 10.636,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.171,
+      "cpu_us": 6.78,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.456,
+      "cpu_us": 10.045,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.253,
+      "cpu_us": 7.902,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 230,
+    "verify_us": 0.182748,
+    "0/1": {
+      "us": 12.839,
+      "cpu_us": 12.018,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 6.911,
+      "cpu_us": 6.51,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 8.733,
+      "cpu_us": 8.333,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 8.432,
+      "cpu_us": 8.012,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 231,
+    "verify_us": 0.183644,
+    "0/1": {
+      "us": 14.762,
+      "cpu_us": 14.141,
+      "nodes": 7,
+      "branches": 10
+    },
+    "0/2": {
+      "us": 10.726,
+      "cpu_us": 10.285,
+      "nodes": 7,
+      "branches": 12
+    },
+    "1/1": {
+      "us": 11.478,
+      "cpu_us": 11.076,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.543,
+      "cpu_us": 8.193,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 232,
+    "verify_us": 0.184535,
+    "0/1": {
+      "us": 10.756,
+      "cpu_us": 10.325,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.569,
+      "cpu_us": 6.109,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.291,
+      "cpu_us": 6.75,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.991,
+      "cpu_us": 6.619,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 233,
+    "verify_us": 0.182788,
+    "0/1": {
+      "us": 13.44,
+      "cpu_us": 12.708,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.62,
+      "cpu_us": 6.169,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.061,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.98,
+      "cpu_us": 6.62,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 234,
+    "verify_us": 0.183489,
+    "0/1": {
+      "us": 10.286,
+      "cpu_us": 9.844,
+      "nodes": 3,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 27.722,
+      "cpu_us": 26.94,
+      "nodes": 19,
+      "branches": 36
+    },
+    "1/1": {
+      "us": 11.327,
+      "cpu_us": 10.906,
+      "nodes": 3,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 37.256,
+      "cpu_us": 36.764,
+      "nodes": 19,
+      "branches": 36
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 235,
+    "verify_us": 0.1829235,
+    "0/1": {
+      "us": 12.639,
+      "cpu_us": 12.198,
+      "nodes": 5,
+      "branches": 7
+    },
+    "0/2": {
+      "us": 7.381,
+      "cpu_us": 6.95,
+      "nodes": 5,
+      "branches": 8
+    },
+    "1/1": {
+      "us": 12.319,
+      "cpu_us": 11.837,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.353,
+      "cpu_us": 7.961,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 236,
+    "verify_us": 0.19884200000000002,
+    "0/1": {
+      "us": 15.153,
+      "cpu_us": 14.682,
+      "nodes": 11,
+      "branches": 18
+    },
+    "0/2": {
+      "us": 17.746,
+      "cpu_us": 17.225,
+      "nodes": 15,
+      "branches": 28
+    },
+    "1/1": {
+      "us": 11.938,
+      "cpu_us": 11.558,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.372,
+      "cpu_us": 7.992,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 237,
+    "verify_us": 0.182953,
+    "0/1": {
+      "us": 10.426,
+      "cpu_us": 9.965,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.94,
+      "cpu_us": 6.56,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.724,
+      "cpu_us": 9.294,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.433,
+      "cpu_us": 8.082,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 238,
+    "verify_us": 0.182958,
+    "0/1": {
+      "us": 9.094,
+      "cpu_us": 8.693,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.49,
+      "cpu_us": 6.058,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.081,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.06,
+      "cpu_us": 6.69,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 239,
+    "verify_us": 0.184806,
+    "0/1": {
+      "us": 10.996,
+      "cpu_us": 10.585,
+      "nodes": 4,
+      "branches": 4
+    },
+    "0/2": {
+      "us": 8.693,
+      "cpu_us": 8.222,
+      "nodes": 4,
+      "branches": 6
+    },
+    "1/1": {
+      "us": 10.997,
+      "cpu_us": 10.616,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.403,
+      "cpu_us": 8.062,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 240,
+    "verify_us": 0.1830585,
+    "0/1": {
+      "us": 13.44,
+      "cpu_us": 13.049,
+      "nodes": 12,
+      "branches": 22
+    },
+    "0/2": {
+      "us": 10.776,
+      "cpu_us": 10.375,
+      "nodes": 12,
+      "branches": 22
+    },
+    "1/1": {
+      "us": 12.238,
+      "cpu_us": 11.867,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 22.664,
+      "cpu_us": 18.297,
+      "nodes": 3,
+      "branches": 4
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 241,
+    "verify_us": 0.182838,
+    "0/1": {
+      "us": 10.305,
+      "cpu_us": 9.895,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.91,
+      "cpu_us": 6.46,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.281,
+      "cpu_us": 6.9,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.08,
+      "cpu_us": 6.68,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 242,
+    "verify_us": 0.183073,
+    "0/1": {
+      "us": 11.146,
+      "cpu_us": 10.686,
+      "nodes": 5,
+      "branches": 6
+    },
+    "0/2": {
+      "us": 24.376,
+      "cpu_us": 23.895,
+      "nodes": 15,
+      "branches": 28
+    },
+    "1/1": {
+      "us": 11.307,
+      "cpu_us": 10.856,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.322,
+      "cpu_us": 7.942,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 243,
+    "verify_us": 0.183043,
+    "0/1": {
+      "us": 8.904,
+      "cpu_us": 8.433,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.36,
+      "cpu_us": 5.969,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.14,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.01,
+      "cpu_us": 6.65,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 244,
+    "verify_us": 0.18239750000000002,
+    "0/1": {
+      "us": 12.158,
+      "cpu_us": 11.588,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.8,
+      "cpu_us": 6.379,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.1,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.121,
+      "cpu_us": 6.67,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 245,
+    "verify_us": 0.1826625,
+    "0/1": {
+      "us": 9.264,
+      "cpu_us": 8.813,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.951,
+      "cpu_us": 6.56,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.295,
+      "cpu_us": 9.675,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/2": {
+      "us": 9.705,
+      "cpu_us": 9.324,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 246,
+    "verify_us": 0.182963,
+    "0/1": {
+      "us": 7.951,
+      "cpu_us": 7.551,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.4,
+      "cpu_us": 5.969,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.101,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.08,
+      "cpu_us": 6.72,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 247,
+    "verify_us": 0.183078,
+    "0/1": {
+      "us": 21.211,
+      "cpu_us": 20.711,
+      "nodes": 24,
+      "branches": 43
+    },
+    "0/2": {
+      "us": 32.779,
+      "cpu_us": 32.258,
+      "nodes": 40,
+      "branches": 78
+    },
+    "1/1": {
+      "us": 12.088,
+      "cpu_us": 11.677,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.402,
+      "cpu_us": 8.042,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 248,
+    "verify_us": 0.18357400000000001,
+    "0/1": {
+      "us": 11.076,
+      "cpu_us": 10.656,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.489,
+      "cpu_us": 6.049,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.121,
+      "cpu_us": 6.7,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.01,
+      "cpu_us": 6.559,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 249,
+    "verify_us": 0.182948,
+    "0/1": {
+      "us": 7.681,
+      "cpu_us": 7.241,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.48,
+      "cpu_us": 5.979,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.061,
+      "cpu_us": 6.66,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.971,
+      "cpu_us": 6.61,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 250,
+    "verify_us": 0.182983,
+    "0/1": {
+      "us": 9.074,
+      "cpu_us": 8.723,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.44,
+      "cpu_us": 6.039,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.081,
+      "cpu_us": 6.71,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 7.04,
+      "cpu_us": 6.64,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 251,
+    "verify_us": 0.182728,
+    "0/1": {
+      "us": 7.351,
+      "cpu_us": 6.921,
+      "nodes": 2,
+      "branches": 1
+    },
+    "0/2": {
+      "us": 7.752,
+      "cpu_us": 7.341,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 10.025,
+      "cpu_us": 9.625,
+      "nodes": 2,
+      "branches": 1
+    },
+    "1/2": {
+      "us": 10.495,
+      "cpu_us": 10.125,
+      "nodes": 2,
+      "branches": 2
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 252,
+    "verify_us": 0.18336349999999998,
+    "0/1": {
+      "us": 22.163,
+      "cpu_us": 21.632,
+      "nodes": 20,
+      "branches": 33
+    },
+    "0/2": {
+      "us": 55.593,
+      "cpu_us": 55.112,
+      "nodes": 52,
+      "branches": 102
+    },
+    "1/1": {
+      "us": 12.348,
+      "cpu_us": 11.927,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 9.705,
+      "cpu_us": 9.324,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 253,
+    "verify_us": 0.189548,
+    "0/1": {
+      "us": 9.565,
+      "cpu_us": 9.143,
+      "nodes": 1,
+      "branches": 0
+    },
+    "0/2": {
+      "us": 6.45,
+      "cpu_us": 6.049,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/1": {
+      "us": 7.17,
+      "cpu_us": 6.73,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 6.991,
+      "cpu_us": 6.609,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 254,
+    "verify_us": 0.182838,
+    "0/1": {
+      "us": 7.441,
+      "cpu_us": 7.05,
+      "nodes": 2,
+      "branches": 2
+    },
+    "0/2": {
+      "us": 6.459,
+      "cpu_us": 6.059,
+      "nodes": 2,
+      "branches": 2
+    },
+    "1/1": {
+      "us": 9.293,
+      "cpu_us": 8.903,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.563,
+      "cpu_us": 8.192,
+      "nodes": 1,
+      "branches": 0
+    }
+  },
+  {
+    "family": "Sudoku 17 pistas (muestra original 256)",
+    "label": 255,
+    "verify_us": 0.18270750000000002,
+    "0/1": {
+      "us": 20.671,
+      "cpu_us": 20.2,
+      "nodes": 18,
+      "branches": 30
+    },
+    "0/2": {
+      "us": 16.454,
+      "cpu_us": 16.054,
+      "nodes": 21,
+      "branches": 40
+    },
+    "1/1": {
+      "us": 9.434,
+      "cpu_us": 9.004,
+      "nodes": 1,
+      "branches": 0
+    },
+    "1/2": {
+      "us": 8.603,
+      "cpu_us": 8.212,
+      "nodes": 1,
+      "branches": 0
+    }
+  }
+]

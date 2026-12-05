@@ -1,0 +1,163 @@
+{
+  "seed": 2026120502,
+  "random": {
+    "unsat": 740,
+    "compressed": 128,
+    "sat": 260
+  },
+  "cycles": 12,
+  "adverse": "K12 3-color known UNSAT, returns UNKNOWN at cap64",
+  "scale": [
+    {
+      "m": 32,
+      "n": 96,
+      "kind": "free",
+      "count_bits": 53,
+      "seconds": 0.0016788060001999838,
+      "classes": 65,
+      "edges": 32,
+      "route": "selector"
+    },
+    {
+      "m": 32,
+      "n": 96,
+      "kind": "fixed",
+      "count_bits": 51,
+      "seconds": 0.0008670290003465198,
+      "classes": 65,
+      "edges": 32,
+      "route": "selector"
+    },
+    {
+      "m": 32,
+      "n": 96,
+      "kind": "unsat",
+      "count_bits": 0,
+      "seconds": 0.00033174899999721674,
+      "classes": 65,
+      "edges": 32,
+      "reason": "cycle"
+    },
+    {
+      "m": 128,
+      "n": 384,
+      "kind": "free",
+      "count_bits": 205,
+      "seconds": 0.005883819999780826,
+      "classes": 257,
+      "edges": 128,
+      "route": "selector"
+    },
+    {
+      "m": 128,
+      "n": 384,
+      "kind": "fixed",
+      "count_bits": 203,
+      "seconds": 0.003488144999664655,
+      "classes": 257,
+      "edges": 128,
+      "route": "selector"
+    },
+    {
+      "m": 128,
+      "n": 384,
+      "kind": "unsat",
+      "count_bits": 0,
+      "seconds": 0.0015258309999808262,
+      "classes": 257,
+      "edges": 128,
+      "reason": "cycle"
+    },
+    {
+      "m": 512,
+      "n": 1536,
+      "kind": "free",
+      "count_bits": 814,
+      "seconds": 0.029572001999895292,
+      "classes": 1025,
+      "edges": 512,
+      "route": "selector"
+    },
+    {
+      "m": 512,
+      "n": 1536,
+      "kind": "fixed",
+      "count_bits": 812,
+      "seconds": 0.014060871999845403,
+      "classes": 1025,
+      "edges": 512,
+      "route": "selector"
+    },
+    {
+      "m": 512,
+      "n": 1536,
+      "kind": "unsat",
+      "count_bits": 0,
+      "seconds": 0.005543077000311314,
+      "classes": 1025,
+      "edges": 512,
+      "reason": "cycle"
+    },
+    {
+      "m": 2048,
+      "n": 6144,
+      "kind": "free",
+      "count_bits": 3248,
+      "seconds": 0.12845537199973478,
+      "classes": 4097,
+      "edges": 2048,
+      "route": "selector"
+    },
+    {
+      "m": 2048,
+      "n": 6144,
+      "kind": "fixed",
+      "count_bits": 3247,
+      "seconds": 0.1220751549999477,
+      "classes": 4097,
+      "edges": 2048,
+      "route": "selector"
+    },
+    {
+      "m": 2048,
+      "n": 6144,
+      "kind": "unsat",
+      "count_bits": 0,
+      "seconds": 0.026481342999886692,
+      "classes": 4097,
+      "edges": 2048,
+      "reason": "cycle"
+    },
+    {
+      "m": 8192,
+      "n": 24576,
+      "kind": "free",
+      "count_bits": 12986,
+      "seconds": 0.6840246149999984,
+      "classes": 16385,
+      "edges": 8192,
+      "route": "selector"
+    },
+    {
+      "m": 8192,
+      "n": 24576,
+      "kind": "fixed",
+      "count_bits": 12985,
+      "seconds": 0.36716859599982854,
+      "classes": 16385,
+      "edges": 8192,
+      "route": "selector"
+    },
+    {
+      "m": 8192,
+      "n": 24576,
+      "kind": "unsat",
+      "count_bits": 0,
+      "seconds": 0.11069420200010427,
+      "classes": 16385,
+      "edges": 8192,
+      "reason": "cycle"
+    }
+  ],
+  "rss_peak_kib_process": 136776
+}

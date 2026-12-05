@@ -1,0 +1,505 @@
+{
+ "seed": 42673,
+ "rows": [
+  {
+   "family": "random 3SAT 4.267",
+   "n": 12,
+   "engine": "motor12",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.0055,
+   "nodes": 4,
+   "routes": {
+    "adaptive": 2,
+    "quotient_unsat": 1,
+    "free": 1
+   },
+   "witness_verify_s": 8.346499998879153e-05
+  },
+  {
+   "family": "random 3SAT 4.267",
+   "n": 12,
+   "engine": "farkas",
+   "result": "no-cert(x=1/2 feasible)",
+   "truth": true,
+   "classification": "condicionado",
+   "note": "LP powerless on width-3 (Thm3b)",
+   "amo_cliques": 0
+  },
+  {
+   "family": "random 3SAT 4.267",
+   "n": 16,
+   "engine": "motor12",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 0.0228,
+   "nodes": 13,
+   "routes": {
+    "adaptive": 6,
+    "quotient_unsat": 7
+   },
+   "witness_verify_s": null
+  },
+  {
+   "family": "random 3SAT 4.267",
+   "n": 16,
+   "engine": "farkas",
+   "result": "no-cert(x=1/2 feasible)",
+   "truth": false,
+   "classification": "condicionado",
+   "note": "LP powerless on width-3 (Thm3b)",
+   "amo_cliques": 0
+  },
+  {
+   "family": "random 3SAT 4.267",
+   "n": 20,
+   "engine": "motor12",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 0.0264,
+   "nodes": 9,
+   "routes": {
+    "adaptive": 4,
+    "quotient_unsat": 5
+   },
+   "witness_verify_s": null
+  },
+  {
+   "family": "random 3SAT 4.267",
+   "n": 20,
+   "engine": "farkas",
+   "result": "no-cert(x=1/2 feasible)",
+   "truth": false,
+   "classification": "condicionado",
+   "note": "LP powerless on width-3 (Thm3b)",
+   "amo_cliques": 0
+  },
+  {
+   "family": "random 3SAT 4.267",
+   "n": 24,
+   "engine": "motor12",
+   "result": "unsat",
+   "truth": null,
+   "classification": "experimental",
+   "seconds": 0.0509,
+   "nodes": 19,
+   "routes": {
+    "adaptive": 9,
+    "quotient_unsat": 10
+   },
+   "witness_verify_s": null
+  },
+  {
+   "family": "random 3SAT 4.267",
+   "n": 24,
+   "engine": "farkas",
+   "result": "no-cert(x=1/2 feasible)",
+   "truth": null,
+   "classification": "condicionado",
+   "note": "LP powerless on width-3 (Thm3b)",
+   "amo_cliques": 0
+  },
+  {
+   "family": "Tseitin 3-reg even",
+   "n": 6,
+   "engine": "motor12",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.0002,
+   "nodes": 1,
+   "routes": {
+    "schaefer": 1
+   },
+   "quotient_passes": 0,
+   "witness_verify_s": 2.6447999971423997e-05
+  },
+  {
+   "family": "Tseitin 3-reg odd",
+   "n": 6,
+   "engine": "motor12",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 0.0001,
+   "nodes": 1,
+   "routes": {
+    "schaefer": 1
+   },
+   "quotient_passes": 0,
+   "witness_verify_s": null
+  },
+  {
+   "family": "Tseitin 3-reg even",
+   "n": 9,
+   "engine": "motor12",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.0002,
+   "nodes": 1,
+   "routes": {
+    "schaefer": 1
+   },
+   "quotient_passes": 0,
+   "witness_verify_s": 3.7693000194849446e-05
+  },
+  {
+   "family": "Tseitin 3-reg odd",
+   "n": 9,
+   "engine": "motor12",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 0.0002,
+   "nodes": 1,
+   "routes": {
+    "schaefer": 1
+   },
+   "quotient_passes": 0,
+   "witness_verify_s": null
+  },
+  {
+   "family": "Tseitin 3-reg even",
+   "n": 12,
+   "engine": "motor12",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.0002,
+   "nodes": 1,
+   "routes": {
+    "schaefer": 1
+   },
+   "quotient_passes": 0,
+   "witness_verify_s": 4.8629000048094895e-05
+  },
+  {
+   "family": "Tseitin 3-reg odd",
+   "n": 12,
+   "engine": "motor12",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 0.0002,
+   "nodes": 1,
+   "routes": {
+    "schaefer": 1
+   },
+   "quotient_passes": 0,
+   "witness_verify_s": null
+  },
+  {
+   "family": "pigeonhole PHP",
+   "n": 3,
+   "engine": "motor12",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 0.0023,
+   "nodes": 5,
+   "routes": {
+    "adaptive": 2,
+    "schaefer": 3
+   }
+  },
+  {
+   "family": "pigeonhole PHP",
+   "n": 3,
+   "engine": "farkas",
+   "result": "unsat-cert",
+   "truth": false,
+   "classification": "demostrado",
+   "rows": 49,
+   "verify_s": 0.00082,
+   "cert_bits": 56,
+   "yTb": 1
+  },
+  {
+   "family": "pigeonhole PHP",
+   "n": 4,
+   "engine": "motor12",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 0.0172,
+   "nodes": 23,
+   "routes": {
+    "adaptive": 11,
+    "schaefer": 12
+   }
+  },
+  {
+   "family": "pigeonhole PHP",
+   "n": 4,
+   "engine": "farkas",
+   "result": "unsat-cert",
+   "truth": false,
+   "classification": "demostrado",
+   "rows": 89,
+   "verify_s": 0.002429,
+   "cert_bits": 98,
+   "yTb": 1
+  },
+  {
+   "family": "pigeonhole PHP",
+   "n": 5,
+   "engine": "motor12",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 0.1282,
+   "nodes": 119,
+   "routes": {
+    "adaptive": 59,
+    "schaefer": 60
+   }
+  },
+  {
+   "family": "pigeonhole PHP",
+   "n": 5,
+   "engine": "farkas",
+   "result": "unsat-cert",
+   "truth": false,
+   "classification": "demostrado",
+   "rows": 146,
+   "verify_s": 0.005628,
+   "cert_bits": 157,
+   "yTb": 1
+  },
+  {
+   "family": "pigeonhole PHP",
+   "n": 6,
+   "engine": "motor12",
+   "result": "unknown",
+   "truth": false,
+   "classification": "UNKNOWN",
+   "seconds": 0.821,
+   "nodes": 512,
+   "routes": {
+    "adaptive": 258,
+    "schaefer": 234
+   }
+  },
+  {
+   "family": "pigeonhole PHP",
+   "n": 6,
+   "engine": "farkas",
+   "result": "unsat-cert",
+   "truth": false,
+   "classification": "demostrado",
+   "rows": 223,
+   "verify_s": 0.01177,
+   "cert_bits": 236,
+   "yTb": 1
+  },
+  {
+   "family": "high-width few-identity",
+   "n": 12,
+   "engine": "motor12",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.0009,
+   "nodes": 2,
+   "routes": {
+    "components": 1,
+    "join_forest": 1
+   },
+   "removed_variables": 0,
+   "witness_verify_s": 1.423599996996927e-05
+  },
+  {
+   "family": "high-width few-identity",
+   "n": 16,
+   "engine": "motor12",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.0016,
+   "nodes": 3,
+   "routes": {
+    "components": 1,
+    "adaptive": 1,
+    "fixed_backdoor": 1
+   },
+   "removed_variables": 2,
+   "witness_verify_s": 1.909000002342509e-05
+  },
+  {
+   "family": "high-width few-identity",
+   "n": 20,
+   "engine": "motor12",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 0.0005,
+   "nodes": 1,
+   "routes": {
+    "quotient_unsat": 1
+   },
+   "removed_variables": null,
+   "witness_verify_s": null
+  },
+  {
+   "family": "EO chain (big build)",
+   "n": 40,
+   "engine": "motor12(count)",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.0005,
+   "count": 20,
+   "nodes": 1,
+   "removed_variables": 20,
+   "routes": {
+    "join_forest": 1
+   }
+  },
+  {
+   "family": "EO chain (big build)",
+   "n": 100,
+   "engine": "motor12(count)",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.0017,
+   "count": 50,
+   "nodes": 1,
+   "removed_variables": 50,
+   "routes": {
+    "join_forest": 1
+   }
+  },
+  {
+   "family": "EO chain (big build)",
+   "n": 200,
+   "engine": "motor12(count)",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.0053,
+   "count": 100,
+   "nodes": 1,
+   "removed_variables": 100,
+   "routes": {
+    "join_forest": 1
+   }
+  },
+  {
+   "family": "non-Boolean q=3",
+   "n": 2,
+   "engine": "V8patch(count)",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.00022,
+   "count": 6,
+   "brute_count": 6,
+   "count_ok": true,
+   "route": "compiled_quotient"
+  },
+  {
+   "family": "non-Boolean q=3",
+   "n": 3,
+   "engine": "V8patch(count)",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.0001,
+   "count": 18,
+   "brute_count": 18,
+   "count_ok": true,
+   "route": "compiled_quotient"
+  },
+  {
+   "family": "non-Boolean q=3",
+   "n": 4,
+   "engine": "V8patch(count)",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 5e-05,
+   "count": 0,
+   "brute_count": 0,
+   "count_ok": true,
+   "route": "contradiction"
+  },
+  {
+   "family": "non-Boolean q=4",
+   "n": 2,
+   "engine": "V8patch(count)",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 9e-05,
+   "count": 16,
+   "brute_count": 16,
+   "count_ok": true,
+   "route": "compiled_quotient"
+  },
+  {
+   "family": "non-Boolean q=4",
+   "n": 3,
+   "engine": "V8patch(count)",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.00011,
+   "count": 1,
+   "brute_count": 1,
+   "count_ok": true,
+   "route": "compiled_quotient"
+  },
+  {
+   "family": "non-Boolean q=4",
+   "n": 4,
+   "engine": "V8patch(count)",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 0.00013,
+   "count": 0,
+   "brute_count": 0,
+   "count_ok": true,
+   "route": "compiled_quotient"
+  },
+  {
+   "family": "deceptive renaming",
+   "n": 6,
+   "engine": "rename_cnf",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.00015,
+   "recognized": true,
+   "decision_ok": true
+  },
+  {
+   "family": "deceptive renaming",
+   "n": 10,
+   "engine": "rename_cnf",
+   "result": "sat",
+   "truth": true,
+   "classification": "demostrado",
+   "seconds": 0.00018,
+   "recognized": true,
+   "decision_ok": true
+  },
+  {
+   "family": "deceptive renaming",
+   "n": 14,
+   "engine": "rename_cnf",
+   "result": "unsat",
+   "truth": false,
+   "classification": "demostrado",
+   "seconds": 0.00024,
+   "recognized": true,
+   "decision_ok": true
+  }
+ ],
+ "wall_seconds": 5.03
+}

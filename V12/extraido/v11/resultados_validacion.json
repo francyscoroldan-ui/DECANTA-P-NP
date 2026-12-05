@@ -1,0 +1,61 @@
+{
+  "classification": {
+    "total": 65812,
+    "arity4_profiles": {
+      "join,majority,meet,xor": 63,
+      "join,majority,meet,xor,zero": 37,
+      "majority,xor": 106,
+      "majority,meet,zero": 942,
+      "join,majority,meet,zero": 108,
+      "join,majority": 118,
+      "": 14714,
+      "majority": 1212,
+      "zero": 14035,
+      "majority,meet": 118,
+      "xor,zero": 14,
+      "meet,zero": 1184,
+      "join,majority,meet": 24,
+      "xor": 21,
+      "join,zero": 64,
+      "join": 4,
+      "meet": 4,
+      "join,majority,meet,one,xor": 37,
+      "join,majority,meet,one,xor,zero": 15,
+      "join,majority,meet,one,zero": 340,
+      "one": 14035,
+      "meet,one,zero": 1916,
+      "join,majority,meet,one": 108,
+      "join,majority,one": 942,
+      "one,zero": 12196,
+      "meet,one": 64,
+      "join,one,zero": 1916,
+      "join,one": 1184,
+      "one,xor": 14,
+      "one,xor,zero": 1
+    }
+  },
+  "backdoor_theorem": {
+    "fiber_checks": 8192,
+    "minimum_cuts": 1024
+  },
+  "random_csp": {
+    "instances": 1800,
+    "kernel_checks": {
+      "meet": 516,
+      "unsat": 1218,
+      "zero": 122,
+      "join": 520,
+      "majority": 850,
+      "sat": 581,
+      "xor": 359,
+      "one": 140,
+      "unknown": 1
+    },
+    "routes": {
+      "direct": 1483,
+      "fixed_backdoor": 293,
+      "heterogeneous": 23,
+      "unrecognized": 1
+    }
+  }
+}

@@ -1,0 +1,10 @@
+holes h pigeons |            V12 motor12 |                Farkas cert |          DPLL baseline
+--------------------------------------------------------------------------------------------
+      2       3 |        unsat (1nd,0ms) | UNSAT verified=True (23rows,0.3ms) |       UNSAT (1dec,0ms)
+      3       4 |        unsat (5nd,3ms) | UNSAT verified=True (49rows,0.9ms) |       UNSAT (5dec,0ms)
+      4       5 |      unsat (23nd,18ms) | UNSAT verified=True (89rows,2.3ms) |      UNSAT (23dec,1ms)
+      5       6 |    unsat (119nd,162ms) | UNSAT verified=True (146rows,9.7ms) |     UNSAT (119dec,5ms)
+      6       7 |  unknown (512nd,717ms) | UNSAT verified=True (223rows,12.2ms) |    UNSAT (719dec,22ms)
+
+Legend: nd=recursive nodes, dec=DPLL decisions, rows=certificate constraints.
+V12 UNKNOWN at h>=5 under budget  vs  Farkas: a real, portable, O(h^2)-checkable UNSAT proof.

@@ -1,0 +1,5 @@
+random 3-SAT n=20, m=85 (ratio 4.267): decided=40, of which UNSAT=11
+  x=1/2 feasible in AMO-closed LP: 40/40  (AMO cliques always 0 for 3-SAT)
+  => NO Farkas certificate exists for ANY of them (feasible LP point exhibited).
+-> Proven boundary: LP/Farkas is powerless on pure 3-SAT; UNSAT there needs
+   resolution/search (exp. lower bounds) -- the method is specialized, not universal.

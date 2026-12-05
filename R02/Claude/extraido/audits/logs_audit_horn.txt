@@ -1,0 +1,3 @@
+renamed_horn: trials=3000 recognition_ok=3000 decision_ok=3000 rec_bugs=0 dec_bugs=0
+rename_cnf  : trials=3000 recognition_ok=3000 decision_ok=3000 rec_bugs=0 dec_bugs=0
+-> §2 renamable-Horn (semantic + syntactic): recognition and decision exact on all trials.

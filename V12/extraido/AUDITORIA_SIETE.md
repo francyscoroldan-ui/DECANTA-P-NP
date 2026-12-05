@@ -1,0 +1,33 @@
+# Registro de integración y auditoría de las siete ramas
+
+Fuentes: corte V11 original; rama independiente ChatGPT R01 original y rama Claude Opus original (archivos en este paquete); informes textuales de Gemini, DeepSeek, Grok 4.5, Kimi Instantáneo y Qwen 4 Max entregados por el usuario durante la conversación. De estas cinco ramas no se recibió un ZIP ni los resultados crudos completos. Este registro sintetiza sus aportes, no sustituye las entregas íntegras ni afirma haber reproducido todos sus benchmarks. El texto atribuido por el usuario a Qwen 4 Max se autoidentifica como Claude; conservar esta discrepancia sin inventar identidad verificada. Las cifras declaradas por las ramas se mantienen separadas de las pruebas ejecutadas en V12. No sumar cifras de controles repetidos.
+
+| Rama | Conservar | Refutaciones/precisiones | Implementación V12 |
+|---|---|---|---|
+| ChatGPT R01 | Bosque de unión, déficit por conectividad de apariciones; separación de decisión/conteo | Construir intersecciones puede ser cuadrático; minimizar déficit no minimiza número de variables; el método no es universal | `r01/arbol.py`, `motor12.py` |
+| Gemini | Separadores, intersección de módulos sobre Z_q, OCT | O(m) operaciones no equivale a O(1) bits de memoria para contar o entregar testigo; corregir cociente de módulo y cota SNF; OCT no es biyección y terminales eliminables deben permitirse; contabilizar todos los prefijos | `modular.py`, `occ.py` |
+| DeepSeek | Cotas inferiores de obstrucciones por dualidad, idea de aproximar | Hipercubo positivo ya es 1-válido/biyuntivo: backdoor 0. Rango no acota transversal por abajo. Aproximación de cierre no garantiza decisión exacta | `obstrucciones.py`: empaquetamiento y dual factible; aproximación pendiente |
+| Grok 4.5 | FPT para transversales y separación mediante descomposición | Hitting-set acotado en aridad 3 y k logarítmico está en P por ramificación; unión de obstrucciones de varios cierres es condición más fuerte de lo necesario; no inferir número de ramas necesario solo por tamaño de backdoor | Heredado V11 + selección de rutas V12 |
+| Claude Opus | Auditoría exhaustiva, Taylor/Siggers, complejidad de pruebas, reducciones desde Vertex Cover | DPLL n!-1 depende de orden/implementación; resolución no implica dificultad de automatizar todos los sistemas superiores; 3-SAT admite plantilla fija; detector de Siggers solo reconoce, no resuelve todos los CSP; cláusulas/relaciones vacías causan errores en scripts originales | Originales en `claude/`; parches aislados en `correcciones_claude/` |
+| Kimi | Contracción de igualdades y selector residual | Certificado original de UNSAT pierde el conflicto de primera rama; el caso t=0 necesita rechazar también dos elecciones forzadas a 1 y pines z contradictorios | `selector_cert.py`, lema de cociente en `motor12.py` |
+| Qwen 4 Max (atribución del usuario) | Backdoor adaptativo, cambio de coordenadas Horn, tuplas repetidas | Profundidad no garantiza costo total sin contar nodos; tras complementación, operación conjugada puede variar por coordenada; fijar una variable de EO no da cierre bajo las cuatro operaciones simultáneamente | `motor12.py`, `obstrucciones.py`, controles `adicionales.py` |
+
+## Nuevo fallo de V8 que el consenso no había acotado correctamente
+
+El error de filas duplicadas no se limita a conteos silenciosamente equivocados. Con q=2, `hibrido.solve(1,2,[((0,),((1,),(1,)))])` y `hibrido.solve(1,2,[((0,),((0,),(0,))),((0,),((1,),))])` producen `AssertionError` al verificar el testigo. La primera instancia es SAT y la segunda UNSAT. Esto fue ejecutado sobre la fuente original V8 antes de aplicar la corrección. Si se deshabilitan aserciones, no se debe confiar en el resultado. La copia `v8_patch/decanta_v8/residual.py` deduplica y valida filas antes de simplificar; 18 nuevos controles con pines repetidos y contradictorios en dominios 2,3,4 pasan. No afirmamos haber auditado exhaustivamente toda API V8 ni que el resto de su código esté libre de defectos. El resto de las versiones históricas se conserva intacto.
+
+## Evidencia de la ejecución V12
+
+- 2400 CSP booleanos de 0–9 variables; reconstrucción de TODOS los testigos del cociente comparada con oráculo. Las mismas 2400 instancias se prueban en decisión y conteo: 4800 resultados concluyentes, 1746 SAT y 3054 UNSAT contando ambos modos, 0 errores.
+- Renombramiento semántico: 256 relaciones ternarias y 400 sistemas pequeños adicionales; contraste con todas las complementaciones y oráculo cuando reconocido.
+- 261 casos de OCT (260 grafos aleatorios + dos triángulos con vértice compartido), comparación con enumeración de cortes y asignaciones de paridad. Se halló {0} en el contraejemplo de Gemini. 250 energías decididas, todas coinciden con fuerza bruta.
+- 350 sistemas modulares q∈{2,3,4,6,8,9,12}; compatibilidad, conteo y lenguajes residuales contrastados por enumeración.
+- 320 relaciones y operaciones ternarias idempotentes generales (dominios 2–3); equivalencia de cortes e hipergrafos contrastada en todas las fibras.
+- EO con igualdades cíclicas (no se afirma que el grafo de prueba sea expansor): 6 tamaños, 12 casos SAT/UNSAT hasta 24576 variables, conteo 2^m+1 o cero. Mayor caso: 0.708736s SAT; 0.195094s UNSAT. Se mide tiempo de motor, no generación. Incluye reconstrucción y verificación del testigo. La escala no prueba tiempo lineal bit a bit.
+- 20439 combinaciones de pines exhaustivas en EO_m m=1,2,3; 3499 SAT y 16940 UNSAT, certificados independientes de cada rama válidos. Más una prueba con pines contradictorios duplicados. Este es un módulo especializado; no es un certificado genérico de NO.
+- 10 casos de Qwen (d=0..4, positivos y todos los bloques pinados a cero). #soluciones sin pines: 3*2^(4*(2^d-1)), por elegir todos los guards y dejar libres todos los bloques inactivos; cero en variante negativa. El bosque de unión es suficiente en esos ensayos.
+- 36 fórmulas 3-CNF aleatorias cerca de densidad 4.267, n=10,14,18: 23 SAT y 13 UNSAT, todas verificadas con búsqueda exhaustiva independiente.
+- 24 nuevas 3-CNF n=24,40,60: con límite de 32 nodos adaptativos, 9 SAT, 2 UNSAT, **13 UNKNOWN**. El baseline DPLL de Claude reparado concluye las 24; no hay discrepancias en las 11 decisiones de V12. Estos casos demuestran falta de cobertura, no dureza asintótica.
+- Palomar de 3,4,5,6 puestos: UNSAT en 3,4; UNKNOWN en 5,6 bajo presupuesto. No se afirma que estas instancias sean intrínsecamente difíciles para todos los algoritmos.
+
+Próxima etapa: separar reconocimiento de estructura, búsqueda de transformaciones, costo de certificados y costo de automatización. El resultado debe poder ser refutado por una instancia concreta. No equiparar un número grande de controles con prueba de P=NP.

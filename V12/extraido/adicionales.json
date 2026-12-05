@@ -1,0 +1,554 @@
+{
+  "general_ops": 320,
+  "nested": [
+    {
+      "d": 0,
+      "n": 3,
+      "sat": true,
+      "routes": {
+        "join_forest": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "removed_variables": 0,
+      "forest_branches": 1,
+      "seconds": 0.00016117699988171807
+    },
+    {
+      "d": 0,
+      "n": 3,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 1,
+      "seconds": 6.918200006111874e-05
+    },
+    {
+      "d": 1,
+      "n": 7,
+      "sat": true,
+      "routes": {
+        "join_forest": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "removed_variables": 0,
+      "forest_branches": 1,
+      "seconds": 0.00014963000012357952
+    },
+    {
+      "d": 1,
+      "n": 7,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 1,
+      "seconds": 0.00013490900005308504
+    },
+    {
+      "d": 2,
+      "n": 15,
+      "sat": true,
+      "routes": {
+        "join_forest": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "removed_variables": 0,
+      "forest_branches": 1,
+      "seconds": 0.00042898300011984247
+    },
+    {
+      "d": 2,
+      "n": 15,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 1,
+      "seconds": 0.00024461099997097335
+    },
+    {
+      "d": 3,
+      "n": 31,
+      "sat": true,
+      "routes": {
+        "join_forest": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "removed_variables": 0,
+      "forest_branches": 1,
+      "seconds": 0.0015785190000769944
+    },
+    {
+      "d": 3,
+      "n": 31,
+      "sat": false,
+      "routes": {
+        "join_forest": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 1,
+      "removed_variables": 24,
+      "forest_branches": 1,
+      "seconds": 0.0009388149999267625
+    },
+    {
+      "d": 4,
+      "n": 63,
+      "sat": true,
+      "routes": {
+        "join_forest": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "removed_variables": 0,
+      "forest_branches": 1,
+      "seconds": 0.00678271600008884
+    },
+    {
+      "d": 4,
+      "n": 63,
+      "sat": false,
+      "routes": {
+        "join_forest": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 1,
+      "removed_variables": 48,
+      "forest_branches": 1,
+      "seconds": 0.0036257990000194695
+    }
+  ],
+  "threshold": [
+    {
+      "n": 24,
+      "trial": 0,
+      "oracle": true,
+      "oracle_seconds": 0.00044492699998954777,
+      "result": "sat",
+      "routes": {
+        "adaptive": 5,
+        "quotient_unsat": 1,
+        "schaefer": 1
+      },
+      "nodes": 7,
+      "quotient_passes": 19,
+      "removed_variables": 21,
+      "seconds": 0.08392520400002468
+    },
+    {
+      "n": 24,
+      "trial": 1,
+      "oracle": true,
+      "oracle_seconds": 0.00022158700016916555,
+      "result": "sat",
+      "routes": {
+        "adaptive": 6,
+        "quotient_unsat": 2,
+        "free": 1
+      },
+      "nodes": 9,
+      "quotient_passes": 24,
+      "removed_variables": 24,
+      "seconds": 0.03666433099988353
+    },
+    {
+      "n": 24,
+      "trial": 2,
+      "oracle": false,
+      "oracle_seconds": 0.0009432219999325753,
+      "result": "unsat",
+      "routes": {
+        "adaptive": 12,
+        "quotient_unsat": 13
+      },
+      "nodes": 25,
+      "quotient_passes": 66,
+      "removed_variables": 15,
+      "seconds": 0.092285056000037
+    },
+    {
+      "n": 24,
+      "trial": 3,
+      "oracle": true,
+      "oracle_seconds": 0.0003817829999661626,
+      "result": "sat",
+      "routes": {
+        "adaptive": 10,
+        "quotient_unsat": 7,
+        "schaefer": 1
+      },
+      "nodes": 18,
+      "quotient_passes": 49,
+      "removed_variables": 28,
+      "seconds": 0.05905930900007661
+    },
+    {
+      "n": 24,
+      "trial": 4,
+      "oracle": true,
+      "oracle_seconds": 0.0006111620000410767,
+      "result": "sat",
+      "routes": {
+        "adaptive": 5,
+        "quotient_unsat": 1,
+        "free": 1
+      },
+      "nodes": 7,
+      "quotient_passes": 14,
+      "removed_variables": 23,
+      "seconds": 0.019380750999971497
+    },
+    {
+      "n": 24,
+      "trial": 5,
+      "oracle": true,
+      "oracle_seconds": 0.00035563500000534987,
+      "result": "sat",
+      "routes": {
+        "adaptive": 9,
+        "quotient_unsat": 5,
+        "schaefer": 1
+      },
+      "nodes": 15,
+      "quotient_passes": 35,
+      "removed_variables": 22,
+      "seconds": 0.05048147399998015
+    },
+    {
+      "n": 24,
+      "trial": 6,
+      "oracle": false,
+      "oracle_seconds": 0.0009422499999800493,
+      "result": "unsat",
+      "routes": {
+        "adaptive": 7,
+        "quotient_unsat": 8
+      },
+      "nodes": 15,
+      "quotient_passes": 44,
+      "removed_variables": 10,
+      "seconds": 0.052537878000066485
+    },
+    {
+      "n": 24,
+      "trial": 7,
+      "oracle": true,
+      "oracle_seconds": 0.0006397639999704552,
+      "result": "sat",
+      "routes": {
+        "adaptive": 5,
+        "quotient_unsat": 2,
+        "schaefer": 1
+      },
+      "nodes": 8,
+      "quotient_passes": 22,
+      "removed_variables": 20,
+      "seconds": 0.026537140000073123
+    },
+    {
+      "n": 40,
+      "trial": 0,
+      "oracle": false,
+      "oracle_seconds": 0.003974383000013404,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 17,
+        "quotient_unsat": 13
+      },
+      "nodes": 32,
+      "quotient_passes": 90,
+      "removed_variables": 35,
+      "seconds": 0.2169954680000501
+    },
+    {
+      "n": 40,
+      "trial": 1,
+      "oracle": true,
+      "oracle_seconds": 0.0025771620000796247,
+      "result": "sat",
+      "routes": {
+        "adaptive": 9,
+        "quotient_unsat": 6,
+        "schaefer": 1
+      },
+      "nodes": 16,
+      "quotient_passes": 50,
+      "removed_variables": 49,
+      "seconds": 0.12397161800004142
+    },
+    {
+      "n": 40,
+      "trial": 2,
+      "oracle": true,
+      "oracle_seconds": 0.0034952960002101463,
+      "result": "sat",
+      "routes": {
+        "adaptive": 15,
+        "quotient_unsat": 11,
+        "free": 1
+      },
+      "nodes": 27,
+      "quotient_passes": 103,
+      "removed_variables": 66,
+      "seconds": 0.17090515299992148
+    },
+    {
+      "n": 40,
+      "trial": 3,
+      "oracle": false,
+      "oracle_seconds": 0.00826501400001689,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 17,
+        "quotient_unsat": 15
+      },
+      "nodes": 32,
+      "quotient_passes": 101,
+      "removed_variables": 29,
+      "seconds": 0.26437678899992534
+    },
+    {
+      "n": 40,
+      "trial": 4,
+      "oracle": false,
+      "oracle_seconds": 0.00529358000017055,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 16,
+        "quotient_unsat": 15
+      },
+      "nodes": 32,
+      "quotient_passes": 96,
+      "removed_variables": 32,
+      "seconds": 0.21125070299990512
+    },
+    {
+      "n": 40,
+      "trial": 5,
+      "oracle": true,
+      "oracle_seconds": 0.0037441140000282758,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 16,
+        "quotient_unsat": 16
+      },
+      "nodes": 32,
+      "quotient_passes": 98,
+      "removed_variables": 30,
+      "seconds": 0.24425225400000272
+    },
+    {
+      "n": 40,
+      "trial": 6,
+      "oracle": false,
+      "oracle_seconds": 0.007966171999896687,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 17,
+        "quotient_unsat": 14
+      },
+      "nodes": 32,
+      "quotient_passes": 122,
+      "removed_variables": 46,
+      "seconds": 0.24177026799998202
+    },
+    {
+      "n": 40,
+      "trial": 7,
+      "oracle": false,
+      "oracle_seconds": 0.0053914729999178235,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 10,
+        "quotient_unsat": 10
+      },
+      "nodes": 21,
+      "quotient_passes": 72,
+      "removed_variables": 22,
+      "seconds": 0.15550610399986908
+    },
+    {
+      "n": 60,
+      "trial": 0,
+      "oracle": false,
+      "oracle_seconds": 0.02861079800004518,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 17,
+        "quotient_unsat": 11
+      },
+      "nodes": 32,
+      "quotient_passes": 92,
+      "removed_variables": 38,
+      "seconds": 0.3954862119999234
+    },
+    {
+      "n": 60,
+      "trial": 1,
+      "oracle": true,
+      "oracle_seconds": 0.03071583400014788,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 18,
+        "quotient_unsat": 9
+      },
+      "nodes": 32,
+      "quotient_passes": 107,
+      "removed_variables": 43,
+      "seconds": 0.4317927439999494
+    },
+    {
+      "n": 60,
+      "trial": 2,
+      "oracle": false,
+      "oracle_seconds": 0.01870566599995982,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 18,
+        "quotient_unsat": 13
+      },
+      "nodes": 32,
+      "quotient_passes": 119,
+      "removed_variables": 54,
+      "seconds": 0.47894338299988704
+    },
+    {
+      "n": 60,
+      "trial": 3,
+      "oracle": false,
+      "oracle_seconds": 0.029195230999903288,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 18,
+        "quotient_unsat": 1
+      },
+      "nodes": 32,
+      "quotient_passes": 61,
+      "removed_variables": 74,
+      "seconds": 0.41963938400022016
+    },
+    {
+      "n": 60,
+      "trial": 4,
+      "oracle": true,
+      "oracle_seconds": 0.001958158999968873,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 17,
+        "quotient_unsat": 13
+      },
+      "nodes": 32,
+      "quotient_passes": 130,
+      "removed_variables": 57,
+      "seconds": 0.4191775530000541
+    },
+    {
+      "n": 60,
+      "trial": 5,
+      "oracle": false,
+      "oracle_seconds": 0.019412618999922415,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 17,
+        "quotient_unsat": 10
+      },
+      "nodes": 32,
+      "quotient_passes": 100,
+      "removed_variables": 56,
+      "seconds": 0.40351465999992797
+    },
+    {
+      "n": 60,
+      "trial": 6,
+      "oracle": true,
+      "oracle_seconds": 0.0054363399999601825,
+      "result": "sat",
+      "routes": {
+        "adaptive": 9,
+        "quotient_unsat": 5,
+        "schaefer": 1
+      },
+      "nodes": 15,
+      "quotient_passes": 64,
+      "removed_variables": 65,
+      "seconds": 0.16977038599998195
+    },
+    {
+      "n": 60,
+      "trial": 7,
+      "oracle": false,
+      "oracle_seconds": 0.022546843000100125,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 17,
+        "quotient_unsat": 9
+      },
+      "nodes": 32,
+      "quotient_passes": 77,
+      "removed_variables": 43,
+      "seconds": 0.33531419500013726
+    }
+  ],
+  "pigeonhole": [
+    {
+      "holes": 3,
+      "n": 12,
+      "result": "unsat",
+      "routes": {
+        "adaptive": 2,
+        "schaefer": 3
+      },
+      "nodes": 5,
+      "quotient_passes": 8,
+      "removed_variables": 14,
+      "seconds": 0.0025185350000356266
+    },
+    {
+      "holes": 4,
+      "n": 20,
+      "result": "unsat",
+      "routes": {
+        "adaptive": 11,
+        "schaefer": 12
+      },
+      "nodes": 23,
+      "quotient_passes": 43,
+      "removed_variables": 85,
+      "seconds": 0.01938109299999269
+    },
+    {
+      "holes": 5,
+      "n": 30,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 17,
+        "schaefer": 6
+      },
+      "nodes": 32,
+      "quotient_passes": 52,
+      "removed_variables": 114,
+      "seconds": 0.05501260899995941
+    },
+    {
+      "holes": 6,
+      "n": 42,
+      "result": "unknown",
+      "routes": {
+        "adaptive": 17
+      },
+      "nodes": 32,
+      "quotient_passes": 47,
+      "removed_variables": 121,
+      "seconds": 0.12697801599983904
+    }
+  ],
+  "v8_patch_checks": 18
+}

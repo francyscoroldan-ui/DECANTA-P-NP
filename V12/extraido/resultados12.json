@@ -1,0 +1,265 @@
+{
+  "small": {
+    "quotient": 2400,
+    "decision": 2400,
+    "unsat": 3054,
+    "count": 2400,
+    "sat": 1746,
+    "routes": {
+      "quotient_unsat": 3052,
+      "free": 1002,
+      "fixed_backdoor": 1,
+      "adaptive": 4,
+      "join_forest": 447,
+      "components": 43,
+      "schaefer": 279,
+      "rename_horn": 23
+    }
+  },
+  "rename_checks": 656,
+  "OCT_checks": 261,
+  "energy": {
+    "decided": 250,
+    "unknown": 0
+  },
+  "modular_checks": 350,
+  "scale": [
+    {
+      "family": "EO cyclic equalities",
+      "n": 24,
+      "sat": true,
+      "routes": {
+        "join_forest": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 1,
+      "removed_variables": 7,
+      "forest_branches": 1,
+      "seconds": 0.0004965929999798391
+    },
+    {
+      "family": "EO cyclic equalities",
+      "n": 24,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "seconds": 0.00012429299999894283
+    },
+    {
+      "family": "EO cyclic equalities",
+      "n": 96,
+      "sat": true,
+      "routes": {
+        "join_forest": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 1,
+      "removed_variables": 31,
+      "forest_branches": 1,
+      "seconds": 0.0016793580000467045
+    },
+    {
+      "family": "EO cyclic equalities",
+      "n": 96,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "seconds": 0.0004125489999751153
+    },
+    {
+      "family": "EO cyclic equalities",
+      "n": 384,
+      "sat": true,
+      "routes": {
+        "join_forest": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 1,
+      "removed_variables": 127,
+      "forest_branches": 1,
+      "seconds": 0.013174322000168104
+    },
+    {
+      "family": "EO cyclic equalities",
+      "n": 384,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "seconds": 0.001611298000170791
+    },
+    {
+      "family": "EO cyclic equalities",
+      "n": 1536,
+      "sat": true,
+      "routes": {
+        "adaptive": 1,
+        "free": 2
+      },
+      "nodes": 3,
+      "quotient_passes": 5,
+      "removed_variables": 2049,
+      "forest_skipped": 1,
+      "seconds": 0.03026902099986728
+    },
+    {
+      "family": "EO cyclic equalities",
+      "n": 1536,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "seconds": 0.007025909000049069
+    },
+    {
+      "family": "EO cyclic equalities",
+      "n": 6144,
+      "sat": true,
+      "routes": {
+        "adaptive": 1,
+        "free": 2
+      },
+      "nodes": 3,
+      "quotient_passes": 5,
+      "removed_variables": 8193,
+      "forest_skipped": 1,
+      "seconds": 0.1342906329998641
+    },
+    {
+      "family": "EO cyclic equalities",
+      "n": 6144,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "seconds": 0.1023136409999097
+    },
+    {
+      "family": "EO cyclic equalities",
+      "n": 24576,
+      "sat": true,
+      "routes": {
+        "adaptive": 1,
+        "free": 2
+      },
+      "nodes": 3,
+      "quotient_passes": 5,
+      "removed_variables": 32769,
+      "forest_skipped": 1,
+      "seconds": 0.7087359710001238
+    },
+    {
+      "family": "EO cyclic equalities",
+      "n": 24576,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "seconds": 0.19509448499979953
+    },
+    {
+      "family": "parity ring",
+      "n": 64,
+      "sat": true,
+      "routes": {
+        "free": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 1,
+      "removed_variables": 63,
+      "seconds": 0.0006034000000454398
+    },
+    {
+      "family": "parity ring",
+      "n": 64,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "seconds": 0.0002788920000966755
+    },
+    {
+      "family": "parity ring",
+      "n": 256,
+      "sat": true,
+      "routes": {
+        "free": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 1,
+      "removed_variables": 255,
+      "seconds": 0.002190532999975403
+    },
+    {
+      "family": "parity ring",
+      "n": 256,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "seconds": 0.001178518999950029
+    },
+    {
+      "family": "parity ring",
+      "n": 1024,
+      "sat": true,
+      "routes": {
+        "free": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 1,
+      "removed_variables": 1023,
+      "seconds": 0.01039749500000653
+    },
+    {
+      "family": "parity ring",
+      "n": 1024,
+      "sat": false,
+      "routes": {
+        "quotient_unsat": 1
+      },
+      "nodes": 1,
+      "quotient_passes": 0,
+      "seconds": 0.004849456999863833
+    },
+    {
+      "family": "random 3SAT threshold",
+      "n": 10,
+      "sat": 8,
+      "unsat": 4,
+      "seconds_including_oracle": 0.0784056889999647
+    },
+    {
+      "family": "random 3SAT threshold",
+      "n": 14,
+      "sat": 6,
+      "unsat": 6,
+      "seconds_including_oracle": 0.20026122899980692
+    },
+    {
+      "family": "random 3SAT threshold",
+      "n": 18,
+      "sat": 9,
+      "unsat": 3,
+      "seconds_including_oracle": 0.49700348300007136
+    }
+  ]
+}

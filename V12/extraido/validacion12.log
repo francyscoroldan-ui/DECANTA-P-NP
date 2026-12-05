@@ -1,0 +1,20 @@
+small {'quotient': 2400, 'decision': 2400, 'unsat': 3054, 'count': 2400, 'sat': 1746} {'quotient_unsat': 3052, 'free': 1002, 'fixed_backdoor': 1, 'adaptive': 4, 'join_forest': 447, 'components': 43, 'schaefer': 279, 'rename_horn': 23}
+rename 656
+OCT 261
+energy {'decided': 250, 'unknown': 0}
+modular 350
+EO 8 False sat 0.0005 {'join_forest': 1}
+EO 8 True unsat 0.0001 {'quotient_unsat': 1}
+EO 32 False sat 0.0017 {'join_forest': 1}
+EO 32 True unsat 0.0004 {'quotient_unsat': 1}
+EO 128 False sat 0.0132 {'join_forest': 1}
+EO 128 True unsat 0.0016 {'quotient_unsat': 1}
+EO 512 False sat 0.0303 {'adaptive': 1, 'free': 2}
+EO 512 True unsat 0.007 {'quotient_unsat': 1}
+EO 2048 False sat 0.1343 {'adaptive': 1, 'free': 2}
+EO 2048 True unsat 0.1023 {'quotient_unsat': 1}
+EO 8192 False sat 0.7087 {'adaptive': 1, 'free': 2}
+EO 8192 True unsat 0.1951 {'quotient_unsat': 1}
+3SAT 10 {'sat': 8, 'unsat': 4}
+3SAT 14 {'sat': 6, 'unsat': 6}
+3SAT 18 {'sat': 9, 'unsat': 3}

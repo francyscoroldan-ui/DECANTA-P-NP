@@ -1,0 +1,39 @@
+[random 3SAT 4.267         ] n=12   motor12        -> sat                    truth=True demostrado
+[random 3SAT 4.267         ] n=12   farkas         -> no-cert(x=1/2 feasible) truth=True condicionado
+[random 3SAT 4.267         ] n=16   motor12        -> unsat                  truth=False demostrado
+[random 3SAT 4.267         ] n=16   farkas         -> no-cert(x=1/2 feasible) truth=False condicionado
+[random 3SAT 4.267         ] n=20   motor12        -> unsat                  truth=False demostrado
+[random 3SAT 4.267         ] n=20   farkas         -> no-cert(x=1/2 feasible) truth=False condicionado
+[random 3SAT 4.267         ] n=24   motor12        -> unsat                  truth=None experimental
+[random 3SAT 4.267         ] n=24   farkas         -> no-cert(x=1/2 feasible) truth=None condicionado
+[Tseitin 3-reg even        ] n=6    motor12        -> sat                    truth=True demostrado
+[Tseitin 3-reg odd         ] n=6    motor12        -> unsat                  truth=False demostrado
+[Tseitin 3-reg even        ] n=9    motor12        -> sat                    truth=True demostrado
+[Tseitin 3-reg odd         ] n=9    motor12        -> unsat                  truth=False demostrado
+[Tseitin 3-reg even        ] n=12   motor12        -> sat                    truth=True demostrado
+[Tseitin 3-reg odd         ] n=12   motor12        -> unsat                  truth=False demostrado
+[pigeonhole PHP            ] n=3    motor12        -> unsat                  truth=False demostrado
+[pigeonhole PHP            ] n=3    farkas         -> unsat-cert             truth=False demostrado
+[pigeonhole PHP            ] n=4    motor12        -> unsat                  truth=False demostrado
+[pigeonhole PHP            ] n=4    farkas         -> unsat-cert             truth=False demostrado
+[pigeonhole PHP            ] n=5    motor12        -> unsat                  truth=False demostrado
+[pigeonhole PHP            ] n=5    farkas         -> unsat-cert             truth=False demostrado
+[pigeonhole PHP            ] n=6    motor12        -> unknown                truth=False UNKNOWN
+[pigeonhole PHP            ] n=6    farkas         -> unsat-cert             truth=False demostrado
+[high-width few-identity   ] n=12   motor12        -> sat                    truth=True demostrado
+[high-width few-identity   ] n=16   motor12        -> sat                    truth=True demostrado
+[high-width few-identity   ] n=20   motor12        -> unsat                  truth=False demostrado
+[EO chain (big build)      ] n=40   motor12(count) -> sat                    truth=True demostrado
+[EO chain (big build)      ] n=100  motor12(count) -> sat                    truth=True demostrado
+[EO chain (big build)      ] n=200  motor12(count) -> sat                    truth=True demostrado
+[non-Boolean q=3           ] n=2    V8patch(count) -> sat                    truth=True demostrado
+[non-Boolean q=3           ] n=3    V8patch(count) -> sat                    truth=True demostrado
+[non-Boolean q=3           ] n=4    V8patch(count) -> unsat                  truth=False demostrado
+[non-Boolean q=4           ] n=2    V8patch(count) -> sat                    truth=True demostrado
+[non-Boolean q=4           ] n=3    V8patch(count) -> sat                    truth=True demostrado
+[non-Boolean q=4           ] n=4    V8patch(count) -> unsat                  truth=False demostrado
+[deceptive renaming        ] n=6    rename_cnf     -> sat                    truth=True demostrado
+[deceptive renaming        ] n=10   rename_cnf     -> sat                    truth=True demostrado
+[deceptive renaming        ] n=14   rename_cnf     -> unsat                  truth=False demostrado
+
+TOTAL rows=37  discrepancies=0  wall=5.03s

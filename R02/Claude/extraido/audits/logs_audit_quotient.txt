@@ -1,0 +1,6 @@
+trials=4000
+  (A/B) quotient bijection+#SAT: passed=4000  bugs=0   [unsat_claims=1950, nontrivial_reductions=1808]
+  (C)   engine solve decision+count: passed=4000  bugs=0   [engine_unknown(budget)=0]
+
+-> PASS: V12 quotient is a solution-preserving bijection and the engine's
+   decision + #SAT agree with the brute oracle on all 4000 adversarial cases.

@@ -1,0 +1,3 @@
+general ops 320 nested 10 v8 18
+random threshold Counter({'unknown': 13, 'sat': 9, 'unsat': 2}) oracle complete 24
+pigeonhole [(3, 'unsat'), (4, 'unsat'), (5, 'unknown'), (6, 'unknown')]

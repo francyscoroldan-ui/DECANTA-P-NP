@@ -1,0 +1,11 @@
+relations 1 4
+relations 2 16
+relations 3 256
+relations 4 65536
+backdoor 8192 1024
+instances 300 {'meet': 108, 'unsat': 205, 'zero': 20, 'join': 112, 'majority': 206, 'sat': 95, 'xor': 81, 'one': 27}
+instances 600 {'meet': 227, 'unsat': 413, 'zero': 43, 'join': 234, 'majority': 406, 'sat': 187, 'xor': 168, 'one': 55}
+instances 900 {'meet': 346, 'unsat': 613, 'zero': 70, 'join': 348, 'majority': 600, 'sat': 287, 'xor': 251, 'one': 79}
+instances 1200 {'meet': 420, 'unsat': 823, 'zero': 84, 'join': 417, 'majority': 713, 'sat': 377, 'xor': 303, 'one': 100}
+instances 1500 {'meet': 469, 'unsat': 1026, 'zero': 105, 'join': 477, 'majority': 786, 'sat': 474, 'xor': 333, 'one': 124}
+instances 1800 {'meet': 516, 'unsat': 1218, 'zero': 122, 'join': 520, 'majority': 850, 'sat': 581, 'xor': 359, 'one': 140, 'unknown': 1}

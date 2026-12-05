@@ -1,0 +1,187 @@
+REPRODUCIBILITY RUN Sat Dec  5 12:27:21 UTC 2026
+######## verify_arith.py ########
+=== V7 cardinality theorem |A_l| = (l + chi_l(N))/2 ===
+  checks (odd primes l<300 x N in 1..5000, gcd=1): 297466
+  failures: 0
+  -> CONFIRMED on all tested (l,N).
+
+=== V7 CRT product density (direct enumeration) ===
+  M = 3*5*7*11*13 = 15015
+  N=    2: surviving units =  240,  prod (l+chi)/2 =  240,  match=True
+  N=    4: surviving units = 1008,  prod (l+chi)/2 = 1008,  match=True
+  N=    8: surviving units =  240,  prod (l+chi)/2 =  240,  match=True
+  N=   16: surviving units = 1008,  prod (l+chi)/2 = 1008,  match=True
+  N= 1009: surviving units =  720,  prod (l+chi)/2 =  720,  match=True
+  N= 9973: surviving units =  360,  prod (l+chi)/2 =  360,  match=True
+  -> CONFIRMED: surviving count equals the product formula exactly.
+
+Note: this is an exact count over the FULL residue system mod M.
+It is NOT an exact count over an arbitrary integer window, and does
+NOT yield polynomial-time factoring (module and class count grow).
+[exit 0]
+######## backdoor_lower_bound.py ########
+THEOREM 1 verification: exactly-one family EO_m
+
+   m     n |   meet   join  major    xor |    V11 solve  sat?    secs
+------------------------------------------------------------------------------
+   1     3 |      2      2      1      1 |          sat  True  0.0002
+   2     6 |      4      4      2      2 |          sat  True  0.0001
+   3     9 |      6      6      3      3 |          sat  True  0.0001
+   4    12 |      8      8      4      4 |          sat  True  0.0002
+   8    24 |     16     16      8      8 |      unknown  True  0.0017
+  16    48 |     32     32     16     16 |      unknown  True  0.0023
+  32    96 |     64     64     32     32 |      unknown  True  0.0036
+  64   192 |    128    128     64     64 |      unknown  True  0.0075
+ 128   384 |    256    256    128    128 |      unknown  True  0.0134
+------------------------------------------------------------------------------
+Expected: meet=join=2m, majority=xor=m.  All match: True
+DECANTA solve() returns 'unknown' for all m>8 (budget k=4, 8 guards),
+yet every EO_m is satisfiable (planted witness verifies).
+
+The empirical 'UNKNOWN for n=24..384' is now a theorem for all m,
+with exact backdoor sizes and an unconditional 2^Omega(n) blow-up of
+the homogeneous-backdoor search.
+[exit 0]
+######## theorem2_backdoor_nphard.py ########
+THEOREM 2 verification: min strong Horn-backdoor == min vertex cover
+
+  n  edges  min Horn-backdoor  min vertex cover  equal
+  6      7                  3                 3   True
+  5      4                  2                 2   True
+ 11     30                  7                 7   True
+  7      7                  3                 3   True
+ 10     17                  5                 5   True
+  4      6                  3                 3   True
+  7      8                  4                 4   True
+  9     13                  5                 5   True
+  4      2                  1                 1   True
+  7     19                  5                 5   True
+  4      3                  2                 2   True
+ 11     40                  8                 8   True
+  7     10                  3                 3   True
+  7     15                  4                 4   True
+  4      3                  2                 2   True
+  5      5                  2                 2   True
+  8     11                  4                 4   True
+ 10     22                  6                 6   True
+  7     13                  4                 4   True
+ 11     42                  8                 8   True
+
+-> min strong Horn-backdoor equals min vertex cover on every random graph,
+   confirming the reduction.  Hence backdoor recognition is NP-hard.
+[exit 0]
+######## siggers.py ########
+=== Boolean (d=2): Siggers term  <=>  one of {meet,join,majority,xor} ===
+Exhaustive over all non-empty relations of arity 1..3.
+
+  relations tested: 273
+  mismatches between 'closed under one of 4' and 'Siggers exists': 0
+  -> PERFECT AGREEMENT. For Boolean templates the Taylor/Siggers
+     criterion is exactly DECANTA's four idempotent closures.
+  (The constant signatures zero/one are NOT Taylor terms: they certify
+   the 0-/1-valid classes, tractable only WITHOUT added constants.)
+
+=== Domain 3: templates DECANTA's Boolean closures cannot classify ===
+
+  3-COLOURING (x != y on {0,1,2}): Siggers exists = False  (nodes=543)  -- expected False (NP-complete)
+  AFFINE  x+y+z=0 mod 3        : Siggers exists = True  (nodes=145)  -- expected True (Malcev)
+  ORDER  x <= y on {0,1,2}     : Siggers exists = True  (nodes=55)  -- expected True (min/max semilattice)
+  NAE on d=3 (not all equal)   : Siggers exists = False  (nodes=53)
+
+Interpretation: the Siggers/Taylor test is the correct generalization
+of DECANTA's closure check to non-Boolean domains (its stated priority 1).
+It still does NOT give P=NP: it decides tractability of a FIXED finite
+template; general SAT is not a fixed template, and a backdoor into a
+Taylor subclass is large (Theorem 1).
+[exit 0]
+######## verify_energy.py ########
+energy checks=2000 exact_matches=1928 unknown(cut>k)=72 MISMATCHES=0
+-> energia.solve agrees with brute force on all decided instances (k=2 cut budget).
+[exit 0]
+######## proof_complexity.py ########
+==========================================================================
+(A) PIGEONHOLE PHP(n+1 -> n): UNSAT, resolution needs 2^Omega(n) (Haken)
+==========================================================================
+  n  vars  clauses  result   DPLL decisions      secs
+  3    12       22   UNSAT                5     0.002 
+  4    20       45   UNSAT               23     0.000 (x4.6)
+  5    30       81   UNSAT              119     0.003 (x5.2)
+  6    42      133   UNSAT              719     0.020 (x6.0)
+  7    56      204   UNSAT             5039     0.170 (x7.0)
+  8    72      297   UNSAT            40319     1.779 (x8.0)
+  9    90      415   UNSAT           362879    20.224 (x9.0)
+   (stopping; superpolynomial growth demonstrated)
+
+==========================================================================
+(B) TSEITIN/XOR (UNSAT): DPLL (resolution) vs Gaussian elimination GF(2)
+==========================================================================
+ nv deg edges clauses     DPLL  DPLL dec   DPLL s |  GF(2)   GF(2) s
+  6   3     9      24    UNSAT        15    0.000 |  UNSAT  0.000009
+  8   3    12      32    UNSAT        31    0.000 |  UNSAT  0.000007
+ 10   3    15      40    UNSAT        63    0.001 |  UNSAT  0.000007
+ 12   3    18      48    UNSAT       191    0.002 |  UNSAT  0.000008
+ 14   3    21      56    UNSAT       255    0.004 |  UNSAT  0.000010
+ 16   3    24      64    UNSAT       511    0.011 |  UNSAT  0.000011
+ 20   3    30      80    UNSAT      3071    0.085 |  UNSAT  0.000015
+ 30   3    45     120    UNSAT     65535    5.004 |  UNSAT  0.000023
+
+Reading: Tseitin is UNSAT (confirmed by GF(2) instantly). DPLL -- a pure
+resolution method -- pays sharply rising cost / hits the cap, while
+Gaussian elimination (DECANTA's GF(2) kernel) refutes in microseconds.
+=> resolution lower bounds do NOT refute DECANTA; its portfolio is
+   strictly stronger than resolution.  The real crux is AUTOMATIZATION
+   (choosing the right kernel), which is NP-hard (Atserias-Muller 2020).
+[exit 0]
+######## verify_lemma.py ########
+=== (a) Classification of Boolean relations by Schaefer signature ===
+  arity 1: 4 relations = 2^(2^1)
+  arity 2: 16 relations = 2^(2^2)
+  arity 3: 256 relations = 2^(2^3)
+  arity 4: 65536 relations = 2^(2^4)
+  TOTAL arities 1..4 = 65812  (DECANTA reports 65812)
+
+=== (b) Exhaustive verification of the obstruction Lemma ===
+  arity 1: 32 (relation x op x subset) checks
+  arity 2: 256 (relation x op x subset) checks
+  arity 3: 8192 (relation x op x subset) checks
+  TOTAL arity<=3 checks = 8480  (arity-3 slice = 256x4x8 = 8192, DECANTA reports 8192)
+  FAILURES: 0
+  arity 4 (meet,join only): 2097152 checks, failures=0
+
+RESULT: classification counts match; the Lemma holds on EVERY
+relation of arity<=3 (all ops, all subsets) with ZERO counterexamples.
+The lemma is therefore confirmed (independent reimplementation).
+[exit 0]
+######## baseline.py ########
+============================================================================
+RANDOM BOOLEAN CSP: V11 (sound, may say UNKNOWN) vs complete DPLL + oracle
+============================================================================
+  n   m trials  V11 decided  V11 sat  agree(oracle)   V11 ms  DPLL ms
+  8   6     60         100%       26       60/60        0.10     0.03
+ 10   8     60         100%       25       60/60        0.13     0.04
+ 12  10     60         100%       15       60/60        0.22     0.09
+ 14  12     60         100%       17       60/60        0.24     0.09
+ 16  14     60         100%        4       60/60        0.34     0.13
+  (wrong decisions by V11 across all trials: 0  -> soundness holds)
+
+============================================================================
+STRUCTURED FAMILIES
+============================================================================
+                family     n       V11   V11 ms    DPLL   DPLL ms  DPLL dec
+            Horn chain    50       sat     0.14     SAT      0.08         0
+            Horn chain   200       sat     0.36     SAT      1.06         0
+            Horn chain  1000       sat     2.03     SAT     25.86         0
+       XOR chain (SAT)    50       sat     0.26     SAT      0.18         1
+       XOR chain (SAT)   200       sat     0.91     SAT      2.28         1
+       XOR chain (SAT)  1000       sat     7.00     SAT     58.86         1
+      EO_4 exactly-one    12       sat     0.25     SAT      0.07         5
+     EO_16 exactly-one    48   unknown     1.21     SAT      0.38        17
+     EO_64 exactly-one   192   unknown     4.34     SAT      3.69        65
+
+Reading: V11 is complete+fast on the classes its kernels recognise
+(Horn, XOR, 2-SAT) and returns UNKNOWN on exactly-one (Theorem 1), which
+DPLL solves instantly by propagation. On random CSP, V11 decides a
+fraction and is always correct when it does; DPLL is complete. This is
+the honest sound-but-incomplete vs complete trade-off.
+[exit 0]
+ALL DONE Sat Dec  5 12:30:17 UTC 2026

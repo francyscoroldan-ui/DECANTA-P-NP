@@ -1,0 +1,3 @@
+occ signed_cut audit: trials=2500 passed=2500 bugs=0
+  (<=k solution existed in 2221 cases; correctly-None expected in 279)
+-> signed OCT iterative compression is complete+sound vs brute on all trials.

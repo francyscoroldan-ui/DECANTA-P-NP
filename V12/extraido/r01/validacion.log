@@ -1,0 +1,11 @@
+{'family': 'random', 'trials': 1200, 'exact': 1200, 'unsat': 746, 'sat': 454, 'positive_repair': 75}
+{'family': 'tree_random', 'trials': 400, 'exact': 400}
+chain 24 SAT and UNSAT exact 0.00012
+chain 48 SAT and UNSAT exact 0.00021
+chain 96 SAT and UNSAT exact 0.00048
+chain 192 SAT and UNSAT exact 0.00092
+chain 384 SAT and UNSAT exact 0.0018
+chain 1536 SAT and UNSAT exact 0.00728
+chain 6144 SAT and UNSAT exact 0.03103
+chain 24576 SAT and UNSAT exact 0.14699
+completed 32 result groups

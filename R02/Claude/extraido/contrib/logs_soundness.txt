@@ -1,0 +1,6 @@
+random CNF: trials=2500  certified_UNSAT=802  declined(cap)=0
+  SOUNDNESS violations (cert on SAT): 0   [MUST be 0]
+  verify_farkas failures            : 0   [MUST be 0]
+  coverage of UNSAT by base LP      : 802/817
+  (sat_total=1683)
+-> SOUND: base-LP Farkas never certified a SAT instance; all certs verified.

@@ -1,0 +1,27 @@
+=== (a) base pairwise PHP LP is FEASIBLE (x_ij = 1/n) ===
+  PHP_3,2: x=1/2 satisfies all 21 base rows? True
+  PHP_4,3: x=1/3 satisfies all 46 base rows? True
+  PHP_5,4: x=1/4 satisfies all 85 base rows? True
+  PHP_6,5: x=1/5 satisfies all 141 base rows? True
+  PHP_7,6: x=1/6 satisfies all 217 base rows? True
+  PHP_8,7: x=1/7 satisfies all 316 base rows? True
+  => base encoding is LP-feasible => NO base Farkas certificate exists. (sep. a proven)
+
+=== (b) AMO-closed PHP LP is INFEASIBLE with explicit portable certificate ===
+  PHP_3,2: #cliques=2 (holes), verify_farkas=True, y^T b=1 (=m-n=1)
+  PHP_4,3: #cliques=3 (holes), verify_farkas=True, y^T b=1 (=m-n=1)
+  PHP_5,4: #cliques=4 (holes), verify_farkas=True, y^T b=1 (=m-n=1)
+  PHP_6,5: #cliques=5 (holes), verify_farkas=True, y^T b=1 (=m-n=1)
+  PHP_7,6: #cliques=6 (holes), verify_farkas=True, y^T b=1 (=m-n=1)
+  PHP_8,7: #cliques=7 (holes), verify_farkas=True, y^T b=1 (=m-n=1)
+  PHP_9,8: #cliques=8 (holes), verify_farkas=True, y^T b=1 (=m-n=1)
+  => portable O(mn)-checkable UNSAT proof for every n. (fix b proven)
+
+=== (c) Tseitin LP feasible at x=1/2 even with AMO (parity needs GF(2)) ===
+  K4-Tseitin (odd charge): #clauses=16, AMO cliques=0, x=1/2 satisfies all 28 rows (incl. AMO)? True
+  brute SAT of triangle-Tseitin: False (False => truly UNSAT)
+  => LP/Farkas (even AMO-closed) CANNOT certify this UNSAT instance.
+     V12's affine/GF(2) route decides it; LP decides PHP. The two certificates
+     are INCOMPARABLE: controlling measures are AMO-clique/LP-rank vs GF(2)-rank.
+
+ALL CONSTRUCTIONS VERIFIED EXACTLY.

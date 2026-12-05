@@ -1,0 +1,58 @@
+80 3 /5
+96 5 /5
+112 5 /5
+128 0 /5
+144 0 /5
+32 independent 12 / 12 median solved us 89.9
+32 very_close 8 / 8 median solved us 0.25
+48 independent 12 / 12 median solved us 628.78
+48 very_close 8 / 8 median solved us 0.27
+48 moderately_close 12 / 12 median solved us 162.8
+64 independent 12 / 12 median solved us 4264.56
+64 very_close 8 / 8 median solved us 0.3
+64 moderately_close 12 / 12 median solved us 187.03
+80 independent 12 / 12 median solved us 104658.14
+80 very_close 8 / 8 median solved us 0.27
+80 moderately_close 12 / 12 median solved us 226.7
+96 independent 0 / 12 median solved us -
+96 very_close 8 / 8 median solved us 0.35
+96 moderately_close 12 / 12 median solved us 151.6
+112 independent 0 / 12 median solved us -
+112 very_close 8 / 8 median solved us 0.38
+112 moderately_close 12 / 12 median solved us 199.81
+128 independent 0 / 12 median solved us -
+128 very_close 8 / 8 median solved us 0.47
+128 moderately_close 12 / 12 median solved us 180.84
+160 independent 0 / 12 median solved us -
+160 very_close 8 / 8 median solved us 0.84
+160 moderately_close 12 / 12 median solved us 161.92
+192 independent 0 / 12 median solved us -
+192 very_close 8 / 8 median solved us 0.61
+192 moderately_close 12 / 12 median solved us 204.56
+256 independent 0 / 12 median solved us -
+256 very_close 8 / 8 median solved us 0.64
+256 moderately_close 12 / 12 median solved us 207.86
+384 independent 0 / 12 median solved us -
+384 very_close 8 / 8 median solved us 0.89
+384 moderately_close 12 / 12 median solved us 242.87
+512 independent 0 / 12 median solved us -
+512 very_close 8 / 8 median solved us 0.92
+512 moderately_close 12 / 12 median solved us 282.77
+768 independent 0 / 12 median solved us -
+768 very_close 8 / 8 median solved us 1.75
+768 moderately_close 12 / 12 median solved us 211.51
+1024 independent 0 / 12 median solved us -
+1024 very_close 8 / 8 median solved us 2.16
+1024 moderately_close 12 / 12 median solved us 267.35
+1536 independent 0 / 12 median solved us -
+1536 very_close 8 / 8 median solved us 3.42
+1536 moderately_close 12 / 12 median solved us 151.19
+2048 independent 0 / 12 median solved us -
+2048 very_close 8 / 8 median solved us 4.43
+2048 moderately_close 12 / 12 median solved us 178.19
+3072 independent 0 / 12 median solved us -
+3072 very_close 8 / 8 median solved us 6.83
+3072 moderately_close 12 / 12 median solved us 300.3
+4096 independent 0 / 12 median solved us -
+4096 very_close 8 / 8 median solved us 7.57
+4096 moderately_close 12 / 12 median solved us 258.57

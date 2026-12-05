@@ -1,0 +1,33 @@
+all_balanced_cuts 3
+compile 4 False ok 4 3 None
+compile 4 True ok 5 1 None
+compile 8 False ok 10 7 None
+compile 8 True ok 11 1 None
+compile 16 False ok 60 35 None
+compile 16 True ok 61 1 None
+compile 32 False ok 1608 743 None
+compile 32 True ok 1609 1 None
+compile 64 False budget None None quotient states
+compile 64 True budget None None quotient states
+compile 128 False budget None None quotient states
+compile 128 True budget None None quotient states
+portfolio 8 False ok residual_quotient None
+portfolio 8 True ok residual_quotient None
+portfolio 16 False ok residual_quotient None
+portfolio 16 True ok residual_quotient None
+portfolio 32 False ok algebra+v9_fallback None
+portfolio 32 True ok algebra+v9_fallback None
+portfolio 64 False budget None calls/time
+portfolio 64 True ok algebra+v9_fallback None
+portfolio 128 False budget None calls/time
+portfolio 128 True ok algebra+v9_fallback None
+portfolio 256 False budget None calls/time
+portfolio 256 True ok algebra+v9_fallback None
+duplicate_rows_bug 3
+random 200 {'existential_projection': 32896, 'quadratic_pair': 2048, 'quotient_and_prepared': 199, 'motor': 200, 'quadratic_system': 144, 'degree_cut': 42, 'prepared_budget': 1}
+random 400 {'existential_projection': 32896, 'quadratic_pair': 2048, 'quotient_and_prepared': 397, 'motor': 400, 'quadratic_system': 291, 'degree_cut': 79, 'prepared_budget': 3}
+random 600 {'existential_projection': 32896, 'quadratic_pair': 2048, 'quotient_and_prepared': 594, 'motor': 600, 'quadratic_system': 438, 'degree_cut': 118, 'prepared_budget': 6}
+random 800 {'existential_projection': 32896, 'quadratic_pair': 2048, 'quotient_and_prepared': 793, 'motor': 800, 'quadratic_system': 591, 'degree_cut': 156, 'prepared_budget': 7}
+random 1000 {'existential_projection': 32896, 'quadratic_pair': 2048, 'quotient_and_prepared': 992, 'motor': 1000, 'quadratic_system': 734, 'degree_cut': 198, 'prepared_budget': 8}
+random 1200 {'existential_projection': 32896, 'quadratic_pair': 2048, 'quotient_and_prepared': 1188, 'motor': 1200, 'quadratic_system': 881, 'degree_cut': 234, 'prepared_budget': 12}
+correctness {'passed': {'existential_projection': 32896, 'quadratic_pair': 2048, 'quotient_and_prepared': 1188, 'motor': 1200, 'quadratic_system': 881, 'degree_cut': 234, 'prepared_budget': 12}, 'failures': []}

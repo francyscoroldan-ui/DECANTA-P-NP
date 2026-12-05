@@ -1,0 +1,99 @@
+{
+  "syndrome_systems": 32768,
+  "nonlinear_block_systems": 2000,
+  "modular_cardinality_checks": 184,
+  "density_order_counterexample_outside_theorem": {
+    "N": 15,
+    "first": 11,
+    "second": 7,
+    "global_densities": [
+      0.5454545454545454,
+      0.5714285714285714
+    ],
+    "interval": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "survivors_a": 3,
+    "survivors_b": 2,
+    "work_a_then_b": 8,
+    "work_b_then_a": 7
+  },
+  "pigeonhole_degree3": [
+    {
+      "holes": 2,
+      "pigeons": 3,
+      "n": 6,
+      "eqs": 12,
+      "one_round_degree3_contradiction": true,
+      "derived_affine": 0,
+      "seconds": 0.0004674169999816513,
+      "rows": 84,
+      "rank": 0,
+      "linear": 0
+    },
+    {
+      "holes": 3,
+      "pigeons": 4,
+      "n": 12,
+      "eqs": 34,
+      "one_round_degree3_contradiction": false,
+      "derived_affine": 4,
+      "seconds": 0.0013672910000650518,
+      "rows": 442,
+      "rank": 260,
+      "linear": 4
+    },
+    {
+      "holes": 4,
+      "pigeons": 5,
+      "n": 20,
+      "eqs": 75,
+      "one_round_degree3_contradiction": false,
+      "derived_affine": 5,
+      "seconds": 0.0039221139999199295,
+      "rows": 1575,
+      "rank": 1045,
+      "linear": 5
+    },
+    {
+      "holes": 5,
+      "pigeons": 6,
+      "n": 30,
+      "eqs": 141,
+      "one_round_degree3_contradiction": false,
+      "derived_affine": 6,
+      "seconds": 0.011491983000041728,
+      "rows": 4371,
+      "rank": 3136,
+      "linear": 6
+    },
+    {
+      "holes": 6,
+      "pigeons": 7,
+      "n": 42,
+      "eqs": 238,
+      "one_round_degree3_contradiction": false,
+      "derived_affine": 7,
+      "seconds": 0.04462496700000429,
+      "rows": 10234,
+      "rank": 7749,
+      "linear": 7
+    },
+    {
+      "holes": 7,
+      "pigeons": 8,
+      "n": 56,
+      "eqs": 372,
+      "one_round_degree3_contradiction": false,
+      "derived_affine": 8,
+      "seconds": 0.10466278600006262,
+      "rows": 21204,
+      "rank": 16696,
+      "linear": 8
+    }
+  ]
+}

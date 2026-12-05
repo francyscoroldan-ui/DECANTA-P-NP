@@ -1,0 +1,283 @@
+[
+  {
+    "factor_bits": 3,
+    "synthetic_N": 35,
+    "variables": 52,
+    "expected": 2,
+    "runs": [
+      {
+        "budget_seconds": 1.5,
+        "count": 2,
+        "status": "ok",
+        "route": "algebra+free",
+        "seconds": 0.0026838530002351035,
+        "attempts": [],
+        "algebra": {
+          "removed": 51,
+          "initial_eqs": 59,
+          "initial_terms": 159,
+          "max_terms": 159,
+          "lift_rounds": 0,
+          "lift_linear": 0,
+          "xor_basis_rounds": 0,
+          "functional_rounds": 9,
+          "residual_vars": 1,
+          "residual_eqs": 0,
+          "residual_terms": 0,
+          "residual_degree": 0
+        },
+        "backend": {
+          "method": "free"
+        }
+      }
+    ]
+  },
+  {
+    "factor_bits": 4,
+    "synthetic_N": 143,
+    "variables": 89,
+    "expected": 2,
+    "runs": [
+      {
+        "budget_seconds": 1.5,
+        "count": 2,
+        "status": "ok",
+        "route": "algebra+free",
+        "seconds": 0.005776116000106413,
+        "attempts": [],
+        "algebra": {
+          "removed": 88,
+          "initial_eqs": 97,
+          "initial_terms": 282,
+          "max_terms": 282,
+          "lift_rounds": 0,
+          "lift_linear": 0,
+          "xor_basis_rounds": 0,
+          "functional_rounds": 13,
+          "residual_vars": 1,
+          "residual_eqs": 0,
+          "residual_terms": 0,
+          "residual_degree": 0
+        },
+        "backend": {
+          "method": "free"
+        }
+      }
+    ]
+  },
+  {
+    "factor_bits": 5,
+    "synthetic_N": 527,
+    "variables": 136,
+    "expected": 2,
+    "runs": [
+      {
+        "budget_seconds": 1.5,
+        "count": 2,
+        "status": "ok",
+        "route": "algebra+free",
+        "seconds": 0.012650328999825433,
+        "attempts": [],
+        "algebra": {
+          "removed": 135,
+          "initial_eqs": 145,
+          "initial_terms": 439,
+          "max_terms": 439,
+          "lift_rounds": 1,
+          "lift_linear": 2,
+          "xor_basis_rounds": 1,
+          "functional_rounds": 19,
+          "residual_vars": 1,
+          "residual_eqs": 0,
+          "residual_terms": 0,
+          "residual_degree": 0
+        },
+        "backend": {
+          "method": "free"
+        }
+      }
+    ]
+  },
+  {
+    "factor_bits": 6,
+    "synthetic_N": 2257,
+    "variables": 193,
+    "expected": 2,
+    "runs": [
+      {
+        "budget_seconds": 1.5,
+        "count": 2,
+        "status": "ok",
+        "route": "algebra+free",
+        "seconds": 0.026978632000009384,
+        "attempts": [],
+        "algebra": {
+          "removed": 192,
+          "initial_eqs": 203,
+          "initial_terms": 632,
+          "max_terms": 632,
+          "lift_rounds": 0,
+          "lift_linear": 0,
+          "xor_basis_rounds": 2,
+          "functional_rounds": 23,
+          "residual_vars": 1,
+          "residual_eqs": 0,
+          "residual_terms": 0,
+          "residual_degree": 0
+        },
+        "backend": {
+          "method": "free"
+        }
+      }
+    ]
+  },
+  {
+    "factor_bits": 7,
+    "synthetic_N": 8509,
+    "variables": 260,
+    "expected": 2,
+    "runs": [
+      {
+        "budget_seconds": 1.5,
+        "count": 2,
+        "status": "ok",
+        "route": "algebra+free",
+        "seconds": 0.06252072600000247,
+        "attempts": [],
+        "algebra": {
+          "removed": 259,
+          "initial_eqs": 271,
+          "initial_terms": 863,
+          "max_terms": 1083,
+          "lift_rounds": 0,
+          "lift_linear": 0,
+          "xor_basis_rounds": 1,
+          "functional_rounds": 28,
+          "residual_vars": 1,
+          "residual_eqs": 0,
+          "residual_terms": 0,
+          "residual_degree": 0
+        },
+        "backend": {
+          "method": "free"
+        }
+      }
+    ]
+  },
+  {
+    "factor_bits": 8,
+    "synthetic_N": 32881,
+    "variables": 337,
+    "expected": 2,
+    "runs": [
+      {
+        "budget_seconds": 1.5,
+        "count": 2,
+        "status": "ok",
+        "route": "algebra+residual_quotient",
+        "seconds": 0.11131318600018858,
+        "attempts": [],
+        "algebra": {
+          "removed": 331,
+          "initial_eqs": 349,
+          "initial_terms": 1126,
+          "max_terms": 1578,
+          "lift_rounds": 1,
+          "lift_linear": 0,
+          "xor_basis_rounds": 1,
+          "functional_rounds": 28,
+          "residual_vars": 6,
+          "residual_eqs": 8,
+          "residual_terms": 213,
+          "residual_degree": 6
+        },
+        "backend": {
+          "method": "residual_quotient",
+          "peak_raw": 31,
+          "raw_states": 63,
+          "nodes": 11,
+          "peak_minimal": 2,
+          "rank_bound": 15,
+          "rank_computed": true,
+          "range_bound": 55,
+          "open_terms_peak": 47,
+          "active_equations_peak": 8,
+          "term_visits": 420,
+          "max_delta_terms": 32,
+          "seconds": 0.0005349279999791179,
+          "candidate_orders": 4,
+          "selected_bound": 15,
+          "natural_bound": 15,
+          "order_rank_exact": true
+        }
+      }
+    ]
+  },
+  {
+    "factor_bits": 9,
+    "synthetic_N": 130813,
+    "variables": 424,
+    "expected": 2,
+    "runs": [
+      {
+        "budget_seconds": 1.5,
+        "count": 2,
+        "status": "ok",
+        "route": "algebra+residual_quotient",
+        "seconds": 0.5541424220000408,
+        "attempts": [],
+        "algebra": {
+          "removed": 407,
+          "initial_eqs": 437,
+          "initial_terms": 1437,
+          "max_terms": 3067,
+          "lift_rounds": 1,
+          "lift_linear": 0,
+          "xor_basis_rounds": 1,
+          "functional_rounds": 23,
+          "residual_vars": 17,
+          "residual_eqs": 20,
+          "residual_terms": 3029,
+          "residual_degree": 10
+        },
+        "backend": {
+          "method": "residual_quotient",
+          "peak_raw": 169,
+          "raw_states": 916,
+          "nodes": 34,
+          "peak_minimal": 2,
+          "rank_bound": 126,
+          "rank_computed": true,
+          "range_bound": 2037,
+          "open_terms_peak": 2017,
+          "active_equations_peak": 20,
+          "term_visits": 31510,
+          "max_delta_terms": 1080,
+          "seconds": 0.0620455570001468,
+          "candidate_orders": 4,
+          "selected_bound": 126,
+          "natural_bound": 126,
+          "order_rank_exact": true
+        }
+      }
+    ]
+  },
+  {
+    "factor_bits": 10,
+    "synthetic_N": 531941,
+    "variables": 521,
+    "expected": 2,
+    "runs": [
+      {
+        "budget_seconds": 1.5,
+        "status": "budget",
+        "seconds": 2.232048511999892
+      },
+      {
+        "budget_seconds": 5,
+        "status": "budget",
+        "seconds": 5.003349047000029
+      }
+    ]
+  }
+]

@@ -1,0 +1,390 @@
+[
+  {
+    "primes": 64,
+    "possible_pairs": 2016,
+    "root_bits": 1252,
+    "tree_preparation_us": 25.578,
+    "tree_mem_bytes": 5852,
+    "checks_mean": 1.962,
+    "checks_max": 6,
+    "queries": 1000,
+    "outside_both_missing": 100,
+    "one_known_solved": 100,
+    "direct": {
+      "wall_us": 0.829819,
+      "cpu_us": 0.818613
+    },
+    "tree_known_pool": {
+      "wall_us": 0.894334,
+      "cpu_us": 0.893293
+    },
+    "tree_open_pool": {
+      "wall_us": 1.5474590000000001,
+      "cpu_us": 1.546231
+    },
+    "verification": {
+      "wall_us": 0.054221,
+      "cpu_us": 0.053848999999999994
+    },
+    "dict_preparation_us": 1490.174,
+    "dict_mem_bytes": 253576,
+    "pair_dict": {
+      "wall_us": 0.086929,
+      "cpu_us": 0.086549
+    },
+    "example": {
+      "n": 285986677861,
+      "factors": [
+        532771,
+        536791
+      ],
+      "steps": [
+        [
+          64,
+          32,
+          "left",
+          496
+        ],
+        [
+          32,
+          16,
+          "left",
+          120
+        ],
+        [
+          16,
+          8,
+          "left",
+          28
+        ],
+        [
+          8,
+          4,
+          "left",
+          6
+        ],
+        [
+          4,
+          2,
+          "left",
+          1
+        ],
+        [
+          2,
+          1,
+          "split",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "primes": 512,
+    "possible_pairs": 130816,
+    "root_bits": 10015,
+    "tree_preparation_us": 135.182,
+    "tree_mem_bytes": 48568,
+    "checks_mean": 1.939,
+    "checks_max": 9,
+    "queries": 1000,
+    "outside_both_missing": 100,
+    "one_known_solved": 100,
+    "direct": {
+      "wall_us": 4.8982209999999995,
+      "cpu_us": 4.897107
+    },
+    "tree_known_pool": {
+      "wall_us": 3.224523,
+      "cpu_us": 3.222976
+    },
+    "tree_open_pool": {
+      "wall_us": 6.764265,
+      "cpu_us": 6.762872000000001
+    },
+    "verification": {
+      "wall_us": 0.054772,
+      "cpu_us": 0.054421
+    },
+    "dict_preparation_us": 81834.273,
+    "dict_mem_bytes": 16773256,
+    "pair_dict": {
+      "wall_us": 0.18785,
+      "cpu_us": 0.18649700000000002
+    },
+    "example": {
+      "n": 463624853897,
+      "factors": [
+        679753,
+        682049
+      ],
+      "steps": [
+        [
+          512,
+          256,
+          "left",
+          32640
+        ],
+        [
+          256,
+          128,
+          "right",
+          8128
+        ],
+        [
+          128,
+          64,
+          "left",
+          2016
+        ],
+        [
+          64,
+          32,
+          "left",
+          496
+        ],
+        [
+          32,
+          16,
+          "right",
+          120
+        ],
+        [
+          16,
+          8,
+          "left",
+          28
+        ],
+        [
+          8,
+          4,
+          "left",
+          6
+        ],
+        [
+          4,
+          2,
+          "right",
+          1
+        ],
+        [
+          2,
+          1,
+          "split",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "primes": 4096,
+    "possible_pairs": 8386560,
+    "root_bits": 80071,
+    "tree_preparation_us": 1554.26,
+    "tree_mem_bytes": 417328,
+    "checks_mean": 1.99,
+    "checks_max": 12,
+    "queries": 1000,
+    "outside_both_missing": 100,
+    "one_known_solved": 100,
+    "direct": {
+      "wall_us": 41.643211,
+      "cpu_us": 41.631815
+    },
+    "tree_known_pool": {
+      "wall_us": 19.180706999999998,
+      "cpu_us": 19.167044
+    },
+    "tree_open_pool": {
+      "wall_us": 47.436647,
+      "cpu_us": 47.432381
+    },
+    "verification": {
+      "wall_us": 0.085908,
+      "cpu_us": 0.085096
+    },
+    "example": {
+      "n": 901770546367,
+      "factors": [
+        949583,
+        949649
+      ],
+      "steps": [
+        [
+          4096,
+          2048,
+          "right",
+          2096128
+        ],
+        [
+          2048,
+          1024,
+          "right",
+          523776
+        ],
+        [
+          1024,
+          512,
+          "left",
+          130816
+        ],
+        [
+          512,
+          256,
+          "right",
+          32640
+        ],
+        [
+          256,
+          128,
+          "left",
+          8128
+        ],
+        [
+          128,
+          64,
+          "left",
+          2016
+        ],
+        [
+          64,
+          32,
+          "left",
+          496
+        ],
+        [
+          32,
+          16,
+          "right",
+          120
+        ],
+        [
+          16,
+          8,
+          "left",
+          28
+        ],
+        [
+          8,
+          4,
+          "left",
+          6
+        ],
+        [
+          4,
+          2,
+          "right",
+          1
+        ],
+        [
+          2,
+          1,
+          "split",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "primes": 16384,
+    "possible_pairs": 134209536,
+    "root_bits": 320325,
+    "tree_preparation_us": 13269.314,
+    "tree_mem_bytes": 1752956,
+    "checks_mean": 2.027,
+    "checks_max": 11,
+    "queries": 1000,
+    "outside_both_missing": 100,
+    "one_known_solved": 100,
+    "direct": {
+      "wall_us": 166.232823,
+      "cpu_us": 166.187597
+    },
+    "tree_known_pool": {
+      "wall_us": 75.708641,
+      "cpu_us": 75.398765
+    },
+    "tree_open_pool": {
+      "wall_us": 183.226685,
+      "cpu_us": 183.068603
+    },
+    "verification": {
+      "wall_us": 0.063926,
+      "cpu_us": 0.063484
+    },
+    "example": {
+      "n": 373860032977,
+      "factors": [
+        611189,
+        611693
+      ],
+      "steps": [
+        [
+          16384,
+          8192,
+          "left",
+          33550336
+        ],
+        [
+          8192,
+          4096,
+          "left",
+          8386560
+        ],
+        [
+          4096,
+          2048,
+          "right",
+          2096128
+        ],
+        [
+          2048,
+          1024,
+          "left",
+          523776
+        ],
+        [
+          1024,
+          512,
+          "right",
+          130816
+        ],
+        [
+          512,
+          256,
+          "left",
+          32640
+        ],
+        [
+          256,
+          128,
+          "right",
+          8128
+        ],
+        [
+          128,
+          64,
+          "right",
+          2016
+        ],
+        [
+          64,
+          32,
+          "right",
+          496
+        ],
+        [
+          32,
+          16,
+          "right",
+          120
+        ],
+        [
+          16,
+          8,
+          "split",
+          1
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,26 @@
+sudoku_4x4 16 direct categories 12
+3-SAT 12 direct categories 10
+3-SAT 18 direct categories 10
+3-SAT 24 direct categories 10
+coloracion_3 8 direct categories 10
+coloracion_3 12 direct categories 10
+coloracion_3 16 direct categories 10
+cobertura_exacta 12 direct categories 10
+cobertura_exacta 18 direct categories 10
+cobertura_exacta 24 direct categories 10
+cuadrado_latino 9 direct categories 10
+cuadrado_latino 16 direct categories 10
+nonograma 16 direct categories 10
+nonograma 36 direct categories 10
+nonograma 64 direct categories 10
+camino_hamiltoniano 6 direct categories 10
+camino_hamiltoniano 8 direct categories 10
+camino_hamiltoniano 10 direct categories 10
+asignaciones_matching 6 direct categories 10
+asignaciones_matching 10 direct categories 10
+paridad 18 direct categories 10
+paridad 36 direct categories 10
+control_componentes 24 direct categories 10
+control_componentes 60 direct categories 10
+Sudoku 17 pistas 64 verified
+Sudoku extremos 32 verified

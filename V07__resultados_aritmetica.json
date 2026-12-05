@@ -1,0 +1,41 @@
+{
+  "primes_tested": 53,
+  "prime_residue_checks": 6026,
+  "product_unit_checks": 983668,
+  "moduli": [
+    3,
+    5,
+    7,
+    11,
+    13
+  ],
+  "combined_modulus": 15015,
+  "unit_N_classes": 5760,
+  "ordered_subsets": 326,
+  "schedule_comparisons": 1877760,
+  "full_orders": 120,
+  "min_survivors": 180,
+  "max_survivors": 1008,
+  "mean_survivors": 469.21875,
+  "mean_fraction": 0.03125,
+  "min_work_order": [
+    3,
+    5,
+    7,
+    11,
+    13
+  ],
+  "min_work": 167567400,
+  "max_work_order": [
+    3,
+    5,
+    7,
+    11,
+    13
+  ],
+  "max_work": 167567400,
+  "adaptive_work": 146191500,
+  "adaptive_worst": 191505600,
+  "work_note": "Sum of cardinalities before each filter, not a CPU runtime.",
+  "seconds": 5.487249069999962
+}

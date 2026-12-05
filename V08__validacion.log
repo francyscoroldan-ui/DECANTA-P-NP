@@ -1,0 +1,47 @@
+V7 0 SAT 31 ok
+V7 1 SAT 50 ok
+V7 2 SAT 32 ok
+V7 3 SAT 0 ok
+V7 4 coloracion 12 ok
+V7 5 cobertura 48 ok
+V7 6 paridad 32 ok
+V7 7 subconjuntos 4 ok
+V7 8 matching 7 ok
+V7 9 Hamilton 28 ok
+V7 10 coloracion 432 ok
+V7 11 cobertura 12 ok
+V7 12 paridad 0 ok
+V7 13 subconjuntos 3 ok
+V7 14 matching 4 ok
+V7 15 Hamilton 28 ok
+V7 16 coloracion 24 ok
+V7 17 cobertura 6 ok
+V7 18 paridad 8 ok
+V7 19 subconjuntos 2 ok
+V7 20 matching 8 ok
+V7 21 Hamilton 14 ok
+V7 22 coloracion 0 ok
+V7 23 cobertura 1 ok
+V7 24 paridad 0 ok
+V7 25 subconjuntos 0 ok
+V7 26 matching 0 ok
+V7 27 Hamilton 0 ok
+V7 28 nonograma 1 ok
+V7 29 nonograma 1 ok
+V7 30 nonograma 0 ok
+V7 31 sudoku 24 ok
+V7 32 sudoku 6 ok
+V7 33 sudoku 0 ok
+V7 34 latino 2 ok
+V7 35 latino 1 ok
+V7 36 latino 0 ok
+V7 37 componentes 36 ok
+V7 38 componentes 216 ok
+V7 39 componentes 1296 ok
+independent 40 okay
+independent 80 okay
+independent 120 okay
+independent 160 okay
+independent 200 okay
+independent 240 okay
+TOTAL 536 2992 validations

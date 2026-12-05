@@ -1,0 +1,14 @@
+dense_full_rank_bilinear 32 9.974900012821308e-05 ok
+dense_full_rank_bilinear 128 0.0009044399998856534 ok
+dense_full_rank_bilinear 256 0.003337901000122656 ok
+dense_full_rank_bilinear 512 0.0158915080000952 ok
+dense_full_rank_bilinear 1024 0.08451437599978817 ok
+dense_full_rank_bilinear 2048 0.4104961180000828 ok
+shared_input_quadratic_system 24 0.00012633799997274764 ok
+shared_input_quadratic_system 48 0.0005003669998586702 ok
+shared_input_quadratic_system 80 0.0020284369998080365 ok
+shared_input_quadratic_system 120 0.004061882000314654 ok
+shared_input_quadratic_system 168 0.023745429000427976 ok
+shared_input_quadratic_system 144 0.059690767000120104 ok
+shared_input_quadratic_system 88 0.08856202700007998 ok
+TOTAL 13

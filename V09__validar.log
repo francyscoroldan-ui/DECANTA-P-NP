@@ -1,0 +1,48 @@
+projection 4096
+regression 0 SAT 31
+regression 1 SAT 50
+regression 2 SAT 32
+regression 3 SAT 0
+regression 4 coloracion 12
+regression 5 cobertura 48
+regression 6 paridad 32
+regression 7 subconjuntos 4
+regression 8 matching 7
+regression 9 Hamilton 28
+regression 10 coloracion 432
+regression 11 cobertura 12
+regression 12 paridad 0
+regression 13 subconjuntos 3
+regression 14 matching 4
+regression 15 Hamilton 28
+regression 16 coloracion 24
+regression 17 cobertura 6
+regression 18 paridad 8
+regression 19 subconjuntos 2
+regression 20 matching 8
+regression 21 Hamilton 14
+regression 22 coloracion 0
+regression 23 cobertura 1
+regression 24 paridad 0
+regression 25 subconjuntos 0
+regression 26 matching 0
+regression 27 Hamilton 0
+regression 28 nonograma 1
+regression 29 nonograma 1
+regression 30 nonograma 0
+regression 31 sudoku 24
+regression 32 sudoku 6
+regression 33 sudoku 0
+regression 34 latino 2
+regression 35 latino 1
+regression 36 latino 0
+regression 37 componentes 36
+regression 38 componentes 216
+regression 39 componentes 1296
+random 50
+random 100
+random 150
+random 200
+random 250
+random 300
+TOTAL 596 1746

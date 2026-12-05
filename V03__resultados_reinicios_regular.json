@@ -1,0 +1,47 @@
+[
+  {
+    "attempt": 0,
+    "status": 0,
+    "ms": 3004.8166119995585,
+    "nodes": 5741,
+    "checks": 2849024,
+    "probes": 309235,
+    "witness": null
+  },
+  {
+    "attempt": 1,
+    "status": 0,
+    "ms": 3003.0130219993225,
+    "nodes": 5853,
+    "checks": 3042816,
+    "probes": 299652,
+    "witness": null
+  },
+  {
+    "attempt": 2,
+    "status": 0,
+    "ms": 3003.4161250005127,
+    "nodes": 5967,
+    "checks": 2912000,
+    "probes": 311857,
+    "witness": null
+  },
+  {
+    "attempt": 3,
+    "status": 0,
+    "ms": 3003.115338000498,
+    "nodes": 7347,
+    "checks": 2913741,
+    "probes": 286486,
+    "witness": null
+  },
+  {
+    "attempt": 4,
+    "status": 0,
+    "ms": 3002.639555999849,
+    "nodes": 7371,
+    "checks": 3338496,
+    "probes": 292907,
+    "witness": null
+  }
+]

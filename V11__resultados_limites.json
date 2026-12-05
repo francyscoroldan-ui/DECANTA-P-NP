@@ -1,0 +1,66 @@
+[
+  {
+    "n": 24,
+    "blocks": 8,
+    "known_satisfiable": true,
+    "status": "unknown",
+    "route": "unrecognized",
+    "seconds": 0.0015204589999484597
+  },
+  {
+    "n": 48,
+    "blocks": 16,
+    "known_satisfiable": true,
+    "status": "unknown",
+    "route": "unrecognized",
+    "seconds": 0.001415032000068095
+  },
+  {
+    "n": 96,
+    "blocks": 32,
+    "known_satisfiable": true,
+    "status": "unknown",
+    "route": "unrecognized",
+    "seconds": 0.002829431999998633
+  },
+  {
+    "n": 192,
+    "blocks": 64,
+    "known_satisfiable": true,
+    "status": "unknown",
+    "route": "unrecognized",
+    "seconds": 0.006075136999925235
+  },
+  {
+    "n": 384,
+    "blocks": 128,
+    "known_satisfiable": true,
+    "status": "unknown",
+    "route": "unrecognized",
+    "seconds": 0.01123879500005387
+  },
+  {
+    "family": "frustrated_triangle",
+    "minimum": 1,
+    "cut": {
+      "status": "ok",
+      "cut_size": 1,
+      "branches": 2,
+      "certificates": [
+        {
+          "value": 1,
+          "edges": 4,
+          "cut": 2,
+          "flow": 2
+        },
+        {
+          "value": 1,
+          "edges": 4,
+          "cut": 0,
+          "flow": 0
+        }
+      ],
+      "seconds": 9.119600008489215e-05
+    }
+  }
+]

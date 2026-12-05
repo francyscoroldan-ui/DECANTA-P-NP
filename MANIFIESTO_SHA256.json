@@ -1,0 +1,153 @@
+[
+  {
+    "name": "DECANTAR_SUDOKU_EXPERIMENTO_2026-12-04.zip",
+    "sha256": "094333b301eb3ffe0a35b6e2e368a75757bfe11dc34840dc336e1e3e43a0fa6d",
+    "bytes": 2242627,
+    "entries": 11,
+    "documents": [
+      "experimento_sudoku/README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_AUDITORIA_FALSACION_2026-12-05.zip",
+    "sha256": "caa60ab0bfa03467c5b2d7368b8d30a64ebda65c32601b7536149d12bf427715",
+    "bytes": 3962576,
+    "entries": 13,
+    "documents": [
+      "decanta_falsacion/AUDITORIA_MATEMATICA.md",
+      "decanta_falsacion/README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_CSP_INVESTIGACION_2026-12-04.zip",
+    "sha256": "48910d628aa9f52db77854c419acd4668514ca69dbc57d3e3a52edda7399f38e",
+    "bytes": 70451,
+    "entries": 15,
+    "documents": [
+      "experimento_decanta_csp/README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_RSA_CATEGORIAS.zip",
+    "sha256": "cf80d491b5cd7ed963a155c468c3c8914796be17e2b81398ccfa1d36f7b4d7bf",
+    "bytes": 4981,
+    "entries": 4,
+    "documents": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_RSA_INVESTIGACION_2026-12-04.zip",
+    "sha256": "8e73abdf236eff66cc82c44daad731241ed2c3b37c9f67e94e1794337c09b3ee",
+    "bytes": 21203,
+    "entries": 4,
+    "documents": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_RSA_V3_CATEGORIAS_4096_BITS_2026-12-04.zip",
+    "sha256": "6fdd1edf14f1cf7d25f8036b0fafe82b93b6b6ae67558bc2ea076e62369e06c6",
+    "bytes": 399925,
+    "entries": 32,
+    "documents": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_V10_COCIENTE_Y_CUADRATICAS_2026-12-05.zip",
+    "sha256": "2a928785dac3adfb0d0cbedd772efd04e581ef973fccd3d63a923cf1eb7f9275",
+    "bytes": 3934479,
+    "entries": 41,
+    "documents": [
+      "decanta_v10/BASE_MATEMATICA_V10.md",
+      "decanta_v10/README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_V11_TEORIA_UNIFICADA_2026-12-05.zip",
+    "sha256": "59d82595a27cea4f468b7ae9f33111f0f7f06c97a312cf3d96a7ea3481c3274e",
+    "bytes": 28058,
+    "entries": 13,
+    "documents": [
+      "BASE_UNIFICADA.md",
+      "MAPA_PROBLEMAS.md",
+      "README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_V2_INVESTIGACION_2026-12-04.zip",
+    "sha256": "32b00419ccc10d59e0ff046d61a160dca4da04aac4cb8f3c155a2dbc9072ba14",
+    "bytes": 77531,
+    "entries": 15,
+    "documents": [
+      "experimento_decanta_v2/README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_V3_INVESTIGACION_2026-12-04.zip",
+    "sha256": "bb75c1597339cdf7b2352e3b753b651b3866550621109c33892a069fb265e38e",
+    "bytes": 154497,
+    "entries": 47,
+    "documents": [
+      "experimento_decanta_v3/README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_V4_COSTO_VERIFICACION_2026-12-04.zip",
+    "sha256": "31faf93a06ec6583d195e0ce873b33a2b264331f3ce6800c9008b2f36f3c6c59",
+    "bytes": 2462744,
+    "entries": 57,
+    "documents": [
+      "experimento_decanta_v4/README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_V5_CATEGORIAS_2026-12-04.zip",
+    "sha256": "c72e71a9467feeed1f756630e81fc7175745959c2e8fd79c6b23c6b8929cc10a",
+    "bytes": 143746,
+    "entries": 27,
+    "documents": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_V6_CATEGORIAS_2026-12-04.zip",
+    "sha256": "36c1eb1dce99ac3e11f5acfb2be4ccb14f2ba4bfcb320c47d8b0bda3536da566",
+    "bytes": 357476,
+    "entries": 57,
+    "documents": [
+      "README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_V7_BASE_MATEMATICA_2026-12-05.zip",
+    "sha256": "f8d824b77b40f276329929c81b6afc0cd8bb9b188225527e3a0aa39235718f0b",
+    "bytes": 3610970,
+    "entries": 23,
+    "documents": [
+      "decanta_v7/BASE_MATEMATICA.md",
+      "decanta_v7/README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_V8_CONOCIMIENTO_RESIDUAL_2026-12-05.zip",
+    "sha256": "08f083411f3e153c69e2d1e861b5b1c6671e4c2b82730e33f21461a91028e89f",
+    "bytes": 3716471,
+    "entries": 24,
+    "documents": [
+      "decanta_v8/BASE_MATEMATICA_V8.md",
+      "decanta_v8/README.md"
+    ]
+  },
+  {
+    "name": "DECANTA_V9_ALGEBRA_NO_LINEAL_2026-12-05.zip",
+    "sha256": "4abb76b9400a2f1646f0eecb8712f13cb5cb90ab58ce37a98dee5aebb54d7267",
+    "bytes": 3809709,
+    "entries": 34,
+    "documents": [
+      "decanta_v9/BASE_MATEMATICA_V9.md",
+      "decanta_v9/README.md"
+    ]
+  }
+]

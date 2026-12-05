@@ -1,0 +1,11 @@
+{
+  "status": "solved",
+  "prepare_us": 523.271,
+  "total_us": 2725109.575,
+  "categories_checked": 185,
+  "categories_total": 256,
+  "approx_peak_payload_bytes": 6857472,
+  "entries_enumerated": 48299038,
+  "witness_mask": 577330933637250,
+  "verified": true
+}

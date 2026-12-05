@@ -1,0 +1,12 @@
+{
+  "checked": {
+    "affine": 334,
+    "sat": 256,
+    "direct CDCL": 250,
+    "regular": 100,
+    "matching": 80,
+    "graph": 60,
+    "subset independent brute": 120
+  },
+  "total": 1200
+}

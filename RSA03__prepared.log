@@ -1,0 +1,8 @@
+48 speedup 18.22 checks 27.77 solve us 1.95
+128 speedup 20.12 checks 34.59 solve us 2.84
+512 speedup 15.51 checks 30.05 solve us 3.3
+1024 speedup 18.03 checks 40.2 solve us 4.17
+2048 speedup 21.18 checks 37.11 solve us 5.38
+3072 speedup 18.65 checks 37.77 solve us 8.57
+4096 speedup 19.84 checks 37.76 solve us 10.13
+prep ms 10.265852 memory MB 0.824832

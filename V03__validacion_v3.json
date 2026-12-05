@@ -1,0 +1,14 @@
+{
+  "checked": {
+    "implication graph": 116,
+    "SAT portfolio": 249,
+    "affine recovery from CNF": 107,
+    "direct CDCL": 250,
+    "affine recovery": 118,
+    "regular recovery": 100,
+    "matching": 80,
+    "graph recovery": 60,
+    "subset independent brute": 120
+  },
+  "total": 1200
+}

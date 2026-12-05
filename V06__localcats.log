@@ -1,0 +1,10 @@
+3-SAT 42 84 21 10 10
+cuadrado_latino 25 100 27 10 10
+camino_hamiltoniano 12 77 32 10 10
+asignaciones_matching 16 136 53 10 10
+3-SAT 60 120 31 10 10
+3-SAT 80 160 42 10 10
+coloracion_3 60 60 21 10 10
+coloracion_3 80 80 29 10 10
+cobertura_exacta 90 45 14 10 10
+cobertura_exacta 120 60 19 10 10

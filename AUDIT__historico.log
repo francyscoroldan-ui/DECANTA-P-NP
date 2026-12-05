@@ -1,0 +1,8 @@
+syndrome 32768
+blocks 2000
+pigeonhole 2 True 0
+pigeonhole 3 False 4
+pigeonhole 4 False 5
+pigeonhole 5 False 6
+pigeonhole 6 False 7
+pigeonhole 7 False 8

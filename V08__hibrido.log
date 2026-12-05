@@ -1,0 +1,1 @@
+totals 188 Counter({'ok': 188}) Counter({'compiled_quotient': 123, 'contradiction': 33, 'residual_fallback': 32})

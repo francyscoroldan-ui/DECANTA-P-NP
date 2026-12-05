@@ -1,0 +1,8 @@
+{
+  "status": "budget",
+  "nodes": 23643,
+  "checks": 3453696,
+  "probes": 193260,
+  "line_splits": 4465,
+  "wall_ms": 8011.211111
+}

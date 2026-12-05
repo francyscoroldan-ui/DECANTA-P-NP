@@ -1,0 +1,16 @@
+{
+  "primes": 512,
+  "entries": 130816,
+  "prepare_us": 37423.715,
+  "prepare_cpu_us": 37429.057,
+  "approx_bytes": 16773256,
+  "queries": 2000,
+  "lookup_us": 0.170817175,
+  "lookup_cpu_us": 0.17080562500000002,
+  "verify_us": 0.075185975,
+  "verify_cpu_us": 0.075228475,
+  "ratio": 2.27192870744843,
+  "outside_misses": 50,
+  "outside_solved": 50,
+  "outside_median_us": 282.6465
+}

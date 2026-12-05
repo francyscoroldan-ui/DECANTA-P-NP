@@ -1,0 +1,3 @@
+make: Entering directory '/workspace/scratch/663f10c13834/recuperado/experimento_decanta_v4'
+g++ -O3 -std=c++17 -fPIC -shared native.cpp -o libdecanta.so
+make: Leaving directory '/workspace/scratch/663f10c13834/recuperado/experimento_decanta_v4'

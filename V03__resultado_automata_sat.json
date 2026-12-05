@@ -1,0 +1,9 @@
+{
+  "status": 0,
+  "ms": 22143.94805000029,
+  "z3_solve_ms": 20045.00386700056,
+  "variables": 104936,
+  "clauses": 360576,
+  "witness": null,
+  "budget_ms": 20000
+}

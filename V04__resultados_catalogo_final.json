@@ -1,0 +1,3 @@
+{
+"entries":49158,"unique_keys":49158,"parse_seconds":0.030865827,"generate_and_index_seconds":0.705240377,"nodes":283269,"branches":468222,"rss_before_kib":43240,"rss_after_kib":43240,"buckets":62233,"key_and_value_payload_bytes":5653170,"original_lookup_us":0.325750823874,"original_verify_us":0.244572663656,"digit_relabel_lookup_us":0.286595813499,"digit_relabel_verify_us":0.238798771309,"row_transform_hit":0,"row_transform_miss":1000,"row_transform_solve_us":14.912887
+}

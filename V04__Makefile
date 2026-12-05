@@ -1,0 +1,10 @@
+CXX ?= g++
+CXXFLAGS ?= -O3 -std=c++17
+.PHONY: all
+all: libdecanta.so catalogo cdcl local regular regular_alt mitm mitm_ext
+libdecanta.so: native.cpp sudoku.hpp local.hpp graph.hpp generic.hpp cdcl.cpp regular_alt.cpp
+	$(CXX) $(CXXFLAGS) -fPIC -shared native.cpp -o $@
+catalogo: catalogo.cpp sudoku.hpp
+	$(CXX) $(CXXFLAGS) catalogo.cpp -o $@
+%: %.cpp
+	$(CXX) $(CXXFLAGS) $< -o $@

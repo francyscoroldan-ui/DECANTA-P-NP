@@ -1,0 +1,17 @@
+{
+  "status": "capped",
+  "count": 1,
+  "kernel_us": 14010350.048,
+  "total_us": 14011687.995,
+  "cpu_us": 14007975.258,
+  "stats": [
+    5,
+    33470589,
+    33229876,
+    0
+  ],
+  "memory_limit_mib": 512,
+  "verify_type": "positive witness",
+  "verify_us": 0.028142,
+  "original_verify_us": 1951.143
+}

@@ -1,0 +1,10 @@
+{
+  "independent": 24,
+  "random_csp": 300,
+  "sudoku_cases": 100,
+  "sudoku_categories": {
+    "0": 20,
+    "1": 34,
+    "2": 46
+  }
+}

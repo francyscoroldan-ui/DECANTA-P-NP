@@ -1,0 +1,6 @@
+CXX ?= g++
+CXXFLAGS ?= -O3 -std=c++17
+.PHONY: all
+all: cdcl local mitm mitm_ext regular regular_alt
+%: %.cpp
+	$(CXX) $(CXXFLAGS) $< -o $@
